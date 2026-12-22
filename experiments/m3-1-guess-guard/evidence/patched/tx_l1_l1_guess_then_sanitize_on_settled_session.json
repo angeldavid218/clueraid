@@ -1,0 +1,107 @@
+{
+  "blockTime": 1797905830,
+  "meta": {
+    "computeUnitsConsumed": 13777,
+    "costUnits": 15189,
+    "err": {
+      "InstructionError": [
+        0,
+        {
+          "Custom": 6036
+        }
+      ]
+    },
+    "fee": 5000,
+    "innerInstructions": [],
+    "loadedAddresses": {
+      "readonly": [],
+      "writable": []
+    },
+    "logMessages": [
+      "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp invoke [1]",
+      "Program log: Instruction: SubmitGuess",
+      "Program log: AnchorError thrown in programs/m3-1-guess-guard/src/lib.rs:478. Error Code: NotSoleInstruction. Error Number: 6036. Error Message: instruction must be the only instruction in its transaction.",
+      "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp consumed 13777 of 400000 compute units",
+      "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp failed: custom program error: 0x1794"
+    ],
+    "postBalances": [
+      2990000,
+      1944125,
+      422300,
+      0,
+      0,
+      0
+    ],
+    "postTokenBalances": [],
+    "preBalances": [
+      2995000,
+      1944125,
+      422300,
+      0,
+      0,
+      0
+    ],
+    "preTokenBalances": [],
+    "rewards": [],
+    "status": {
+      "Err": {
+        "InstructionError": [
+          0,
+          {
+            "Custom": 6036
+          }
+        ]
+      }
+    }
+  },
+  "slot": 535710412,
+  "transaction": {
+    "message": {
+      "accountKeys": [
+        "AtyJ5c41yFgx8VoksRdaFwVciGGMLHyS4CyzEuivY7xF",
+        "78qb5UEibxi67afg2knBCh4hCMTNoQd4qwpNpbQg3DEi",
+        "BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp",
+        "Magic11111111111111111111111111111111111111",
+        "MagicContext1111111111111111111111111111111",
+        "Sysvar1nstructions1111111111111111111111111"
+      ],
+      "header": {
+        "numReadonlySignedAccounts": 0,
+        "numReadonlyUnsignedAccounts": 4,
+        "numRequiredSignatures": 1
+      },
+      "instructions": [
+        {
+          "accounts": [
+            0,
+            1,
+            4,
+            3,
+            5
+          ],
+          "data": "44C7mfm9YnhwEKfJASvxR9XzCPvVvyw89gUZVtCfnrmVRhe1Cu7yRpo",
+          "programIdIndex": 2,
+          "stackHeight": 1
+        },
+        {
+          "accounts": [
+            0,
+            1,
+            4,
+            3,
+            5
+          ],
+          "data": "N5KYCpHdwJk",
+          "programIdIndex": 2,
+          "stackHeight": 1
+        }
+      ],
+      "recentBlockhash": "8dnx8FjWaSCTo4UYzFBRSVV282vHcaFohbBnB7XvRqiy"
+    },
+    "signatures": [
+      "Dz4w7RbnheaSQrYEon6arX9zgjAdyXqtMbQmcA7bJ7tFwPSyEXXcEzq3j78MxB1Byuo4P7BYbFSXGbojCi7GnME"
+    ]
+  },
+  "transactionIndex": 17,
+  "version": "legacy"
+}

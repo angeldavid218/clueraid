@@ -1,0 +1,16 @@
+[toolchain]
+anchor_version = "1.2.2"
+
+[features]
+resolution = true
+skip-lint = false
+
+[programs.devnet]
+m3_1_guess_guard = "BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp"
+
+[provider]
+cluster = "devnet"
+wallet = "~/.config/solana/id.json"
+
+[scripts]
+test = "node client/run.mjs"

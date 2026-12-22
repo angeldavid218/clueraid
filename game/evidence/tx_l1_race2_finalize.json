@@ -1,0 +1,98 @@
+{
+  "blockTime": 1797910622,
+  "meta": {
+    "computeUnitsConsumed": 15240,
+    "costUnits": 16653,
+    "err": {
+      "InstructionError": [
+        1,
+        {
+          "Custom": 6038
+        }
+      ]
+    },
+    "fee": 5000,
+    "innerInstructions": [],
+    "loadedAddresses": {
+      "readonly": [],
+      "writable": []
+    },
+    "logMessages": [
+      "Program ComputeBudget111111111111111111111111111111 invoke [1]",
+      "Program ComputeBudget111111111111111111111111111111 success",
+      "Program Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2 invoke [1]",
+      "Program log: Instruction: Finalize",
+      "Program log: AnchorError thrown in programs/clueraid/src/lib.rs:447. Error Code: NotActive. Error Number: 6038. Error Message: challenge is not active.",
+      "Program Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2 consumed 15090 of 399850 compute units",
+      "Program Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2 failed: custom program error: 0x1796"
+    ],
+    "postBalances": [
+      5950000,
+      947600,
+      1,
+      422300,
+      1944125
+    ],
+    "postTokenBalances": [],
+    "preBalances": [
+      5955000,
+      947600,
+      1,
+      422300,
+      1944125
+    ],
+    "preTokenBalances": [],
+    "rewards": [],
+    "status": {
+      "Err": {
+        "InstructionError": [
+          1,
+          {
+            "Custom": 6038
+          }
+        ]
+      }
+    }
+  },
+  "slot": 535730400,
+  "transaction": {
+    "message": {
+      "accountKeys": [
+        "9Jxbz2cEyD33zQvCgsB46TNN2qBxieUBTYqqDfk9Hbxp",
+        "DKksPXBHKY6CMrEuC3CXK2wJG5ay9PZmsvYPXg9TzNZT",
+        "ComputeBudget111111111111111111111111111111",
+        "Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2",
+        "FYsvp247DEzwDMWh9rE6muSWVweiUk4ERThZDf27XoUA"
+      ],
+      "header": {
+        "numReadonlySignedAccounts": 0,
+        "numReadonlyUnsignedAccounts": 3,
+        "numRequiredSignatures": 1
+      },
+      "instructions": [
+        {
+          "accounts": [],
+          "data": "HMypLP",
+          "programIdIndex": 2,
+          "stackHeight": 1
+        },
+        {
+          "accounts": [
+            0,
+            1,
+            4
+          ],
+          "data": "N9SwvhQTmPSERi4rHKBMbD",
+          "programIdIndex": 3,
+          "stackHeight": 1
+        }
+      ],
+      "recentBlockhash": "61dZ1qzRTWr3cmnTCzFjCxdbMGnizwBB47MHbBMSQnjF"
+    },
+    "signatures": [
+      "3PfXuD4rgWZToGhyqcMqwtn9S6i9eWqAdCR5MRvznAFAAmvNGHscExJGWxDS5xYPuk7Rz8SndCQmoRGuUS3W81YL"
+    ]
+  },
+  "transactionIndex": 17,
+  "version": "legacy"
+}

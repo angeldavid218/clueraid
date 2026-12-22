@@ -1,0 +1,8 @@
+{
+  "rules": [
+    {
+      "pathPattern": "/api/actions/challenges/**",
+      "apiPath": "/api/actions/challenges/**"
+    }
+  ]
+}

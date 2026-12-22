@@ -1,0 +1,35 @@
+{
+  "label": "introspection fixture top-level on TEE",
+  "result": {
+    "context": {
+      "slot": 1114759135
+    },
+    "value": {
+      "accounts": null,
+      "err": {
+        "InstructionError": [
+          0,
+          {
+            "Custom": 1090584583
+          }
+        ]
+      },
+      "fee": null,
+      "innerInstructions": [],
+      "loadedAccountsDataSize": null,
+      "loadedAddresses": null,
+      "logs": [
+        "Program E4bKvhdGPML9ThT8ypCbhjWVmsPgius57sZYsLyokwem invoke [1]",
+        "Program E4bKvhdGPML9ThT8ypCbhjWVmsPgius57sZYsLyokwem consumed 1803 of 200000 compute units",
+        "Program E4bKvhdGPML9ThT8ypCbhjWVmsPgius57sZYsLyokwem failed: custom program error: 0x41010007"
+      ],
+      "postBalances": null,
+      "postTokenBalances": null,
+      "preBalances": null,
+      "preTokenBalances": null,
+      "replacementBlockhash": null,
+      "returnData": null,
+      "unitsConsumed": 1803
+    }
+  }
+}

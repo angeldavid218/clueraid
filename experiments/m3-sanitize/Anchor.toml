@@ -1,0 +1,16 @@
+[toolchain]
+anchor_version = "1.2.2"
+
+[features]
+resolution = true
+skip-lint = false
+
+[programs.devnet]
+m3_sanitize = "DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw"
+
+[provider]
+cluster = "devnet"
+wallet = "~/.config/solana/id.json"
+
+[scripts]
+test = "node client/run.mjs"

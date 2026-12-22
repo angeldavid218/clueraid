@@ -1,0 +1,106 @@
+{
+  "blockTime": 1797905832,
+  "meta": {
+    "computeUnitsConsumed": 12176,
+    "costUnits": 13587,
+    "err": {
+      "InstructionError": [
+        1,
+        {
+          "Custom": 6037
+        }
+      ]
+    },
+    "fee": 5000,
+    "innerInstructions": [],
+    "loadedAddresses": {
+      "readonly": [],
+      "writable": []
+    },
+    "logMessages": [
+      "Program ComputeBudget111111111111111111111111111111 invoke [1]",
+      "Program ComputeBudget111111111111111111111111111111 success",
+      "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp invoke [1]",
+      "Program log: Instruction: SubmitGuess",
+      "Program log: AnchorError thrown in programs/m3-1-guess-guard/src/lib.rs:482. Error Code: ComputeBudgetInstructionNotAllowed. Error Number: 6037. Error Message: only SetComputeUnitLimit and SetComputeUnitPrice may accompany this instruction.",
+      "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp consumed 12018 of 202850 compute units",
+      "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp failed: custom program error: 0x1795"
+    ],
+    "postBalances": [
+      2980000,
+      1944125,
+      422300,
+      1,
+      0,
+      0,
+      0
+    ],
+    "postTokenBalances": [],
+    "preBalances": [
+      2985000,
+      1944125,
+      422300,
+      1,
+      0,
+      0,
+      0
+    ],
+    "preTokenBalances": [],
+    "rewards": [],
+    "status": {
+      "Err": {
+        "InstructionError": [
+          1,
+          {
+            "Custom": 6037
+          }
+        ]
+      }
+    }
+  },
+  "slot": 535710420,
+  "transaction": {
+    "message": {
+      "accountKeys": [
+        "AtyJ5c41yFgx8VoksRdaFwVciGGMLHyS4CyzEuivY7xF",
+        "78qb5UEibxi67afg2knBCh4hCMTNoQd4qwpNpbQg3DEi",
+        "BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp",
+        "ComputeBudget111111111111111111111111111111",
+        "Magic11111111111111111111111111111111111111",
+        "MagicContext1111111111111111111111111111111",
+        "Sysvar1nstructions1111111111111111111111111"
+      ],
+      "header": {
+        "numReadonlySignedAccounts": 0,
+        "numReadonlyUnsignedAccounts": 5,
+        "numRequiredSignatures": 1
+      },
+      "instructions": [
+        {
+          "accounts": [],
+          "data": "7YXqDh",
+          "programIdIndex": 3,
+          "stackHeight": 1
+        },
+        {
+          "accounts": [
+            0,
+            1,
+            5,
+            4,
+            6
+          ],
+          "data": "44C7mfm9YnhwEKfJASvxR9XzCPvVvyw89gUZVtCfnrmVRhe1Cu7yRpo",
+          "programIdIndex": 2,
+          "stackHeight": 1
+        }
+      ],
+      "recentBlockhash": "9XzzCdAVaQjYAFDowAozfmpQs74pVcRz6ohdaJq5tgjW"
+    },
+    "signatures": [
+      "oBoR4MbJZ65ZEjf3zzyg9DmJeprbLRHqLsGDjkMjmQEpVEf91m852dXDkR4r3ApYjNJVPASQoGPBuaq2j2qZW6t"
+    ]
+  },
+  "transactionIndex": 6,
+  "version": "legacy"
+}

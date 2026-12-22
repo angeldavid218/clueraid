@@ -1,0 +1,595 @@
+{
+  "startedAt": "2026-12-18T04:41:00.925Z",
+  "secretAscii": "CLUERAID-SPIKE-SECRET-17DEC26!!!",
+  "steps": [
+    {
+      "label": "verifyTeeRpcIntegrity",
+      "ok": true,
+      "measurementPinned": false
+    },
+    {
+      "label": "payer balance before",
+      "lamports": 3242742720
+    },
+    {
+      "label": "fund player wallets",
+      "ok": true,
+      "signature": "NnkXLNsUbNU7byNzbu7WGkLTZamLU4z6AAVA3UdkdoMYTtfahRvLTMRbnFCpNG355F7PEYsWPajBzjM82TY8tps"
+    },
+    {
+      "label": "deploy",
+      "ok": true,
+      "output": "Program Id: 4cTjMmkrHZTWrwEwxoxuqLSh7SWgNKfnNQHV726fLkee\n\nSignature: 4iFkHqNm5JsTW7NyCKCXVV2B8z5Jue3C3oHqxMromfvF5hszvNtQ5vwegCW11UikwBasWWM1y7fQGgrQUAbbWMY\n\n"
+    },
+    {
+      "label": "auth tokens",
+      "ok": true,
+      "expiresAt": {
+        "payer": 1800160882893,
+        "playerA": 1800160883533,
+        "playerB": 1800160884167,
+        "observer": 1800160884802
+      }
+    },
+    {
+      "label": "initialize probe 1",
+      "ok": true,
+      "signature": "4vssFXoB8bKdJQ6Gt5qWEEXv7SFJTejgHQwHcSRD5f3xuPEEciYHSGqyivSc7dtERjNMXiRcJLVq5CH5sdeoozi"
+    },
+    {
+      "label": "l1 after init",
+      "ok": true,
+      "exists": true,
+      "owner": "4cTjMmkrHZTWrwEwxoxuqLSh7SWgNKfnNQHV726fLkee",
+      "lamports": 645864,
+      "dataLength": 120,
+      "containsSecret": false,
+      "dataBase64": "6K/Fi/H/q1cBAAAAAAAAANyesPx3O8xvPQpF+XoTwiiSFJX/x9VMf56of/6lf4VJAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+    },
+    {
+      "label": "delegate probe 1",
+      "ok": true,
+      "signature": "4YGpHyvHvRgoTwmPA8kcFCF2HNxELxdJSEAzi5RspJg1qEoiatEwE8CsxgKrdJpCseT31X7cnVTySyd4XA2u2zWd"
+    },
+    {
+      "label": "l1 after delegate",
+      "ok": true,
+      "exists": true,
+      "owner": "DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh",
+      "lamports": 645864,
+      "dataLength": 120,
+      "containsSecret": false,
+      "dataBase64": "6K/Fi/H/q1cBAAAAAAAAANyesPx3O8xvPQpF+XoTwiiSFJX/x9VMf56of/6lf4VJAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+    },
+    {
+      "label": "init public permission",
+      "ok": true,
+      "signature": "3P2LEVA8SuYKcpkNbeGYvSe8A9C6Bfr9Mp2ojJTxPyNNsB1JdvN31mvVfBeFnDGRWLd77PTHxWQ98m2awDsJS2p9"
+    },
+    {
+      "label": "write public marker",
+      "ok": true,
+      "signature": "4iduLRRuHYUM8iL9jjE5DtdtJs8JBBCJ5nX4NH956CAkEc4uHPSNZKbqmZJioWRGu6bXkTUwXCFSYbN6gge5uCHc"
+    },
+    {
+      "label": "observer bare tee public marker",
+      "ok": true,
+      "exists": true,
+      "owner": "4cTjMmkrHZTWrwEwxoxuqLSh7SWgNKfnNQHV726fLkee",
+      "lamports": 641768,
+      "dataLength": 120,
+      "containsSecret": true,
+      "dataBase64": "6K/Fi/H/q1cBAAAAAAAAANyesPx3O8xvPQpF+XoTwiiSFJX/x9VMf56of/6lf4VJnqf8/rF+z9kRuZUWKi/7RGuofgFOerGOBa2DmIH75rYBAAAAAAAAAFBVQkxJQy1DT05UUk9MLU1BUktFUi1OT1QtU0VDUkVU"
+    },
+    {
+      "label": "observer authed tee public marker",
+      "ok": true,
+      "exists": true,
+      "owner": "4cTjMmkrHZTWrwEwxoxuqLSh7SWgNKfnNQHV726fLkee",
+      "lamports": 641768,
+      "dataLength": 120,
+      "containsSecret": true,
+      "dataBase64": "6K/Fi/H/q1cBAAAAAAAAANyesPx3O8xvPQpF+XoTwiiSFJX/x9VMf56of/6lf4VJnqf8/rF+z9kRuZUWKi/7RGuofgFOerGOBa2DmIH75rYBAAAAAAAAAFBVQkxJQy1DT05UUk9MLU1BUktFUi1OT1QtU0VDUkVU"
+    },
+    {
+      "label": "set private payer-read-only",
+      "ok": true,
+      "signature": "3Rfowx1yfTf7V7fthhPwGJ8xvHb2qg3N3wdHjWsgjTNKnh94tZpnjpr1RtbjuU1WaE77SQdJ6EwR7w8XoSxvJuU2"
+    },
+    {
+      "label": "write private secret as A",
+      "ok": true,
+      "signature": "55t3v2hjyQjtWLm78vHB6grz3nUdqw1EUycWwQpQWe9RPNbDKrtAewZBrRqCnKThDUBdSey1iQQ2pvSVhn1A7u5P"
+    },
+    {
+      "label": "l1 while private before commit",
+      "ok": true,
+      "exists": true,
+      "owner": "DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh",
+      "lamports": 645864,
+      "dataLength": 120,
+      "containsSecret": false,
+      "dataBase64": "6K/Fi/H/q1cBAAAAAAAAANyesPx3O8xvPQpF+XoTwiiSFJX/x9VMf56of/6lf4VJAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+    },
+    {
+      "label": "bare tee private secret",
+      "ok": true,
+      "exists": false,
+      "owner": null,
+      "lamports": null,
+      "dataLength": 0,
+      "containsSecret": false,
+      "dataBase64": null
+    },
+    {
+      "label": "observer tee private secret",
+      "ok": true,
+      "exists": false,
+      "owner": null,
+      "lamports": null,
+      "dataLength": 0,
+      "containsSecret": false,
+      "dataBase64": null
+    },
+    {
+      "label": "player B tee private secret",
+      "ok": true,
+      "exists": false,
+      "owner": null,
+      "lamports": null,
+      "dataLength": 0,
+      "containsSecret": false,
+      "dataBase64": null
+    },
+    {
+      "label": "player A tee private secret",
+      "ok": true,
+      "exists": false,
+      "owner": null,
+      "lamports": null,
+      "dataLength": 0,
+      "containsSecret": false,
+      "dataBase64": null
+    },
+    {
+      "label": "payer tee private secret",
+      "ok": true,
+      "exists": true,
+      "owner": "4cTjMmkrHZTWrwEwxoxuqLSh7SWgNKfnNQHV726fLkee",
+      "lamports": 640712,
+      "dataLength": 120,
+      "containsSecret": true,
+      "dataBase64": "6K/Fi/H/q1cBAAAAAAAAANyesPx3O8xvPQpF+XoTwiiSFJX/x9VMf56of/6lf4VJnqf8/rF+z9kRuZUWKi/7RGuofgFOerGOBa2DmIH75rYCAAAAAAAAAENMVUVSQUlELVNQSUtFLVNFQ1JFVC0xN0RFQzI2ISEh"
+    },
+    {
+      "label": "devnet write sig",
+      "ok": true,
+      "found": false,
+      "err": null,
+      "logCount": 0,
+      "logs": [],
+      "markerHits": []
+    },
+    {
+      "label": "bare tee write sig",
+      "ok": true,
+      "found": true,
+      "err": null,
+      "logCount": 0,
+      "logs": [],
+      "markerHits": []
+    },
+    {
+      "label": "observer tee write sig",
+      "ok": true,
+      "found": true,
+      "err": null,
+      "logCount": 0,
+      "logs": [],
+      "markerHits": []
+    },
+    {
+      "label": "player B tee write sig",
+      "ok": true,
+      "found": true,
+      "err": null,
+      "logCount": 0,
+      "logs": [],
+      "markerHits": []
+    },
+    {
+      "label": "player A tee write sig",
+      "ok": true,
+      "found": true,
+      "err": null,
+      "logCount": 0,
+      "logs": [],
+      "markerHits": []
+    },
+    {
+      "label": "payer tee write sig",
+      "ok": true,
+      "found": true,
+      "err": null,
+      "logCount": 6,
+      "logs": [
+        "Program ComputeBudget111111111111111111111111111111 invoke [1]",
+        "Program ComputeBudget111111111111111111111111111111 success",
+        "Program 4cTjMmkrHZTWrwEwxoxuqLSh7SWgNKfnNQHV726fLkee invoke [1]",
+        "Program log: Instruction: WriteSecret",
+        "Program 4cTjMmkrHZTWrwEwxoxuqLSh7SWgNKfnNQHV726fLkee consumed 6665 of 399850 compute units",
+        "Program 4cTjMmkrHZTWrwEwxoxuqLSh7SWgNKfnNQHV726fLkee success"
+      ],
+      "markerHits": []
+    },
+    {
+      "label": "A wrong check",
+      "ok": false,
+      "message": "Simulation failed. \nMessage: transaction verification error: Error processing Instruction 1: custom program error: 0x1770. \n\nCatch the `SendTransactionError` and call `getLogs()` on it for full details.",
+      "logs": []
+    },
+    {
+      "label": "A right check",
+      "ok": true,
+      "signature": "3x1WhS2o735CpLD3vBTgf2r12wDK5rSXysBV3ob3MUwkUGvW2HgFqVU6ymUM3Gj9AWmshdNJ6GLWBDMJgWXAQdZJ"
+    },
+    {
+      "label": "observer right-check sig",
+      "ok": true,
+      "found": true,
+      "err": null,
+      "logCount": 0,
+      "logs": [],
+      "markerHits": []
+    },
+    {
+      "label": "devnet right-check sig",
+      "ok": true,
+      "found": false,
+      "err": null,
+      "logCount": 0,
+      "logs": [],
+      "markerHits": []
+    },
+    {
+      "label": "set private empty members",
+      "ok": true,
+      "signature": "29MpCHFpjSFjeGGK5WCvYiQ5bVyY9aySuBx4U75oGygwEqCsPEWsD7R1byWQTPQxndVtQkbCKXHsUBd54eZ8PPUv"
+    },
+    {
+      "label": "empty-list write A",
+      "ok": true,
+      "signature": "49sY4cvVaqpfPvvgXB6kMUYoZGwxptp6Vp1mrQPDJCqbDrcioKML7qmWg4wKHLYzUqGWM4UxWMoZCE6ZnxBMpPye"
+    },
+    {
+      "label": "empty-list write B",
+      "ok": true,
+      "signature": "2bj6wVjDQTopSZnAsaRmFspDP8zwr9bnsaUE2kukDcYwP8cQUPpoMyAyzfB83uvhRHjhpPkNcAZPXC9oAKhJgyTR"
+    },
+    {
+      "label": "empty-list write observer",
+      "ok": true,
+      "signature": "64cWPJ4A3f8bGTMfK6HNpqXJGytWoh3WZrdbPPM9WuJNgtmLbg3GA2bTawCE5hsg8UDsf7bNw7akXzWRgN6aeEir"
+    },
+    {
+      "label": "A read after empty list",
+      "ok": true,
+      "exists": false,
+      "owner": null,
+      "lamports": null,
+      "dataLength": 0,
+      "containsSecret": false,
+      "dataBase64": null
+    },
+    {
+      "label": "B read after empty list",
+      "ok": true,
+      "exists": false,
+      "owner": null,
+      "lamports": null,
+      "dataLength": 0,
+      "containsSecret": false,
+      "dataBase64": null
+    },
+    {
+      "label": "set private A flags 0",
+      "ok": true,
+      "signature": "66vi6VyrCVsa9GxfeceTHgHNFZVHokJMvJAcdW2Ur4JjdaYj7Dz3iRM2oCMfTJ92LGX7RxYgxPpxG9asZmUSyzXG"
+    },
+    {
+      "label": "flags0 write A",
+      "ok": true,
+      "signature": "Xuxfo3C2Cz2TxjoXeP7m6wyuUMmVdLCKLEyzvkAdvXhDFvaKX2ZsKCBc26hE4KkjjofMXyMc1sdVSqsDzhoRnHz"
+    },
+    {
+      "label": "flags0 write B",
+      "ok": true,
+      "signature": "5wigew3NQbFS9WZFVRpVbTxPW3eSP5YrJnPgWUCTb6VbynfDqxAY5ddAQRh3sUwUtiTVuV4zxsrwK7Bszae5c2nZ"
+    },
+    {
+      "label": "B read when only A is member flags0",
+      "ok": true,
+      "exists": false,
+      "owner": null,
+      "lamports": null,
+      "dataLength": 0,
+      "containsSecret": false,
+      "dataBase64": null
+    },
+    {
+      "label": "A read when flags0",
+      "ok": true,
+      "exists": true,
+      "owner": "4cTjMmkrHZTWrwEwxoxuqLSh7SWgNKfnNQHV726fLkee",
+      "lamports": 640712,
+      "dataLength": 120,
+      "containsSecret": true,
+      "dataBase64": "6K/Fi/H/q1cBAAAAAAAAANyesPx3O8xvPQpF+XoTwiiSFJX/x9VMf56of/6lf4VJCI6RpYIJIr2wdsADDwLlkzMVxUPQbk2YdN9Yx0igR18HAAAAAAAAAENMVUVSQUlELVNQSUtFLVNFQ1JFVC0xN0RFQzI2ISEh"
+    },
+    {
+      "label": "set private A message flags, B flags 0",
+      "ok": true,
+      "signature": "2PE8EqCUuN1KGbDeCBtEwpCajuoQRWYEQutA3Qj8b1WeMfp5fFrCvh4hYPtbQLEMVnXEfSV7nMvMymFaEhimSxj8"
+    },
+    {
+      "label": "A writes while B is member without message flags",
+      "ok": true,
+      "signature": "5kyXLK1hiSV6QjAgnh5Bnp1E7SZdAYM7X2NmRDvE8AizRWGnmtRggxGWGSF4Wc2MoqGdr63F6e8s2xu87mEzHVNi"
+    },
+    {
+      "label": "A read with message flags",
+      "ok": true,
+      "exists": true,
+      "owner": "4cTjMmkrHZTWrwEwxoxuqLSh7SWgNKfnNQHV726fLkee",
+      "lamports": 639656,
+      "dataLength": 120,
+      "containsSecret": true,
+      "dataBase64": "6K/Fi/H/q1cBAAAAAAAAANyesPx3O8xvPQpF+XoTwiiSFJX/x9VMf56of/6lf4VJnqf8/rF+z9kRuZUWKi/7RGuofgFOerGOBa2DmIH75rYIAAAAAAAAAENMVUVSQUlELVNQSUtFLVNFQ1JFVC0xN0RFQzI2ISEh"
+    },
+    {
+      "label": "B read without message flags",
+      "ok": true,
+      "exists": true,
+      "owner": "4cTjMmkrHZTWrwEwxoxuqLSh7SWgNKfnNQHV726fLkee",
+      "lamports": 639656,
+      "dataLength": 120,
+      "containsSecret": true,
+      "dataBase64": "6K/Fi/H/q1cBAAAAAAAAANyesPx3O8xvPQpF+XoTwiiSFJX/x9VMf56of/6lf4VJnqf8/rF+z9kRuZUWKi/7RGuofgFOerGOBa2DmIH75rYIAAAAAAAAAENMVUVSQUlELVNQSUtFLVNFQ1JFVC0xN0RFQzI2ISEh"
+    },
+    {
+      "label": "observer read while A and B are members",
+      "ok": true,
+      "exists": false,
+      "owner": null,
+      "lamports": null,
+      "dataLength": 0,
+      "containsSecret": false,
+      "dataBase64": null
+    },
+    {
+      "label": "B getTransaction of A write",
+      "ok": true,
+      "found": true,
+      "err": null,
+      "logCount": 0,
+      "logs": [],
+      "markerHits": []
+    },
+    {
+      "label": "A getTransaction of A write",
+      "ok": true,
+      "found": true,
+      "err": null,
+      "logCount": 6,
+      "logs": [
+        "Program ComputeBudget111111111111111111111111111111 invoke [1]",
+        "Program ComputeBudget111111111111111111111111111111 success",
+        "Program 4cTjMmkrHZTWrwEwxoxuqLSh7SWgNKfnNQHV726fLkee invoke [1]",
+        "Program log: Instruction: WriteSecret",
+        "Program 4cTjMmkrHZTWrwEwxoxuqLSh7SWgNKfnNQHV726fLkee consumed 6665 of 399850 compute units",
+        "Program 4cTjMmkrHZTWrwEwxoxuqLSh7SWgNKfnNQHV726fLkee success"
+      ],
+      "markerHits": []
+    },
+    {
+      "label": "observer getTransaction of A write",
+      "ok": true,
+      "found": true,
+      "err": null,
+      "logCount": 0,
+      "logs": [],
+      "markerHits": []
+    },
+    {
+      "label": "undelegate probe 1",
+      "ok": true,
+      "signature": "5MHmucbexNALQyEBdh6Y8QYNJwsFoZD5gj6zoJn9yypp2g6M8vcyjw9z2z6desp8QDAqodrM16nq9NrRMD4quj1S"
+    },
+    {
+      "label": "l1 poll 0",
+      "owner": "4cTjMmkrHZTWrwEwxoxuqLSh7SWgNKfnNQHV726fLkee",
+      "containsSecret": true,
+      "elapsedMs": 230
+    },
+    {
+      "label": "l1 after wait",
+      "ok": true,
+      "exists": true,
+      "owner": "4cTjMmkrHZTWrwEwxoxuqLSh7SWgNKfnNQHV726fLkee",
+      "lamports": 639656,
+      "dataLength": 120,
+      "containsSecret": true,
+      "dataBase64": "6K/Fi/H/q1cBAAAAAAAAANyesPx3O8xvPQpF+XoTwiiSFJX/x9VMf56of/6lf4VJnqf8/rF+z9kRuZUWKi/7RGuofgFOerGOBa2DmIH75rYIAAAAAAAAAENMVUVSQUlELVNQSUtFLVNFQ1JFVC0xN0RFQzI2ISEh"
+    },
+    {
+      "label": "l1 sig 2GZBN6QX",
+      "ok": false,
+      "message": "failed to get transaction: Transaction version (1) is not supported by the requesting client. Please try the request again with the following configuration parameter: \"maxSupportedTransactionVersion\": 1",
+      "logs": []
+    },
+    {
+      "label": "l1 sig 4YGpHyvH",
+      "ok": true,
+      "found": true,
+      "err": null,
+      "logCount": 17,
+      "logs": [
+        "Program ComputeBudget111111111111111111111111111111 invoke [1]",
+        "Program ComputeBudget111111111111111111111111111111 success",
+        "Program 4cTjMmkrHZTWrwEwxoxuqLSh7SWgNKfnNQHV726fLkee invoke [1]",
+        "Program log: Instruction: Delegate",
+        "Program 11111111111111111111111111111111 invoke [2]",
+        "Program 11111111111111111111111111111111 success",
+        "Program 11111111111111111111111111111111 invoke [2]",
+        "Program 11111111111111111111111111111111 success",
+        "Program DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh invoke [2]",
+        "Program 11111111111111111111111111111111 invoke [3]",
+        "Program 11111111111111111111111111111111 success",
+        "Program 11111111111111111111111111111111 invoke [3]",
+        "Program 11111111111111111111111111111111 success",
+        "Program DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh consumed 17544 of 372544 compute units",
+        "Program DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh success",
+        "Program 4cTjMmkrHZTWrwEwxoxuqLSh7SWgNKfnNQHV726fLkee consumed 45487 of 399850 compute units",
+        "Program 4cTjMmkrHZTWrwEwxoxuqLSh7SWgNKfnNQHV726fLkee success"
+      ],
+      "markerHits": []
+    },
+    {
+      "label": "l1 sig 4vssFXoB",
+      "ok": true,
+      "found": true,
+      "err": null,
+      "logCount": 10,
+      "logs": [
+        "Program ComputeBudget111111111111111111111111111111 invoke [1]",
+        "Program ComputeBudget111111111111111111111111111111 success",
+        "Program 4cTjMmkrHZTWrwEwxoxuqLSh7SWgNKfnNQHV726fLkee invoke [1]",
+        "Program log: Instruction: Initialize",
+        "Program 11111111111111111111111111111111 invoke [2]",
+        "Program 11111111111111111111111111111111 success",
+        "Program 11111111111111111111111111111111 invoke [2]",
+        "Program 11111111111111111111111111111111 success",
+        "Program 4cTjMmkrHZTWrwEwxoxuqLSh7SWgNKfnNQHV726fLkee consumed 10859 of 399850 compute units",
+        "Program 4cTjMmkrHZTWrwEwxoxuqLSh7SWgNKfnNQHV726fLkee success"
+      ],
+      "markerHits": []
+    },
+    {
+      "label": "tee undelegate sig payer",
+      "ok": true,
+      "found": true,
+      "err": null,
+      "logCount": 0,
+      "logs": [],
+      "markerHits": []
+    },
+    {
+      "label": "devnet undelegate sig",
+      "ok": true,
+      "found": false,
+      "err": null,
+      "logCount": 0,
+      "logs": [],
+      "markerHits": []
+    },
+    {
+      "label": "commit state pda",
+      "ok": true,
+      "exists": false,
+      "owner": null,
+      "lamports": null,
+      "dataLength": 0,
+      "containsSecret": false,
+      "dataBase64": null
+    },
+    {
+      "label": "commit record pda",
+      "ok": true,
+      "exists": false,
+      "owner": null,
+      "lamports": null,
+      "dataLength": 0,
+      "containsSecret": false,
+      "dataBase64": null
+    },
+    {
+      "label": "delegation record",
+      "ok": true,
+      "exists": false,
+      "owner": null,
+      "lamports": null,
+      "dataLength": 0,
+      "containsSecret": false,
+      "dataBase64": null
+    },
+    {
+      "label": "delegation metadata",
+      "ok": true,
+      "exists": false,
+      "owner": null,
+      "lamports": null,
+      "dataLength": 0,
+      "containsSecret": false,
+      "dataBase64": null
+    },
+    {
+      "label": "close program to return devnet rent",
+      "ok": true,
+      "output": "\nClosed Program Id 4cTjMmkrHZTWrwEwxoxuqLSh7SWgNKfnNQHV726fLkee, 0.776900675 SOL reclaimed\n\n"
+    }
+  ],
+  "payerSource": "existing devnet CLI keypair (test SOL, not copied into the spike)",
+  "wallets": {
+    "payer": "FrD3NjeseBMDGET5UsKFMmL3MpSvrxJfwpqDxg5NzNdv",
+    "playerA": "BgKzBd5V1H7G2kwe9iiwsHB9GaMzVMb1enbYkhsj4eaq",
+    "playerB": "aQMKJVg69sqha8UZLPxwWipMMQ89fuYKcJtoJSropai",
+    "observer": "AFQMB3PNRYhezN3KszfqaP3L1CLaaiyQ8ZKCFsxKguBk",
+    "programId": "4cTjMmkrHZTWrwEwxoxuqLSh7SWgNKfnNQHV726fLkee"
+  },
+  "teeVersion": {
+    "core": "2.1.3",
+    "solana-core": "4.2.2",
+    "feature-set": 565236538,
+    "git-commit": "v2.1.3"
+  },
+  "quote": {
+    "ok": true,
+    "mrtd": "c1ee9c16e3afc506cfe042c5b846a368528f3b37618eafb27469bc114cf914e9222c91618470e7f2b28ac360968270a5",
+    "rtmr0": "c1f1f2bff33b16d1469134987fcdf0ea3bd9707350cc70e73f086c635a5fc4e96e0d214a7f775608e64d251382f20564",
+    "rtmr1": "5a5e062f119b848c291cb75630504c185d8646799be42ad5941566efde1643d0e1029c34b7011d865e389980e9ef6a00",
+    "rtmr2": "b90b887df3fa1fe071052ddd250f4d5175066b3182394942162ec92e62e1649fbdc20b3bc65fe2f4b473a48602ef3073",
+    "rtmr3": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+    "reportKeys": [
+      "teeTcbSvn",
+      "mrSeam",
+      "mrSignerSeam",
+      "seamAttributes",
+      "tdAttributes",
+      "xfam",
+      "mrTd",
+      "mrConfigId",
+      "mrOwner",
+      "mrOwnerConfig",
+      "rtMr0",
+      "rtMr1",
+      "rtMr2",
+      "rtMr3",
+      "reportData"
+    ],
+    "note": "DCAP verification succeeded. The SDK does not compare these measurements to a published MagicBlock build."
+  },
+  "probe": "EJ1UgSdhZozgUKi21bGminJaWw35aQDNEonbPtFbQ6PL",
+  "finalized": {
+    "label": "l1 poll 0",
+    "owner": "4cTjMmkrHZTWrwEwxoxuqLSh7SWgNKfnNQHV726fLkee",
+    "containsSecret": true,
+    "elapsedMs": 230
+  },
+  "l1Signatures": [
+    "2GZBN6QXAijwv9i2Ao551pYkJt8ec1ykxQLV6yeWj64y58rQNpynTHjAxLBPc5GJHgNqfH4Bsd4DShuZqNe8Bg69",
+    "4YGpHyvHvRgoTwmPA8kcFCF2HNxELxdJSEAzi5RspJg1qEoiatEwE8CsxgKrdJpCseT31X7cnVTySyd4XA2u2zWd",
+    "4vssFXoB8bKdJQ6Gt5qWEEXv7SFJTejgHQwHcSRD5f3xuPEEciYHSGqyivSc7dtERjNMXiRcJLVq5CH5sdeoozi"
+  ],
+  "payerBalanceAfter": 3177179596,
+  "finishedAt": "2026-12-18T04:41:57.766Z"
+}

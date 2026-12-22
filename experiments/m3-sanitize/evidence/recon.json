@@ -1,0 +1,226 @@
+{
+  "at": "2026-12-21T22:05:52.853Z",
+  "tee": "https://devnet-tee.magicblock.app",
+  "reader": "FrD3NjeseBMDGET5UsKFMmL3MpSvrxJfwpqDxg5NzNdv",
+  "teeVersion": {
+    "core": "2.1.3",
+    "solana-core": "4.2.2",
+    "feature-set": 565236538,
+    "git-commit": "v2.1.3"
+  },
+  "teeIdentity": {
+    "jsonrpc": "2.0",
+    "result": {
+      "identity": "MTEWGuqxUpYZGFJQcp8tLN7x5v9BSeoFHYWQQ3n3xzo"
+    },
+    "id": 1
+  },
+  "integrity": {
+    "ok": true,
+    "threw": false,
+    "measurementPinned": false
+  },
+  "named": {
+    "magicContext": {
+      "address": "MagicContext1111111111111111111111111111111",
+      "teeBare": {
+        "exists": true,
+        "owner": "Magic11111111111111111111111111111111111111",
+        "lamports": 18446744073709552000,
+        "executable": false,
+        "dataLength": 5242880
+      },
+      "teeAuthed": {
+        "exists": true,
+        "owner": "Magic11111111111111111111111111111111111111",
+        "lamports": 18446744073709552000,
+        "executable": false,
+        "dataLength": 5242880
+      },
+      "devnet": {
+        "exists": false
+      }
+    },
+    "magicProgram": {
+      "address": "Magic11111111111111111111111111111111111111",
+      "teeBare": {
+        "exists": true,
+        "owner": "NativeLoader1111111111111111111111111111111",
+        "lamports": 890880,
+        "executable": true,
+        "dataLength": 0
+      },
+      "teeAuthed": {
+        "exists": true,
+        "owner": "NativeLoader1111111111111111111111111111111",
+        "lamports": 890880,
+        "executable": true,
+        "dataLength": 0
+      },
+      "devnet": {
+        "exists": false
+      }
+    },
+    "magicVault": {
+      "address": "MagicVau1t999999999999999999999999999999999",
+      "teeBare": {
+        "exists": true,
+        "owner": "Magic11111111111111111111111111111111111111",
+        "lamports": 1863944448,
+        "executable": false,
+        "dataLength": 0
+      },
+      "teeAuthed": {
+        "exists": true,
+        "owner": "Magic11111111111111111111111111111111111111",
+        "lamports": 1863944448,
+        "executable": false,
+        "dataLength": 0
+      },
+      "devnet": {
+        "exists": false
+      }
+    },
+    "permissionProgram": {
+      "address": "ACLseoPoyC3cBqoUtkbjZ4aDrkurZW86v19pXz2XQnp1",
+      "teeBare": {
+        "exists": true,
+        "owner": "LoaderV411111111111111111111111111111111111",
+        "lamports": 1503749760,
+        "executable": true,
+        "dataLength": 215928
+      },
+      "teeAuthed": {
+        "exists": true,
+        "owner": "LoaderV411111111111111111111111111111111111",
+        "lamports": 1503749760,
+        "executable": true,
+        "dataLength": 215928
+      },
+      "devnet": {
+        "exists": true,
+        "owner": "BPFLoaderUpgradeab1e11111111111111111111111",
+        "lamports": 101141440,
+        "executable": true,
+        "dataLength": 36
+      }
+    },
+    "magicAccountProgram": {
+      "address": "EphSystem1111111111111111111111111111111111",
+      "teeBare": {
+        "exists": true,
+        "owner": "NativeLoader1111111111111111111111111111111",
+        "lamports": 890880,
+        "executable": true,
+        "dataLength": 0
+      },
+      "teeAuthed": {
+        "exists": true,
+        "owner": "NativeLoader1111111111111111111111111111111",
+        "lamports": 890880,
+        "executable": true,
+        "dataLength": 0
+      },
+      "devnet": {
+        "exists": false
+      }
+    }
+  },
+  "probePermissions": {
+    "1": {
+      "result": "BQfENwwEtpMbGUE4EyE26rN9wBouLmFzr9cu1PDhnufm",
+      "permission": "8JuuuxNCVEwDJ2K6HHWk1bo2n7EF1Ne95ruuXRrjAGd2",
+      "resultDevnet": {
+        "exists": true,
+        "owner": "DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh",
+        "lamports": 811125,
+        "executable": false,
+        "dataLength": 187
+      },
+      "resultTeeBare": {
+        "exists": false
+      },
+      "resultTeeAuthed": {
+        "exists": true,
+        "owner": "DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh",
+        "lamports": 811125,
+        "executable": false,
+        "dataLength": 187
+      },
+      "permissionDevnet": {
+        "exists": false
+      },
+      "permissionTeeBare": {
+        "exists": false
+      },
+      "permissionTeeAuthed": {
+        "exists": true,
+        "owner": "ACLseoPoyC3cBqoUtkbjZ4aDrkurZW86v19pXz2XQnp1",
+        "lamports": 0,
+        "executable": false,
+        "dataLength": 101,
+        "dataHex": "01ff9aa4749661d0e0f7f08aac40bd062ecf2eef8574e281de7ae0def2adf4e67ea00100491d6a379b9363386cabd8bbcb0b24fb656a0d73b10e4eae753fc56fb71db3b100dc9eb0fc773bcc6f3d0a45f97a13c228921495ffc7d54c7f9ea87ffea57f8549"
+      }
+    },
+    "2": {
+      "result": "GSqS9QRwrWtzhrt1LkmALeGaD7uLJFKySNdYb7jMMfPG",
+      "permission": "2H29uqhuq8kYcnUswDho9dZ1nehFmHaNH6Ld8WFBcG1v",
+      "resultDevnet": {
+        "exists": true,
+        "owner": "DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh",
+        "lamports": 812181,
+        "executable": false,
+        "dataLength": 187
+      },
+      "resultTeeBare": {
+        "exists": false
+      },
+      "resultTeeAuthed": {
+        "exists": false
+      },
+      "permissionDevnet": {
+        "exists": false
+      },
+      "permissionTeeBare": {
+        "exists": false
+      },
+      "permissionTeeAuthed": {
+        "exists": false
+      }
+    },
+    "6": {
+      "result": "6NJh6t6AZ8NtEMSAXrBbK9cJezMFrqph26niDW4vGFTM",
+      "permission": "9zmrAA3gecUbnPLkVxb6R1nAKLJ56rP7axjuJeznpVdM",
+      "resultDevnet": {
+        "exists": true,
+        "owner": "DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh",
+        "lamports": 816277,
+        "executable": false,
+        "dataLength": 187
+      },
+      "resultTeeBare": {
+        "exists": true,
+        "owner": "5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC",
+        "lamports": 816277,
+        "executable": false,
+        "dataLength": 187
+      },
+      "resultTeeAuthed": {
+        "exists": true,
+        "owner": "5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC",
+        "lamports": 816277,
+        "executable": false,
+        "dataLength": 187
+      },
+      "permissionDevnet": {
+        "exists": false
+      },
+      "permissionTeeBare": {
+        "exists": false
+      },
+      "permissionTeeAuthed": {
+        "exists": false
+      }
+    }
+  }
+}

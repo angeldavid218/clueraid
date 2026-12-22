@@ -1,0 +1,52 @@
+{
+  "label": "introspection fixture nested on TEE",
+  "result": {
+    "context": {
+      "slot": 1114759185
+    },
+    "value": {
+      "accounts": null,
+      "err": {
+        "InstructionError": [
+          0,
+          {
+            "Custom": 1107361799
+          }
+        ]
+      },
+      "fee": null,
+      "innerInstructions": [
+        {
+          "index": 0,
+          "instructions": [
+            {
+              "accounts": [
+                "Sysvar1nstructions1111111111111111111111111"
+              ],
+              "data": "H",
+              "programId": "E4bKvhdGPML9ThT8ypCbhjWVmsPgius57sZYsLyokwem",
+              "stackHeight": 2
+            }
+          ]
+        }
+      ],
+      "loadedAccountsDataSize": null,
+      "loadedAddresses": null,
+      "logs": [
+        "Program E4bKvhdGPML9ThT8ypCbhjWVmsPgius57sZYsLyokwem invoke [1]",
+        "Program E4bKvhdGPML9ThT8ypCbhjWVmsPgius57sZYsLyokwem invoke [2]",
+        "Program E4bKvhdGPML9ThT8ypCbhjWVmsPgius57sZYsLyokwem consumed 1889 of 197636 compute units",
+        "Program E4bKvhdGPML9ThT8ypCbhjWVmsPgius57sZYsLyokwem failed: custom program error: 0x42010007",
+        "Program E4bKvhdGPML9ThT8ypCbhjWVmsPgius57sZYsLyokwem consumed 4253 of 200000 compute units",
+        "Program E4bKvhdGPML9ThT8ypCbhjWVmsPgius57sZYsLyokwem failed: custom program error: 0x42010007"
+      ],
+      "postBalances": null,
+      "postTokenBalances": null,
+      "preBalances": null,
+      "preTokenBalances": null,
+      "replacementBlockhash": null,
+      "returnData": null,
+      "unitsConsumed": 4253
+    }
+  }
+}

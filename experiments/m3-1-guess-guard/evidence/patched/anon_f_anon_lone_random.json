@@ -1,0 +1,27 @@
+{
+  "label": "F anon lone random",
+  "result": {
+    "context": {
+      "slot": 1114765433
+    },
+    "value": {
+      "accounts": null,
+      "err": null,
+      "fee": null,
+      "innerInstructions": null,
+      "loadedAccountsDataSize": null,
+      "loadedAddresses": null,
+      "logs": [],
+      "postBalances": null,
+      "postTokenBalances": null,
+      "preBalances": null,
+      "preTokenBalances": null,
+      "replacementBlockhash": {
+        "blockhash": "3sZMzijAqux1BmWGL6pRsoHjM48QKLPMFRyktQTnReJk",
+        "lastValidBlockHeight": 1114771432
+      },
+      "returnData": null,
+      "unitsConsumed": 0
+    }
+  }
+}

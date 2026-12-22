@@ -1,0 +1,7 @@
+Program Id: HFDCAw9X4o8tGP4BMffXTwzW4fjP9Xvv6hCJBGwyTtP1
+Owner: BPFLoaderUpgradeab1e11111111111111111111111
+ProgramData Address: EnhjC2ybVxxwNCb72pBD6aYaGfSdZQpL5itPJtakffM6
+Authority: FrD3NjeseBMDGET5UsKFMmL3MpSvrxJfwpqDxg5NzNdv
+Last Deployed In Slot: 535713795
+Data Length: 179984 (0x2bf10) bytes
+Balance: 0.463904275 SOL

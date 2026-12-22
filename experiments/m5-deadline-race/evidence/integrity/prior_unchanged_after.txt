@@ -1,0 +1,6 @@
+Rechecked after the M5 run, before writing the M5 milestone documents.
+
+prior_experiments_before.sha256: 442 files, all OK
+prior_docs_before.sha256: 20 files, all OK
+
+The M5 milestone documents are new files and are not in the before snapshot.

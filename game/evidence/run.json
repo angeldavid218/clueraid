@@ -1,0 +1,2421 @@
+{
+  "programId": "Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2",
+  "cluster": "devnet",
+  "tee": "https://devnet-tee.magicblock.app",
+  "phases": {
+    "setup": {
+      "finishedAt": "2026-12-22T03:29:41.467Z"
+    },
+    "l1": {
+      "finishedAt": "2026-12-22T03:29:54.649Z"
+    },
+    "happy": {
+      "finishedAt": "2026-12-22T03:30:29.285Z"
+    },
+    "refund": {
+      "finishedAt": "2026-12-22T03:32:16.847Z"
+    },
+    "adversarial": {
+      "finishedAt": "2026-12-22T03:37:31.119Z"
+    }
+  },
+  "steps": [
+    {
+      "layer": "devnet",
+      "label": "fund test wallets",
+      "signature": "x9XL7DBfHx3Jnw2xvmt72K7BNro9s4YTgvDTGvuiANQUAfvwVALVJifiPuA7rKLQAVmn9pkaAUM8RFQDDvgv4Mz",
+      "slot": 535728534,
+      "ok": true,
+      "err": null,
+      "errorCode": null,
+      "errorNumber": null,
+      "custom": null,
+      "file": "tx_l1_fund_test_wallets.json",
+      "logs": [
+        "Program ComputeBudget111111111111111111111111111111 invoke [1]",
+        "Program ComputeBudget111111111111111111111111111111 success",
+        "Program 11111111111111111111111111111111 invoke [1]",
+        "Program 11111111111111111111111111111111 success",
+        "Program 11111111111111111111111111111111 invoke [1]",
+        "Program 11111111111111111111111111111111 success",
+        "Program 11111111111111111111111111111111 invoke [1]",
+        "Program 11111111111111111111111111111111 success",
+        "Program 11111111111111111111111111111111 invoke [1]",
+        "Program 11111111111111111111111111111111 success"
+      ],
+      "pass": true
+    },
+    {
+      "layer": "devnet",
+      "label": "validator initialize_and_delegate",
+      "signature": "BK35SnrDsMHrkUt6AFCssheAE1iowKXLsfsUD8Wr5LQ7LpKHSN5z7zbXLt7tRj4zeVkDks7bEow9gcXodTBDknG",
+      "slot": 535728577,
+      "ok": false,
+      "err": {
+        "InstructionError": [
+          1,
+          {
+            "Custom": 6000
+          }
+        ]
+      },
+      "errorCode": "Program log: AnchorError thrown in programs/clueraid/src/lib.rs:92. Error Code: WrongValidator. Error Number: 6000. Error Message: validator is not the public tee.",
+      "errorNumber": "Program log: AnchorError thrown in programs/clueraid/src/lib.rs:92. Error Code: WrongValidator. Error Number: 6000. Error Message: validator is not the public tee.",
+      "custom": "Program Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2 failed: custom program error: 0x1770",
+      "file": "tx_l1_validator_initialize_and_delegate.json",
+      "logs": [
+        "Program ComputeBudget111111111111111111111111111111 invoke [1]",
+        "Program ComputeBudget111111111111111111111111111111 success",
+        "Program Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2 invoke [1]",
+        "Program log: Instruction: InitializeAndDelegate",
+        "Program 11111111111111111111111111111111 invoke [2]",
+        "Program 11111111111111111111111111111111 success",
+        "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL invoke [2]",
+        "Program log: Create",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [3]",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 179 of 1374166 compute units",
+        "Program return: TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA pQAAAAAAAAA=",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success",
+        "Program 11111111111111111111111111111111 invoke [3]",
+        "Program 11111111111111111111111111111111 success",
+        "Program log: Initialize the associated token account",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [3]",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 37 of 1369077 compute units",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [3]",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 233 of 1366614 compute units",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success",
+        "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL consumed 13510 of 1379587 compute units",
+        "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL success",
+        "Program log: AnchorError thrown in programs/clueraid/src/lib.rs:92. Error Code: WrongValidator. Error Number: 6000. Error Message: validator is not the public tee.",
+        "Program Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2 consumed 58346 of 1399850 compute units",
+        "Program Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2 failed: custom program error: 0x1770"
+      ],
+      "code": 6000,
+      "hex": "0x1770",
+      "matchedByName": true,
+      "matchedByCode": true,
+      "ownerFail": false,
+      "pass": true
+    },
+    {
+      "layer": "devnet",
+      "label": "l1 initialize_and_delegate",
+      "signature": "5TtEnbcAok9qZwk8E5vH3LfbLYmcUC1Xf8CyE6bxqwiBzjensyk2pfSnQ8KcNHqAUouuVVxEp21Z4arujHiYp5og",
+      "slot": 535728586,
+      "ok": true,
+      "err": null,
+      "errorCode": null,
+      "errorNumber": null,
+      "custom": null,
+      "file": "tx_l1_l1_initialize_and_delegate.json",
+      "logs": [
+        "Program ComputeBudget111111111111111111111111111111 invoke [1]",
+        "Program ComputeBudget111111111111111111111111111111 success",
+        "Program Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2 invoke [1]",
+        "Program log: Instruction: InitializeAndDelegate",
+        "Program 11111111111111111111111111111111 invoke [2]",
+        "Program 11111111111111111111111111111111 success",
+        "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL invoke [2]",
+        "Program log: Create",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [3]",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 179 of 1374166 compute units",
+        "Program return: TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA pQAAAAAAAAA=",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success",
+        "Program 11111111111111111111111111111111 invoke [3]",
+        "Program 11111111111111111111111111111111 success",
+        "Program log: Initialize the associated token account",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [3]",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 37 of 1369077 compute units",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [3]",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 233 of 1366614 compute units",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success",
+        "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL consumed 13510 of 1379587 compute units",
+        "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL success",
+        "Program 11111111111111111111111111111111 invoke [2]",
+        "Program 11111111111111111111111111111111 success",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 105 of 1325417 compute units",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success",
+        "Program 11111111111111111111111111111111 invoke [2]",
+        "Program 11111111111111111111111111111111 success",
+        "Program 11111111111111111111111111111111 invoke [2]",
+        "Program 11111111111111111111111111111111 success",
+        "Program DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh invoke [2]",
+        "Program 11111111111111111111111111111111 invoke [3]",
+        "Program 11111111111111111111111111111111 success",
+        "Program 11111111111111111111111111111111 invoke [3]",
+        "Program 11111111111111111111111111111111 success",
+        "Program DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh consumed 16044 of 1305666 compute units",
+        "Program DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh success",
+        "Program Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2 consumed 113014 of 1399850 compute units",
+        "Program Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2 success"
+      ],
+      "pass": true
+    },
+    {
+      "layer": "devnet",
+      "label": "l1 seal_answer on L1",
+      "signature": "342FLgQ2uwYa9h9HNgHwMQxdYh2jauEG7guc54jV3NgkNMGb41e3U44twk2qSqpYnBEm1nsmoJ5EyH28aNoKvaVg",
+      "slot": 535728592,
+      "ok": false,
+      "err": {
+        "InstructionError": [
+          1,
+          {
+            "Custom": 3007
+          }
+        ]
+      },
+      "errorCode": "Program log: AnchorError caused by account: session. Error Code: AccountOwnedByWrongProgram. Error Number: 3007. Error Message: The given account is owned by a different program than expected.",
+      "errorNumber": "Program log: AnchorError caused by account: session. Error Code: AccountOwnedByWrongProgram. Error Number: 3007. Error Message: The given account is owned by a different program than expected.",
+      "custom": "Program Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2 failed: custom program error: 0xbbf",
+      "file": "tx_l1_l1_seal_answer_on_l1.json",
+      "logs": [
+        "Program ComputeBudget111111111111111111111111111111 invoke [1]",
+        "Program ComputeBudget111111111111111111111111111111 success",
+        "Program Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2 invoke [1]",
+        "Program log: Instruction: SealAnswer",
+        "Program log: AnchorError caused by account: session. Error Code: AccountOwnedByWrongProgram. Error Number: 3007. Error Message: The given account is owned by a different program than expected.",
+        "Program log: Left:",
+        "Program log: DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh",
+        "Program log: Right:",
+        "Program log: Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2",
+        "Program Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2 consumed 5309 of 1399850 compute units",
+        "Program Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2 failed: custom program error: 0xbbf"
+      ],
+      "hex": null,
+      "matchedByName": true,
+      "matchedByCode": false,
+      "ownerFail": true,
+      "pass": true
+    },
+    {
+      "layer": "devnet",
+      "label": "l1 submit_guess on L1",
+      "signature": "4nBi1QwYHd2LECQn1V3QUtkdVcidcPRRZ7abRLWwWN7JJd72xszzYRQd1w3CMaZN3kdNTuJv7PWxWAENYz4Fi8zx",
+      "slot": 535728601,
+      "ok": false,
+      "err": {
+        "InstructionError": [
+          0,
+          {
+            "Custom": 3007
+          }
+        ]
+      },
+      "errorCode": "Program log: AnchorError caused by account: session. Error Code: AccountOwnedByWrongProgram. Error Number: 3007. Error Message: The given account is owned by a different program than expected.",
+      "errorNumber": "Program log: AnchorError caused by account: session. Error Code: AccountOwnedByWrongProgram. Error Number: 3007. Error Message: The given account is owned by a different program than expected.",
+      "custom": "Program Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2 failed: custom program error: 0xbbf",
+      "file": "tx_l1_l1_submit_guess_on_l1.json",
+      "logs": [
+        "Program Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2 invoke [1]",
+        "Program log: Instruction: SubmitGuess",
+        "Program log: AnchorError caused by account: session. Error Code: AccountOwnedByWrongProgram. Error Number: 3007. Error Message: The given account is owned by a different program than expected.",
+        "Program log: Left:",
+        "Program log: DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh",
+        "Program log: Right:",
+        "Program log: Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2",
+        "Program Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2 consumed 5352 of 200000 compute units",
+        "Program Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2 failed: custom program error: 0xbbf"
+      ],
+      "hex": null,
+      "matchedByName": false,
+      "matchedByCode": false,
+      "ownerFail": false,
+      "pass": true
+    },
+    {
+      "layer": "devnet",
+      "label": "l1 finalize while delegated",
+      "signature": "CDrEuLnPKxjVCddthXLUhHptJuwtFMDgbJ3JZfaq1tJbDUCFAa4hFVUbcSNoDRdgxzWFAvJRRPTgQw4AuEeTwLV",
+      "slot": 535728605,
+      "ok": false,
+      "err": {
+        "InstructionError": [
+          1,
+          {
+            "Custom": 3007
+          }
+        ]
+      },
+      "errorCode": "Program log: AnchorError caused by account: session. Error Code: AccountOwnedByWrongProgram. Error Number: 3007. Error Message: The given account is owned by a different program than expected.",
+      "errorNumber": "Program log: AnchorError caused by account: session. Error Code: AccountOwnedByWrongProgram. Error Number: 3007. Error Message: The given account is owned by a different program than expected.",
+      "custom": "Program Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2 failed: custom program error: 0xbbf",
+      "file": "tx_l1_l1_finalize_while_delegated.json",
+      "logs": [
+        "Program ComputeBudget111111111111111111111111111111 invoke [1]",
+        "Program ComputeBudget111111111111111111111111111111 success",
+        "Program Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2 invoke [1]",
+        "Program log: Instruction: Finalize",
+        "Program log: AnchorError caused by account: session. Error Code: AccountOwnedByWrongProgram. Error Number: 3007. Error Message: The given account is owned by a different program than expected.",
+        "Program log: Left:",
+        "Program log: DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh",
+        "Program log: Right:",
+        "Program log: Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2",
+        "Program Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2 consumed 6778 of 1399850 compute units",
+        "Program Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2 failed: custom program error: 0xbbf"
+      ],
+      "hex": null,
+      "matchedByName": true,
+      "matchedByCode": false,
+      "ownerFail": true,
+      "pass": true
+    },
+    {
+      "layer": "devnet",
+      "label": "l1 refund before deadline",
+      "signature": "LaDo9qY87avAtNQmf4maP9ckMzvvDjpjQvxmMKhnzZHSiGp2WWzkdrJVpTgE7YkitYfQ6EeevohmJCvewUSRUJt",
+      "slot": 535728609,
+      "ok": false,
+      "err": {
+        "InstructionError": [
+          1,
+          {
+            "Custom": 6040
+          }
+        ]
+      },
+      "errorCode": "Program log: AnchorError thrown in programs/clueraid/src/lib.rs:530. Error Code: NotExpired. Error Number: 6040. Error Message: deadline has not passed.",
+      "errorNumber": "Program log: AnchorError thrown in programs/clueraid/src/lib.rs:530. Error Code: NotExpired. Error Number: 6040. Error Message: deadline has not passed.",
+      "custom": "Program Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2 failed: custom program error: 0x1798",
+      "file": "tx_l1_l1_refund_before_deadline.json",
+      "logs": [
+        "Program ComputeBudget111111111111111111111111111111 invoke [1]",
+        "Program ComputeBudget111111111111111111111111111111 success",
+        "Program Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2 invoke [1]",
+        "Program log: Instruction: Refund",
+        "Program log: AnchorError thrown in programs/clueraid/src/lib.rs:530. Error Code: NotExpired. Error Number: 6040. Error Message: deadline has not passed.",
+        "Program Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2 consumed 22581 of 1399850 compute units",
+        "Program Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2 failed: custom program error: 0x1798"
+      ],
+      "code": 6040,
+      "hex": "0x1798",
+      "matchedByName": true,
+      "matchedByCode": true,
+      "ownerFail": false,
+      "pass": true
+    },
+    {
+      "layer": "devnet",
+      "label": "happy initialize_and_delegate",
+      "signature": "4f5ecWnFcU77sDrJphS4ufHiwU42ELZ5pho3oxB7YZzAQe4ebwYt9C96Jj13YHejBuxANoQghLvLR9Y5j5sZvL97",
+      "slot": 535728632,
+      "ok": true,
+      "err": null,
+      "errorCode": null,
+      "errorNumber": null,
+      "custom": null,
+      "file": "tx_l1_happy_initialize_and_delegate.json",
+      "logs": [
+        "Program ComputeBudget111111111111111111111111111111 invoke [1]",
+        "Program ComputeBudget111111111111111111111111111111 success",
+        "Program Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2 invoke [1]",
+        "Program log: Instruction: InitializeAndDelegate",
+        "Program 11111111111111111111111111111111 invoke [2]",
+        "Program 11111111111111111111111111111111 success",
+        "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL invoke [2]",
+        "Program log: Create",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [3]",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 179 of 1372666 compute units",
+        "Program return: TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA pQAAAAAAAAA=",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success",
+        "Program 11111111111111111111111111111111 invoke [3]",
+        "Program 11111111111111111111111111111111 success",
+        "Program log: Initialize the associated token account",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [3]",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 37 of 1367577 compute units",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [3]",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 233 of 1365114 compute units",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success",
+        "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL consumed 13510 of 1378087 compute units",
+        "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL success",
+        "Program 11111111111111111111111111111111 invoke [2]",
+        "Program 11111111111111111111111111111111 success",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 105 of 1313417 compute units",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success",
+        "Program 11111111111111111111111111111111 invoke [2]",
+        "Program 11111111111111111111111111111111 success",
+        "Program 11111111111111111111111111111111 invoke [2]",
+        "Program 11111111111111111111111111111111 success",
+        "Program DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh invoke [2]",
+        "Program 11111111111111111111111111111111 invoke [3]",
+        "Program 11111111111111111111111111111111 success",
+        "Program 11111111111111111111111111111111 invoke [3]",
+        "Program 11111111111111111111111111111111 success",
+        "Program DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh consumed 25044 of 1290666 compute units",
+        "Program DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh success",
+        "Program Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2 consumed 137014 of 1399850 compute units",
+        "Program Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2 success"
+      ],
+      "pass": true
+    },
+    {
+      "layer": "tee",
+      "label": "happy init_permission",
+      "sender": "creator",
+      "feePayer": "GdDxLa1MHLhXwB7cjWSeTmPucf11sgj8AZYVcazUeENW",
+      "signature": "58UoHgsZJbwMSSan3eY26G6cUc9vERFpGcu1fGtyd9xngaoQbg23xEuJsbqRgCmwDUdWShTjErmXtoRLHGsgYt3g",
+      "ok": true,
+      "err": null,
+      "slot": null,
+      "pass": true
+    },
+    {
+      "layer": "tee",
+      "label": "happy set_private",
+      "sender": "creator",
+      "feePayer": "GdDxLa1MHLhXwB7cjWSeTmPucf11sgj8AZYVcazUeENW",
+      "signature": "2xqYm26dY9H3722KRPwPdfdzoDtVkjdQVTpanecn6HoGbBpPL6fhAe7x2t8mu568TCSDaCmVJRyv7ZkvBxxkF2bu",
+      "ok": true,
+      "err": null,
+      "slot": null,
+      "pass": true
+    },
+    {
+      "layer": "tee",
+      "label": "happy seal_answer",
+      "sender": "creator",
+      "feePayer": "GdDxLa1MHLhXwB7cjWSeTmPucf11sgj8AZYVcazUeENW",
+      "signature": "KMjxHQuAPxcneauna74e9UnmGaJPsnqEHLG1RXQAVzueCfUoRLRM6ki7guecNur1vTuucqg55Lwgr5GvpgVBeke",
+      "ok": true,
+      "err": null,
+      "slot": null,
+      "pass": true
+    },
+    {
+      "layer": "tee",
+      "label": "happy wrong guess player A",
+      "sender": "playerA",
+      "feePayer": "CSDxtS6Gs2XbNPtLuuAGDVScEEdevPhZb2vHQvWwSs66",
+      "signature": "4geu3tsAmFvZgr7UKcxknbPzvXfEkP7Ub3pTjnDVs815peCptHok1qKwLNtwmgjKnzKnh4XH8261ggYURGSJ8BJz",
+      "ok": true,
+      "err": null,
+      "slot": null,
+      "pass": true
+    },
+    {
+      "layer": "tee",
+      "label": "happy winning guess player B",
+      "sender": "playerB",
+      "feePayer": "8kr7t7ea3B5e67JjhrG4KT8PLDCV8mtzTXeXgZ8JzTLB",
+      "signature": "4G3bhX3Xx4w5pvN7khWVJcHxDmkrxVJEpohdvoMy7Q2z2cvnH384sMt2iGeTk8gca47RGaUHMeatE2GrFwgmKUbW",
+      "ok": true,
+      "err": null,
+      "slot": null,
+      "pass": true
+    },
+    {
+      "layer": "tee",
+      "label": "happy sanitize by stranger",
+      "sender": "stranger",
+      "feePayer": "9Jxbz2cEyD33zQvCgsB46TNN2qBxieUBTYqqDfk9Hbxp",
+      "signature": "3fdgsNCgsQyoYu8B7VzqAR3xLMWWewra19f8zzoJJoPQt87r8GmQs94LsQPAQPvaiHfjcXcwKgGSBR96j6SB4KxP",
+      "ok": true,
+      "err": null,
+      "slot": null,
+      "pass": true
+    },
+    {
+      "layer": "tee",
+      "label": "happy undelegate by player A",
+      "sender": "playerA",
+      "feePayer": "CSDxtS6Gs2XbNPtLuuAGDVScEEdevPhZb2vHQvWwSs66",
+      "signature": "4iFCAKVfmbUdKh6NWNrpoguGfJYUM8HAZtGY4Frhz9bzQhZhLoVAXmVKTBvGbPVC7Z5aR9AvdEAzuYUfwEYaaANe",
+      "ok": true,
+      "err": null,
+      "slot": null,
+      "pass": true
+    },
+    {
+      "layer": "devnet",
+      "label": "happy finalize",
+      "signature": "5ga1JYnhKphUTng2q2zS6zZXSGqnQTnLrbxuKg5xH1GnFtaDxb1aR5LQaS5UicqdsxKAjbT9ACmW5cMa3DnNLmLU",
+      "slot": 535728724,
+      "ok": true,
+      "err": null,
+      "errorCode": null,
+      "errorNumber": null,
+      "custom": null,
+      "file": "tx_l1_happy_finalize.json",
+      "logs": [
+        "Program ComputeBudget111111111111111111111111111111 invoke [1]",
+        "Program ComputeBudget111111111111111111111111111111 success",
+        "Program Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2 invoke [1]",
+        "Program log: Instruction: Finalize",
+        "Program Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2 consumed 12604 of 1399850 compute units",
+        "Program Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2 success"
+      ],
+      "pass": true
+    },
+    {
+      "layer": "devnet",
+      "label": "happy stranger claim",
+      "signature": "MCtxP6dSRazGMVwmN5GXvF2BnkSZv7SJ3t9XzeNXNFTVGCVD67ngttuL7c94hyV49jwvd1zzBQqCZ9H9gkSARh3",
+      "slot": 535728730,
+      "ok": false,
+      "err": {
+        "InstructionError": [
+          1,
+          {
+            "Custom": 6042
+          }
+        ]
+      },
+      "errorCode": "Program log: AnchorError caused by account: destination. Error Code: BadDestination. Error Number: 6042. Error Message: destination token account is not allowed.",
+      "errorNumber": "Program log: AnchorError caused by account: destination. Error Code: BadDestination. Error Number: 6042. Error Message: destination token account is not allowed.",
+      "custom": "Program Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2 failed: custom program error: 0x179a",
+      "file": "tx_l1_happy_stranger_claim.json",
+      "logs": [
+        "Program ComputeBudget111111111111111111111111111111 invoke [1]",
+        "Program ComputeBudget111111111111111111111111111111 success",
+        "Program Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2 invoke [1]",
+        "Program log: Instruction: Claim",
+        "Program log: AnchorError caused by account: destination. Error Code: BadDestination. Error Number: 6042. Error Message: destination token account is not allowed.",
+        "Program Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2 consumed 14670 of 1399850 compute units",
+        "Program Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2 failed: custom program error: 0x179a"
+      ],
+      "hex": null,
+      "matchedByName": false,
+      "matchedByCode": false,
+      "ownerFail": false,
+      "pass": true
+    },
+    {
+      "layer": "devnet",
+      "label": "happy winner claim",
+      "signature": "3kaggmFL3CLjqeCv9Ya3naKjmBhQag1USpab357sF3bBcX8rGERfD5hitY9GbAnr59og7x3EqSBt4rxUYwFnB3jX",
+      "slot": 535728735,
+      "ok": true,
+      "err": null,
+      "errorCode": null,
+      "errorNumber": null,
+      "custom": null,
+      "file": "tx_l1_happy_winner_claim.json",
+      "logs": [
+        "Program ComputeBudget111111111111111111111111111111 invoke [1]",
+        "Program ComputeBudget111111111111111111111111111111 success",
+        "Program Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2 invoke [1]",
+        "Program log: Instruction: Claim",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 105 of 1385152 compute units",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success",
+        "Program Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2 consumed 16633 of 1399850 compute units",
+        "Program Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2 success"
+      ],
+      "pass": true
+    },
+    {
+      "layer": "devnet",
+      "label": "happy claim twice",
+      "signature": "3RosH2MmLB4r6FQSA7aV4SUN2X2JWqapYwL3ZALV33Q8bKFim1yt7CYbqX9ZNYJXXNi9uJYiU7w8mxA4CFn5cpoj",
+      "slot": 535728741,
+      "ok": false,
+      "err": {
+        "InstructionError": [
+          1,
+          {
+            "Custom": 6039
+          }
+        ]
+      },
+      "errorCode": "Program log: AnchorError thrown in programs/clueraid/src/lib.rs:493. Error Code: NotSettled. Error Number: 6039. Error Message: challenge is not settled.",
+      "errorNumber": "Program log: AnchorError thrown in programs/clueraid/src/lib.rs:493. Error Code: NotSettled. Error Number: 6039. Error Message: challenge is not settled.",
+      "custom": "Program Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2 failed: custom program error: 0x1797",
+      "file": "tx_l1_happy_claim_twice.json",
+      "logs": [
+        "Program ComputeBudget111111111111111111111111111111 invoke [1]",
+        "Program ComputeBudget111111111111111111111111111111 success",
+        "Program Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2 invoke [1]",
+        "Program log: Instruction: Claim",
+        "Program log: AnchorError thrown in programs/clueraid/src/lib.rs:493. Error Code: NotSettled. Error Number: 6039. Error Message: challenge is not settled.",
+        "Program Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2 consumed 14870 of 1399850 compute units",
+        "Program Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2 failed: custom program error: 0x1797"
+      ],
+      "code": 6039,
+      "hex": "0x1797",
+      "matchedByName": true,
+      "matchedByCode": true,
+      "ownerFail": false,
+      "pass": true
+    },
+    {
+      "layer": "devnet",
+      "label": "happy refund after claim",
+      "signature": "YzHBKHujHvkmEVnBJNV6GwStD1RfapYu76orZkcGbopzH2uis6mSg6XDV4YpdNaPhDvCsAENghLNdAp26oZssSD",
+      "slot": 535728754,
+      "ok": false,
+      "err": {
+        "InstructionError": [
+          1,
+          {
+            "Custom": 6038
+          }
+        ]
+      },
+      "errorCode": "Program log: AnchorError thrown in programs/clueraid/src/lib.rs:528. Error Code: NotActive. Error Number: 6038. Error Message: challenge is not active.",
+      "errorNumber": "Program log: AnchorError thrown in programs/clueraid/src/lib.rs:528. Error Code: NotActive. Error Number: 6038. Error Message: challenge is not active.",
+      "custom": "Program Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2 failed: custom program error: 0x1796",
+      "file": "tx_l1_happy_refund_after_claim.json",
+      "logs": [
+        "Program ComputeBudget111111111111111111111111111111 invoke [1]",
+        "Program ComputeBudget111111111111111111111111111111 success",
+        "Program Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2 invoke [1]",
+        "Program log: Instruction: Refund",
+        "Program log: AnchorError thrown in programs/clueraid/src/lib.rs:528. Error Code: NotActive. Error Number: 6038. Error Message: challenge is not active.",
+        "Program Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2 consumed 14905 of 1399850 compute units",
+        "Program Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2 failed: custom program error: 0x1796"
+      ],
+      "code": 6038,
+      "hex": "0x1796",
+      "matchedByName": true,
+      "matchedByCode": true,
+      "ownerFail": false,
+      "pass": true
+    },
+    {
+      "layer": "devnet",
+      "label": "refund initialize_and_delegate",
+      "signature": "4coZHSxNLRXH4aNh6HnXRMCAu6jX8QqPx8nM8pZ5bgN6niLue29GpDRKU1gr2quJSUZgTJNnUhDD1d1qeJpjRLSw",
+      "slot": 535728783,
+      "ok": true,
+      "err": null,
+      "errorCode": null,
+      "errorNumber": null,
+      "custom": null,
+      "file": "tx_l1_refund_initialize_and_delegate.json",
+      "logs": [
+        "Program ComputeBudget111111111111111111111111111111 invoke [1]",
+        "Program ComputeBudget111111111111111111111111111111 success",
+        "Program Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2 invoke [1]",
+        "Program log: Instruction: InitializeAndDelegate",
+        "Program 11111111111111111111111111111111 invoke [2]",
+        "Program 11111111111111111111111111111111 success",
+        "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL invoke [2]",
+        "Program log: Create",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [3]",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 179 of 1348666 compute units",
+        "Program return: TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA pQAAAAAAAAA=",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success",
+        "Program 11111111111111111111111111111111 invoke [3]",
+        "Program 11111111111111111111111111111111 success",
+        "Program log: Initialize the associated token account",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [3]",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 37 of 1343577 compute units",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [3]",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 233 of 1341114 compute units",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success",
+        "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL consumed 24010 of 1364587 compute units",
+        "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL success",
+        "Program 11111111111111111111111111111111 invoke [2]",
+        "Program 11111111111111111111111111111111 success",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 105 of 1304417 compute units",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success",
+        "Program 11111111111111111111111111111111 invoke [2]",
+        "Program 11111111111111111111111111111111 success",
+        "Program 11111111111111111111111111111111 invoke [2]",
+        "Program 11111111111111111111111111111111 success",
+        "Program DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh invoke [2]",
+        "Program 11111111111111111111111111111111 invoke [3]",
+        "Program 11111111111111111111111111111111 success",
+        "Program 11111111111111111111111111111111 invoke [3]",
+        "Program 11111111111111111111111111111111 success",
+        "Program DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh consumed 17544 of 1281666 compute units",
+        "Program DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh success",
+        "Program Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2 consumed 138514 of 1399850 compute units",
+        "Program Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2 success"
+      ],
+      "pass": true
+    },
+    {
+      "layer": "tee",
+      "label": "refund init_permission",
+      "sender": "creator",
+      "feePayer": "GdDxLa1MHLhXwB7cjWSeTmPucf11sgj8AZYVcazUeENW",
+      "signature": "2pLmfK1pzGbviv1uETnz1stdw27BET3a867h51JRTdiJV1s2vbA1Fy5Fs1yYRa4Pgi5gH4g8qWu2xgF5PAdhoG3D",
+      "ok": true,
+      "err": null,
+      "slot": null,
+      "pass": true
+    },
+    {
+      "layer": "tee",
+      "label": "refund set_private",
+      "sender": "creator",
+      "feePayer": "GdDxLa1MHLhXwB7cjWSeTmPucf11sgj8AZYVcazUeENW",
+      "signature": "3MV9AyFufiNpAWffUygHL2SdvgmzGAQw9T93TBH3CwBGLaqrqvtVorDfz6VTk1HKxUx2uSqvAw1oXuYBo2im2Q9u",
+      "ok": true,
+      "err": null,
+      "slot": null,
+      "pass": true
+    },
+    {
+      "layer": "tee",
+      "label": "refund seal_answer",
+      "sender": "creator",
+      "feePayer": "GdDxLa1MHLhXwB7cjWSeTmPucf11sgj8AZYVcazUeENW",
+      "signature": "3EVbDpjFP3uujVcM7YF258qKtXoZjvJ3JXWDHPfnpy5zPmUFGgM1qwgSyGuw2Rn4gc2aN4X2PT51WzD8LveN4cBp",
+      "ok": true,
+      "err": null,
+      "slot": null,
+      "pass": true
+    },
+    {
+      "layer": "tee",
+      "label": "refund wrong guess player A",
+      "sender": "playerA",
+      "feePayer": "CSDxtS6Gs2XbNPtLuuAGDVScEEdevPhZb2vHQvWwSs66",
+      "signature": "49B1fyY4PxdJiGK8KEbtpbPGr9bT3SPgSF7q28vGbDCSDueJt5LCm2kPKdrfQLCCcu4ADnc465uXpJs3xxmXj1X6",
+      "ok": true,
+      "err": null,
+      "slot": null,
+      "pass": true
+    },
+    {
+      "layer": "tee",
+      "label": "refund winning guess player B",
+      "sender": "playerB",
+      "feePayer": "8kr7t7ea3B5e67JjhrG4KT8PLDCV8mtzTXeXgZ8JzTLB",
+      "signature": "5U9oLw3cpR27KezTyFPS5EzqYxtLt1bUhKM17ENX19uayBqnHEixADMtNMdqNoR1Cf3QanZBMEa1f7yqQmsboBM8",
+      "ok": true,
+      "err": null,
+      "slot": null,
+      "pass": true
+    },
+    {
+      "layer": "tee",
+      "label": "refund sanitize by stranger",
+      "sender": "stranger",
+      "feePayer": "9Jxbz2cEyD33zQvCgsB46TNN2qBxieUBTYqqDfk9Hbxp",
+      "signature": "5WQ3mXKJQcfn4AiffKwcf2seCXy48rhpdMNShbXWYU9fLEo3TFS8DzfydLWob2oibpNA1gCBYgiMWdsv3miJt6MY",
+      "ok": true,
+      "err": null,
+      "slot": null,
+      "pass": true
+    },
+    {
+      "layer": "devnet",
+      "label": "refund after deadline while session delegated or wiped",
+      "signature": "2GXsLFfVEg2pMW19AqioY527f61Xf5ho2T5AXfQfVnq38zB5nCdCmVBujWLiXSFak5XLaLSKcFHH6RusNGJ281cF",
+      "slot": 535729164,
+      "ok": true,
+      "err": null,
+      "errorCode": null,
+      "errorNumber": null,
+      "custom": null,
+      "file": "tx_l1_refund_after_deadline_while_session_delegated_or_wiped.json",
+      "logs": [
+        "Program ComputeBudget111111111111111111111111111111 invoke [1]",
+        "Program ComputeBudget111111111111111111111111111111 success",
+        "Program Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2 invoke [1]",
+        "Program log: Instruction: Refund",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 105 of 1384973 compute units",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success",
+        "Program Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2 consumed 16811 of 1399850 compute units",
+        "Program Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2 success"
+      ],
+      "pass": true
+    },
+    {
+      "layer": "devnet",
+      "label": "refund twice",
+      "signature": "67Wo7FqzTwiFbAgYCRWupG37Bee7aAUhRF1UvUzgFU6d4D9jtH4kVcNk2eGpSTwp1MWsztBhVVjxxceoLR2zmXUd",
+      "slot": 535729169,
+      "ok": false,
+      "err": {
+        "InstructionError": [
+          1,
+          {
+            "Custom": 6038
+          }
+        ]
+      },
+      "errorCode": "Program log: AnchorError thrown in programs/clueraid/src/lib.rs:528. Error Code: NotActive. Error Number: 6038. Error Message: challenge is not active.",
+      "errorNumber": "Program log: AnchorError thrown in programs/clueraid/src/lib.rs:528. Error Code: NotActive. Error Number: 6038. Error Message: challenge is not active.",
+      "custom": "Program Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2 failed: custom program error: 0x1796",
+      "file": "tx_l1_refund_twice.json",
+      "logs": [
+        "Program ComputeBudget111111111111111111111111111111 invoke [1]",
+        "Program ComputeBudget111111111111111111111111111111 success",
+        "Program Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2 invoke [1]",
+        "Program log: Instruction: Refund",
+        "Program log: AnchorError thrown in programs/clueraid/src/lib.rs:528. Error Code: NotActive. Error Number: 6038. Error Message: challenge is not active.",
+        "Program Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2 consumed 14905 of 1399850 compute units",
+        "Program Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2 failed: custom program error: 0x1796"
+      ],
+      "code": 6038,
+      "hex": "0x1796",
+      "matchedByName": true,
+      "matchedByCode": true,
+      "ownerFail": false,
+      "pass": true
+    },
+    {
+      "layer": "tee",
+      "label": "refund late undelegate after refund",
+      "sender": "playerA",
+      "feePayer": "CSDxtS6Gs2XbNPtLuuAGDVScEEdevPhZb2vHQvWwSs66",
+      "signature": "98zLhxyNySYKpgHvvXfdG6uokyLLJa7CwyU5drbuPksMamSoq28jFvunMTggptHvAKzx59JfTTJhPEuEr8f8sBd",
+      "ok": true,
+      "err": null,
+      "slot": null,
+      "pass": true
+    },
+    {
+      "layer": "devnet",
+      "label": "finalize after refund",
+      "signature": "QQ9p9vSm6nxQmGgEUBzQ9HKNLnXreZ2hcgkWREfWun4EkJkJwciGYWjNVFK4WTVKXVFdft7szaGuviaYFVEiT3p",
+      "slot": 535729200,
+      "ok": false,
+      "err": {
+        "InstructionError": [
+          1,
+          {
+            "Custom": 6038
+          }
+        ]
+      },
+      "errorCode": "Program log: AnchorError thrown in programs/clueraid/src/lib.rs:447. Error Code: NotActive. Error Number: 6038. Error Message: challenge is not active.",
+      "errorNumber": "Program log: AnchorError thrown in programs/clueraid/src/lib.rs:447. Error Code: NotActive. Error Number: 6038. Error Message: challenge is not active.",
+      "custom": "Program Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2 failed: custom program error: 0x1796",
+      "file": "tx_l1_finalize_after_refund.json",
+      "logs": [
+        "Program ComputeBudget111111111111111111111111111111 invoke [1]",
+        "Program ComputeBudget111111111111111111111111111111 success",
+        "Program Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2 invoke [1]",
+        "Program log: Instruction: Finalize",
+        "Program log: AnchorError thrown in programs/clueraid/src/lib.rs:447. Error Code: NotActive. Error Number: 6038. Error Message: challenge is not active.",
+        "Program Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2 consumed 15090 of 1399850 compute units",
+        "Program Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2 failed: custom program error: 0x1796"
+      ],
+      "code": 6038,
+      "hex": "0x1796",
+      "matchedByName": true,
+      "matchedByCode": true,
+      "ownerFail": false,
+      "pass": true
+    },
+    {
+      "layer": "devnet",
+      "label": "claim after refund",
+      "signature": "6NfqXgnggegUCcP7gsLeRM6h6iUrrDhs2SCw8Xm3vWsp5sDQJfco8j2LBY8c2ozFsBePCGqaxRPWNYD4AarSh5n",
+      "slot": 535729205,
+      "ok": false,
+      "err": {
+        "InstructionError": [
+          1,
+          {
+            "Custom": 6042
+          }
+        ]
+      },
+      "errorCode": "Program log: AnchorError caused by account: destination. Error Code: BadDestination. Error Number: 6042. Error Message: destination token account is not allowed.",
+      "errorNumber": "Program log: AnchorError caused by account: destination. Error Code: BadDestination. Error Number: 6042. Error Message: destination token account is not allowed.",
+      "custom": "Program Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2 failed: custom program error: 0x179a",
+      "file": "tx_l1_claim_after_refund.json",
+      "logs": [
+        "Program ComputeBudget111111111111111111111111111111 invoke [1]",
+        "Program ComputeBudget111111111111111111111111111111 success",
+        "Program Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2 invoke [1]",
+        "Program log: Instruction: Claim",
+        "Program log: AnchorError caused by account: destination. Error Code: BadDestination. Error Number: 6042. Error Message: destination token account is not allowed.",
+        "Program Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2 consumed 14670 of 1399850 compute units",
+        "Program Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2 failed: custom program error: 0x179a"
+      ],
+      "hex": null,
+      "matchedByName": false,
+      "matchedByCode": false,
+      "ownerFail": false,
+      "pass": true
+    },
+    {
+      "layer": "devnet",
+      "label": "race1 initialize_and_delegate",
+      "signature": "4B6xWqGBVi8pH7k8pCS62E6yNnFUHtV2ibzxSyCK9AR6vJgVLzPnn189mz8XuAEscdKXAw8B9furr2xVDp6KNgQD",
+      "slot": 535729242,
+      "ok": true,
+      "err": null,
+      "errorCode": null,
+      "errorNumber": null,
+      "custom": null,
+      "file": "tx_l1_race1_initialize_and_delegate.json",
+      "logs": [
+        "Program ComputeBudget111111111111111111111111111111 invoke [1]",
+        "Program ComputeBudget111111111111111111111111111111 success",
+        "Program Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2 invoke [1]",
+        "Program log: Instruction: InitializeAndDelegate",
+        "Program 11111111111111111111111111111111 invoke [2]",
+        "Program 11111111111111111111111111111111 success",
+        "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL invoke [2]",
+        "Program log: Create",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [3]",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 179 of 1374166 compute units",
+        "Program return: TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA pQAAAAAAAAA=",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success",
+        "Program 11111111111111111111111111111111 invoke [3]",
+        "Program 11111111111111111111111111111111 success",
+        "Program log: Initialize the associated token account",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [3]",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 37 of 1369077 compute units",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [3]",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 233 of 1366614 compute units",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success",
+        "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL consumed 13510 of 1379587 compute units",
+        "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL success",
+        "Program 11111111111111111111111111111111 invoke [2]",
+        "Program 11111111111111111111111111111111 success",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 105 of 1325417 compute units",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success",
+        "Program 11111111111111111111111111111111 invoke [2]",
+        "Program 11111111111111111111111111111111 success",
+        "Program 11111111111111111111111111111111 invoke [2]",
+        "Program 11111111111111111111111111111111 success",
+        "Program DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh invoke [2]",
+        "Program 11111111111111111111111111111111 invoke [3]",
+        "Program 11111111111111111111111111111111 success",
+        "Program 11111111111111111111111111111111 invoke [3]",
+        "Program 11111111111111111111111111111111 success",
+        "Program DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh consumed 16044 of 1302666 compute units",
+        "Program DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh success",
+        "Program Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2 consumed 116014 of 1399850 compute units",
+        "Program Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2 success"
+      ],
+      "pass": true
+    },
+    {
+      "layer": "tee",
+      "label": "race1 init_permission",
+      "sender": "creator",
+      "feePayer": "GdDxLa1MHLhXwB7cjWSeTmPucf11sgj8AZYVcazUeENW",
+      "signature": "2kqJTVeGBaEUvtFkAddSrKMGN9jCfqSFgjEMcKrbDWRpTEx3tTzRVHrWh2XpG9FwBTPkLuMLt28UxH2iNSXMnw3r",
+      "ok": true,
+      "err": null,
+      "slot": null,
+      "pass": true
+    },
+    {
+      "layer": "tee",
+      "label": "race1 set_private",
+      "sender": "creator",
+      "feePayer": "GdDxLa1MHLhXwB7cjWSeTmPucf11sgj8AZYVcazUeENW",
+      "signature": "5TpX4Ys47Ve7r3mz4jtLYWy2RZ9o16rgQm1tqh4CYNzpG6xfCFhd7Ck4dGpBoLYqSYcUd7mEmyRBoUuT9yFW3mkz",
+      "ok": true,
+      "err": null,
+      "slot": null,
+      "pass": true
+    },
+    {
+      "layer": "tee",
+      "label": "race1 seal_answer",
+      "sender": "creator",
+      "feePayer": "GdDxLa1MHLhXwB7cjWSeTmPucf11sgj8AZYVcazUeENW",
+      "signature": "2DixDgZjn2GhKyHYSYPPfdidEMF2HtdnGTyhwbKu2kPnFpeiBd5CnnH9wgWNpZqqg5pExYp65Y6c67VoTwr3dpM2",
+      "ok": true,
+      "err": null,
+      "slot": null,
+      "pass": true
+    },
+    {
+      "layer": "tee",
+      "label": "race1 wrong guess player A",
+      "sender": "playerA",
+      "feePayer": "CSDxtS6Gs2XbNPtLuuAGDVScEEdevPhZb2vHQvWwSs66",
+      "signature": "3C74ZzhGo2Yh1zvrdiaGNgJRK3bm8EyRb8y2WeJe8t6uT5nq32AHoyFo8iPvGMMsDqixmcFbM1mJy9FggZNPy82J",
+      "ok": true,
+      "err": null,
+      "slot": null,
+      "pass": true
+    },
+    {
+      "layer": "tee",
+      "label": "race1 winning guess player B",
+      "sender": "playerB",
+      "feePayer": "8kr7t7ea3B5e67JjhrG4KT8PLDCV8mtzTXeXgZ8JzTLB",
+      "signature": "27wDca7wpS98J68hqDNbHPrzxaHcVpXLG1gw9nmPZbZoJsMGVKbbYNeBSZbnDAtVdYKxVpBjrMXTSL8cWWXewCYp",
+      "ok": true,
+      "err": null,
+      "slot": null,
+      "pass": true
+    },
+    {
+      "layer": "tee",
+      "label": "race1 sanitize by stranger",
+      "sender": "stranger",
+      "feePayer": "9Jxbz2cEyD33zQvCgsB46TNN2qBxieUBTYqqDfk9Hbxp",
+      "signature": "d2qH1VUAWsqsfLyGpbHpyb7rBacGiP18cfLmwHs2LDhtSeH2KNCwAwKHuu4PooWL6oXV33xkM5LvvBYEC3QK7ic",
+      "ok": true,
+      "err": null,
+      "slot": null,
+      "pass": true
+    },
+    {
+      "layer": "tee",
+      "label": "race1 undelegate by player A",
+      "sender": "playerA",
+      "feePayer": "CSDxtS6Gs2XbNPtLuuAGDVScEEdevPhZb2vHQvWwSs66",
+      "signature": "2gUQzDMgEKr2ZTANGUF1bVQVjH37jAGtZF3iuhtH4WCB6a5M4F3jgUxKCzVtZTg5eCusMRsbgZ3kLWJYCpuzdsh2",
+      "ok": true,
+      "err": null,
+      "slot": null,
+      "pass": true
+    },
+    {
+      "layer": "devnet",
+      "label": "race1 finalize",
+      "signature": "2GvRaYh6xw31W4eDymD9WjVTjmNi4rL6Xk5PvEPXDDnUKB8mDD3xYPUaUHb5BikYZmPfNz348MwaLFgbANrCm2JK",
+      "slot": 535729738,
+      "ok": true,
+      "err": null,
+      "errorCode": null,
+      "errorNumber": null,
+      "custom": null,
+      "file": "tx_l1_race1_finalize.json",
+      "logs": [
+        "Program ComputeBudget111111111111111111111111111111 invoke [1]",
+        "Program ComputeBudget111111111111111111111111111111 success",
+        "Program Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2 invoke [1]",
+        "Program log: Instruction: Finalize",
+        "Program Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2 consumed 12604 of 399850 compute units",
+        "Program Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2 success"
+      ]
+    },
+    {
+      "layer": "devnet",
+      "label": "race1 refund",
+      "signature": "nwz9iNNgCyPa2Jym2ZdWfBufR7aDEc8QxSYzHSASEsd2WgBH69Yw1BP9CRVQjC4njzy2QLk1b47Gnc4bEM1M3Dh",
+      "slot": 535729739,
+      "ok": false,
+      "err": {
+        "InstructionError": [
+          1,
+          {
+            "Custom": 6038
+          }
+        ]
+      },
+      "errorCode": "Program log: AnchorError thrown in programs/clueraid/src/lib.rs:528. Error Code: NotActive. Error Number: 6038. Error Message: challenge is not active.",
+      "errorNumber": "Program log: AnchorError thrown in programs/clueraid/src/lib.rs:528. Error Code: NotActive. Error Number: 6038. Error Message: challenge is not active.",
+      "custom": "Program Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2 failed: custom program error: 0x1796",
+      "file": "tx_l1_race1_refund.json",
+      "logs": [
+        "Program ComputeBudget111111111111111111111111111111 invoke [1]",
+        "Program ComputeBudget111111111111111111111111111111 success",
+        "Program Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2 invoke [1]",
+        "Program log: Instruction: Refund",
+        "Program log: AnchorError thrown in programs/clueraid/src/lib.rs:528. Error Code: NotActive. Error Number: 6038. Error Message: challenge is not active.",
+        "Program Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2 consumed 22405 of 399850 compute units",
+        "Program Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2 failed: custom program error: 0x1796"
+      ]
+    },
+    {
+      "layer": "devnet",
+      "label": "race1 winner claim after finalize won",
+      "signature": "Hwv6KRTVbnFpzF7G1oGmPmPuLVL1DH7Bu6ygzDQcYsUC3D7oiT9fnh24rwSAvCQ4Y8wk2aoU8tkhRNUnPjBd4cq",
+      "slot": 535729746,
+      "ok": true,
+      "err": null,
+      "errorCode": null,
+      "errorNumber": null,
+      "custom": null,
+      "file": "tx_l1_race1_winner_claim_after_finalize_won.json",
+      "logs": [
+        "Program ComputeBudget111111111111111111111111111111 invoke [1]",
+        "Program ComputeBudget111111111111111111111111111111 success",
+        "Program Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2 invoke [1]",
+        "Program log: Instruction: Claim",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 105 of 1377582 compute units",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success",
+        "Program Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2 consumed 24203 of 1399850 compute units",
+        "Program Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2 success"
+      ],
+      "pass": true
+    },
+    {
+      "layer": "devnet",
+      "label": "race2 initialize_and_delegate",
+      "signature": "4H34rK5PzL1TQjED14acXef9J8a5Q5nPLcWfb1zrbwcBLPnLMSG7QRxQ9qMuJvwWhVuSz8LPckLqKiai27XGSmQF",
+      "slot": 535729772,
+      "ok": true,
+      "err": null,
+      "errorCode": null,
+      "errorNumber": null,
+      "custom": null,
+      "file": "tx_l1_race2_initialize_and_delegate.json",
+      "logs": [
+        "Program ComputeBudget111111111111111111111111111111 invoke [1]",
+        "Program ComputeBudget111111111111111111111111111111 success",
+        "Program Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2 invoke [1]",
+        "Program log: Instruction: InitializeAndDelegate",
+        "Program 11111111111111111111111111111111 invoke [2]",
+        "Program 11111111111111111111111111111111 success",
+        "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL invoke [2]",
+        "Program log: Create",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [3]",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 179 of 1369666 compute units",
+        "Program return: TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA pQAAAAAAAAA=",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success",
+        "Program 11111111111111111111111111111111 invoke [3]",
+        "Program 11111111111111111111111111111111 success",
+        "Program log: Initialize the associated token account",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [3]",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 37 of 1364577 compute units",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [3]",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 233 of 1362114 compute units",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success",
+        "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL consumed 15010 of 1376587 compute units",
+        "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL success",
+        "Program 11111111111111111111111111111111 invoke [2]",
+        "Program 11111111111111111111111111111111 success",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 105 of 1325417 compute units",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success",
+        "Program 11111111111111111111111111111111 invoke [2]",
+        "Program 11111111111111111111111111111111 success",
+        "Program 11111111111111111111111111111111 invoke [2]",
+        "Program 11111111111111111111111111111111 success",
+        "Program DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh invoke [2]",
+        "Program 11111111111111111111111111111111 invoke [3]",
+        "Program 11111111111111111111111111111111 success",
+        "Program 11111111111111111111111111111111 invoke [3]",
+        "Program 11111111111111111111111111111111 success",
+        "Program DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh consumed 17544 of 1302666 compute units",
+        "Program DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh success",
+        "Program Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2 consumed 117514 of 1399850 compute units",
+        "Program Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2 success"
+      ],
+      "pass": true
+    },
+    {
+      "layer": "tee",
+      "label": "race2 init_permission",
+      "sender": "creator",
+      "feePayer": "GdDxLa1MHLhXwB7cjWSeTmPucf11sgj8AZYVcazUeENW",
+      "signature": "2bBedTxJz7JjBJckHtyZsvzCorWiMceWBtKVT3215vXm67YcLKmegorgePrr94RErqSceSkwHub6uL5ChthdFwFN",
+      "ok": true,
+      "err": null,
+      "slot": null,
+      "pass": true
+    },
+    {
+      "layer": "tee",
+      "label": "race2 set_private",
+      "sender": "creator",
+      "feePayer": "GdDxLa1MHLhXwB7cjWSeTmPucf11sgj8AZYVcazUeENW",
+      "signature": "39vB5kZMSsS6XqVb5crQ83BNP6TVjfDZ92HpbVmvEgd9JJboQvxPfQgL4gAVf1zfSavJqXPtrUaSU2z8JFpGP5th",
+      "ok": true,
+      "err": null,
+      "slot": null,
+      "pass": true
+    },
+    {
+      "layer": "tee",
+      "label": "race2 seal_answer",
+      "sender": "creator",
+      "feePayer": "GdDxLa1MHLhXwB7cjWSeTmPucf11sgj8AZYVcazUeENW",
+      "signature": "5W4xdbyBhwEWD81sx7m4cAFoyBnM9ier36gS6fYiqa9kw5Fs4sp9eGSkan35dB5nPcJeFbBUp89qA2pBxjg4ARtW",
+      "ok": true,
+      "err": null,
+      "slot": null,
+      "pass": true
+    },
+    {
+      "layer": "tee",
+      "label": "race2 wrong guess player A",
+      "sender": "playerA",
+      "feePayer": "CSDxtS6Gs2XbNPtLuuAGDVScEEdevPhZb2vHQvWwSs66",
+      "signature": "LK8hj5TP2VXqNqeiDYu9ypS78e66Uvw2tETM2cQNhCsrkWTZYkjY3KaMZidGzfsgLJAwRK168gyXdxkAyoHAVwx",
+      "ok": true,
+      "err": null,
+      "slot": null,
+      "pass": true
+    },
+    {
+      "layer": "tee",
+      "label": "race2 winning guess player B",
+      "sender": "playerB",
+      "feePayer": "8kr7t7ea3B5e67JjhrG4KT8PLDCV8mtzTXeXgZ8JzTLB",
+      "signature": "3TkWkf8hAUe73mDsfHZxpidPgYSn3uCAbY73mXZhoj8h2VF5J8geBrQdhjymH7vNX7HKADnJG265Kz7zwg5vDb4X",
+      "ok": true,
+      "err": null,
+      "slot": null,
+      "pass": true
+    },
+    {
+      "layer": "tee",
+      "label": "race2 sanitize by stranger",
+      "sender": "stranger",
+      "feePayer": "9Jxbz2cEyD33zQvCgsB46TNN2qBxieUBTYqqDfk9Hbxp",
+      "signature": "24hsgF87T3nNTXAUAVq9VDakD2KrC1oVT1mVXqQNQCWQL2HMLdZU7oBPfDiZymXYU8MQZmj93r2977K7zsg2buXm",
+      "ok": true,
+      "err": null,
+      "slot": null,
+      "pass": true
+    },
+    {
+      "layer": "tee",
+      "label": "race2 undelegate by player A",
+      "sender": "playerA",
+      "feePayer": "CSDxtS6Gs2XbNPtLuuAGDVScEEdevPhZb2vHQvWwSs66",
+      "signature": "4WT9LvSa9erFF2fERAnwmbQZFQndNvHuhYGCUv9BYSzeQgqQp9qLDMStQw9uGXqen1mqngSd6hoTa3fwmZTpf9yR",
+      "ok": true,
+      "err": null,
+      "slot": null,
+      "pass": true
+    },
+    {
+      "layer": "devnet",
+      "label": "race2 refund",
+      "signature": "4m8DEMkErb52ojZGedmUWmcazev13zyBDRqFmWPF1G1arYAvtUN6KxKUaoSjCS6RQVcskF4x3gLxgTKC7f7TqGoR",
+      "slot": 535730399,
+      "ok": true,
+      "err": null,
+      "errorCode": null,
+      "errorNumber": null,
+      "custom": null,
+      "file": "tx_l1_race2_refund.json",
+      "logs": [
+        "Program ComputeBudget111111111111111111111111111111 invoke [1]",
+        "Program ComputeBudget111111111111111111111111111111 success",
+        "Program Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2 invoke [1]",
+        "Program log: Instruction: Refund",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 105 of 384973 compute units",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success",
+        "Program Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2 consumed 16811 of 399850 compute units",
+        "Program Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2 success"
+      ]
+    },
+    {
+      "layer": "devnet",
+      "label": "race2 finalize",
+      "signature": "3PfXuD4rgWZToGhyqcMqwtn9S6i9eWqAdCR5MRvznAFAAmvNGHscExJGWxDS5xYPuk7Rz8SndCQmoRGuUS3W81YL",
+      "slot": 535730400,
+      "ok": false,
+      "err": {
+        "InstructionError": [
+          1,
+          {
+            "Custom": 6038
+          }
+        ]
+      },
+      "errorCode": "Program log: AnchorError thrown in programs/clueraid/src/lib.rs:447. Error Code: NotActive. Error Number: 6038. Error Message: challenge is not active.",
+      "errorNumber": "Program log: AnchorError thrown in programs/clueraid/src/lib.rs:447. Error Code: NotActive. Error Number: 6038. Error Message: challenge is not active.",
+      "custom": "Program Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2 failed: custom program error: 0x1796",
+      "file": "tx_l1_race2_finalize.json",
+      "logs": [
+        "Program ComputeBudget111111111111111111111111111111 invoke [1]",
+        "Program ComputeBudget111111111111111111111111111111 success",
+        "Program Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2 invoke [1]",
+        "Program log: Instruction: Finalize",
+        "Program log: AnchorError thrown in programs/clueraid/src/lib.rs:447. Error Code: NotActive. Error Number: 6038. Error Message: challenge is not active.",
+        "Program Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2 consumed 15090 of 399850 compute units",
+        "Program Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2 failed: custom program error: 0x1796"
+      ]
+    },
+    {
+      "layer": "devnet",
+      "label": "finalize with foreign session",
+      "signature": "bfXyR7FfJKRwe4zyzKz5m2KdTGs7fJ6H2UhQitqzT4cbbJbaKbMqQfeVYf2FtPqia9L6AUZxfQu5kNEhizXgSfK",
+      "slot": 535730425,
+      "ok": false,
+      "err": {
+        "InstructionError": [
+          1,
+          {
+            "Custom": 2006
+          }
+        ]
+      },
+      "errorCode": "Program log: AnchorError caused by account: session. Error Code: ConstraintSeeds. Error Number: 2006. Error Message: A seeds constraint was violated.",
+      "errorNumber": "Program log: AnchorError caused by account: session. Error Code: ConstraintSeeds. Error Number: 2006. Error Message: A seeds constraint was violated.",
+      "custom": "Program Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2 failed: custom program error: 0x7d6",
+      "file": "tx_l1_finalize_with_foreign_session.json",
+      "logs": [
+        "Program ComputeBudget111111111111111111111111111111 invoke [1]",
+        "Program ComputeBudget111111111111111111111111111111 success",
+        "Program Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2 invoke [1]",
+        "Program log: Instruction: Finalize",
+        "Program log: AnchorError caused by account: session. Error Code: ConstraintSeeds. Error Number: 2006. Error Message: A seeds constraint was violated.",
+        "Program log: Left:",
+        "Program log: 486sZ8Dv8QCRAKYBwrjXwRH5cBQrTggp99qooQGrkRMV",
+        "Program log: Right:",
+        "Program log: GdTCJptK2YiDo3th2rxRLRp6STL1fdUiDwDCMXjUHYNM",
+        "Program Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2 consumed 13919 of 1399850 compute units",
+        "Program Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2 failed: custom program error: 0x7d6"
+      ],
+      "hex": null,
+      "matchedByName": false,
+      "matchedByCode": false,
+      "ownerFail": false,
+      "pass": true
+    },
+    {
+      "layer": "devnet",
+      "label": "claim with foreign vault",
+      "signature": "36SqCxAZc4F5PFZQbFJcBFSVAyN7ff19pcdPWkPFdVxdmTQ6EyWBoWmYLYRUqzWxCUMEGaBKJN2Z2Pid7SbA1R7z",
+      "slot": 535730434,
+      "ok": false,
+      "err": {
+        "InstructionError": [
+          1,
+          {
+            "Custom": 6010
+          }
+        ]
+      },
+      "errorCode": "Program log: AnchorError caused by account: vault. Error Code: VaultMismatch. Error Number: 6010. Error Message: token account does not belong to this challenge.",
+      "errorNumber": "Program log: AnchorError caused by account: vault. Error Code: VaultMismatch. Error Number: 6010. Error Message: token account does not belong to this challenge.",
+      "custom": "Program Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2 failed: custom program error: 0x177a",
+      "file": "tx_l1_claim_with_foreign_vault.json",
+      "logs": [
+        "Program ComputeBudget111111111111111111111111111111 invoke [1]",
+        "Program ComputeBudget111111111111111111111111111111 success",
+        "Program Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2 invoke [1]",
+        "Program log: Instruction: Claim",
+        "Program log: AnchorError caused by account: vault. Error Code: VaultMismatch. Error Number: 6010. Error Message: token account does not belong to this challenge.",
+        "Program Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2 consumed 14440 of 1399850 compute units",
+        "Program Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2 failed: custom program error: 0x177a"
+      ],
+      "hex": null,
+      "matchedByName": false,
+      "matchedByCode": false,
+      "ownerFail": false,
+      "pass": true
+    },
+    {
+      "layer": "devnet",
+      "label": "combo initialize_and_delegate",
+      "signature": "3mDGthMWGLsaMUPnbYCu6H3bcJ5qacZaghn2f4cnTyztW5Ugm9NseUGEJEPB35WWivHMk9vkLABg3ANkomF9Q9A7",
+      "slot": 535730443,
+      "ok": true,
+      "err": null,
+      "errorCode": null,
+      "errorNumber": null,
+      "custom": null,
+      "file": "tx_l1_combo_initialize_and_delegate.json",
+      "logs": [
+        "Program ComputeBudget111111111111111111111111111111 invoke [1]",
+        "Program ComputeBudget111111111111111111111111111111 success",
+        "Program Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2 invoke [1]",
+        "Program log: Instruction: InitializeAndDelegate",
+        "Program 11111111111111111111111111111111 invoke [2]",
+        "Program 11111111111111111111111111111111 success",
+        "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL invoke [2]",
+        "Program log: Create",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [3]",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 179 of 1368166 compute units",
+        "Program return: TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA pQAAAAAAAAA=",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success",
+        "Program 11111111111111111111111111111111 invoke [3]",
+        "Program 11111111111111111111111111111111 success",
+        "Program log: Initialize the associated token account",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [3]",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 37 of 1363077 compute units",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [3]",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 233 of 1360614 compute units",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success",
+        "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL consumed 13510 of 1373587 compute units",
+        "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL success",
+        "Program 11111111111111111111111111111111 invoke [2]",
+        "Program 11111111111111111111111111111111 success",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 105 of 1319417 compute units",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success",
+        "Program 11111111111111111111111111111111 invoke [2]",
+        "Program 11111111111111111111111111111111 success",
+        "Program 11111111111111111111111111111111 invoke [2]",
+        "Program 11111111111111111111111111111111 success",
+        "Program DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh invoke [2]",
+        "Program 11111111111111111111111111111111 invoke [3]",
+        "Program 11111111111111111111111111111111 success",
+        "Program 11111111111111111111111111111111 invoke [3]",
+        "Program 11111111111111111111111111111111 success",
+        "Program DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh consumed 19044 of 1295166 compute units",
+        "Program DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh success",
+        "Program Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2 consumed 126514 of 1399850 compute units",
+        "Program Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2 success"
+      ],
+      "pass": true
+    },
+    {
+      "layer": "tee",
+      "label": "combo init_permission",
+      "sender": "creator",
+      "feePayer": "GdDxLa1MHLhXwB7cjWSeTmPucf11sgj8AZYVcazUeENW",
+      "signature": "3ZsoWsAAYWdUUkK9DdJXPzaofxymZnFpRDGFRsiB7DBabiBUQkxt2nJANb67xFqNHT3B8HaG4R2zQ344UEE1ShtE",
+      "ok": true,
+      "err": null,
+      "slot": null,
+      "pass": true
+    },
+    {
+      "layer": "tee",
+      "label": "combo set_private",
+      "sender": "creator",
+      "feePayer": "GdDxLa1MHLhXwB7cjWSeTmPucf11sgj8AZYVcazUeENW",
+      "signature": "4Mk1oh2vuCmozSeVKtL41TMKwLVQsHG8TRAVHUmkXqvdganeaZauYoRQszAneGJDHAJyAibnXM5ZndqQSDu24mro",
+      "ok": true,
+      "err": null,
+      "slot": null,
+      "pass": true
+    },
+    {
+      "layer": "tee",
+      "label": "combo seal_answer",
+      "sender": "creator",
+      "feePayer": "GdDxLa1MHLhXwB7cjWSeTmPucf11sgj8AZYVcazUeENW",
+      "signature": "5GFN9HVhv8VJPrTcFYDWSF3EkC9zDLddb4npDVC3gqno9K7N3rM9ePmxPLMKTmKU4BLYYxbvZJLbZp2fmUxvfhP5",
+      "ok": true,
+      "err": null,
+      "slot": null,
+      "pass": true
+    },
+    {
+      "layer": "tee",
+      "label": "combo wrong guess player A",
+      "sender": "playerA",
+      "feePayer": "CSDxtS6Gs2XbNPtLuuAGDVScEEdevPhZb2vHQvWwSs66",
+      "signature": "2jvPrKctCMscs43n7PsSPNjYrjzttdNtAAGjfce6GXZRxgiLyG5vh8gQWzT7JHyABY1nEAFMEgeLHaa2qoWQVacD",
+      "ok": true,
+      "err": null,
+      "slot": null,
+      "pass": true
+    },
+    {
+      "layer": "tee",
+      "label": "combo winning guess player B",
+      "sender": "playerB",
+      "feePayer": "8kr7t7ea3B5e67JjhrG4KT8PLDCV8mtzTXeXgZ8JzTLB",
+      "signature": "2pFwgDAoryZMDjUBF2SdZqPGDjQTXDgLhnhjqyTF1PNrQUwBbLxQWNt8wSZye1RXWSf7RmCZppMWzWU6fo7En9kF",
+      "ok": true,
+      "err": null,
+      "slot": null,
+      "pass": true
+    },
+    {
+      "layer": "tee",
+      "label": "combo sanitize by stranger",
+      "sender": "stranger",
+      "feePayer": "9Jxbz2cEyD33zQvCgsB46TNN2qBxieUBTYqqDfk9Hbxp",
+      "signature": "4Y26wdh1Dh2durocdNXc8NQJQP89nAr1zEUdEbpN2A4ghd6z3agaG71HnTo7Q2dgAxKQHKcQbRezpn9Ara5QVsgN",
+      "ok": true,
+      "err": null,
+      "slot": null,
+      "pass": true
+    },
+    {
+      "layer": "tee",
+      "label": "combo undelegate by player A",
+      "sender": "playerA",
+      "feePayer": "CSDxtS6Gs2XbNPtLuuAGDVScEEdevPhZb2vHQvWwSs66",
+      "signature": "5L9KQ1rpCbeTq4mdDAy33TS9VJkeJF6CYPWbowdmynZiaZvSq6d6s8LBjAFTGb4NGPXc7WguCdmRSJAxgxCASoc8",
+      "ok": true,
+      "err": null,
+      "slot": null,
+      "pass": true
+    },
+    {
+      "layer": "devnet",
+      "label": "combo finalize",
+      "signature": "5UGvnWqW8k79gqsnEavJQ4wALQqc2AHaEEK16EbUXudx2M1B1Bfy5CMMQpsNewMJSTudXehEHdHHXZrCfyqodqk7",
+      "slot": 535730504,
+      "ok": true,
+      "err": null,
+      "errorCode": null,
+      "errorNumber": null,
+      "custom": null,
+      "file": "tx_l1_combo_finalize.json",
+      "logs": [
+        "Program ComputeBudget111111111111111111111111111111 invoke [1]",
+        "Program ComputeBudget111111111111111111111111111111 success",
+        "Program Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2 invoke [1]",
+        "Program log: Instruction: Finalize",
+        "Program Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2 consumed 12604 of 1399850 compute units",
+        "Program Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2 success"
+      ],
+      "pass": true
+    },
+    {
+      "layer": "devnet",
+      "label": "combo claim then refund",
+      "signature": "3eM5X2LELfqkufFQ29L9Fd5EycLwR8SMRL8GJyeDNHHQCwRzB2MEHtCeJSbqB8RQdQoTDGQumL3AJb7jHBSygky",
+      "slot": 535730510,
+      "ok": false,
+      "err": {
+        "InstructionError": [
+          2,
+          {
+            "Custom": 6038
+          }
+        ]
+      },
+      "errorCode": "Program log: AnchorError thrown in programs/clueraid/src/lib.rs:528. Error Code: NotActive. Error Number: 6038. Error Message: challenge is not active.",
+      "errorNumber": "Program log: AnchorError thrown in programs/clueraid/src/lib.rs:528. Error Code: NotActive. Error Number: 6038. Error Message: challenge is not active.",
+      "custom": "Program Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2 failed: custom program error: 0x1796",
+      "file": "tx_l1_combo_claim_then_refund.json",
+      "logs": [
+        "Program ComputeBudget111111111111111111111111111111 invoke [1]",
+        "Program ComputeBudget111111111111111111111111111111 success",
+        "Program Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2 invoke [1]",
+        "Program log: Instruction: Claim",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 105 of 1383652 compute units",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success",
+        "Program Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2 consumed 18133 of 1399850 compute units",
+        "Program Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2 success",
+        "Program Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2 invoke [1]",
+        "Program log: Instruction: Refund",
+        "Program log: AnchorError thrown in programs/clueraid/src/lib.rs:528. Error Code: NotActive. Error Number: 6038. Error Message: challenge is not active.",
+        "Program Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2 consumed 16405 of 1381717 compute units",
+        "Program Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2 failed: custom program error: 0x1796"
+      ],
+      "hex": null,
+      "matchedByName": false,
+      "matchedByCode": false,
+      "ownerFail": false,
+      "pass": true
+    },
+    {
+      "layer": "devnet",
+      "label": "combo claim alone",
+      "signature": "4kvyhbh9XdHnkpNJeFZCe52HjK7wXnfrCJTRYMRdvNrM5RYNMAH9oNk2CD3pxQdWjZgeu5LKETs2SLYtjgyjwRyc",
+      "slot": 535730516,
+      "ok": true,
+      "err": null,
+      "errorCode": null,
+      "errorNumber": null,
+      "custom": null,
+      "file": "tx_l1_combo_claim_alone.json",
+      "logs": [
+        "Program ComputeBudget111111111111111111111111111111 invoke [1]",
+        "Program ComputeBudget111111111111111111111111111111 success",
+        "Program Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2 invoke [1]",
+        "Program log: Instruction: Claim",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 105 of 1383652 compute units",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success",
+        "Program Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2 consumed 18133 of 1399850 compute units",
+        "Program Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2 success"
+      ],
+      "pass": true
+    }
+  ],
+  "tests": {
+    "l1": {
+      "defaultValidatorRejected": true,
+      "init": true,
+      "sessionOwner": "DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh",
+      "challengeStatus": "Active",
+      "vaultAmount": "1000",
+      "layoutLengthMatches": true,
+      "sealRejected": true,
+      "guessRejected": true,
+      "finalizeWhileDelegatedRejected": true,
+      "refundBeforeDeadlineRejected": true,
+      "pass": true
+    },
+    "happy": {
+      "usedRealTee": true,
+      "integrity": true,
+      "returnedOwner": "Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2",
+      "answerZero": true,
+      "answerAbsent": true,
+      "guessAbsent": true,
+      "winner": "8kr7t7ea3B5e67JjhrG4KT8PLDCV8mtzTXeXgZ8JzTLB",
+      "guessSignatureOnDevnet": false,
+      "finalize": "5ga1JYnhKphUTng2q2zS6zZXSGqnQTnLrbxuKg5xH1GnFtaDxb1aR5LQaS5UicqdsxKAjbT9ACmW5cMa3DnNLmLU",
+      "vaultUnchangedByFinalize": true,
+      "claim": "3kaggmFL3CLjqeCv9Ya3naKjmBhQag1USpab357sF3bBcX8rGERfD5hitY9GbAnr59og7x3EqSBt4rxUYwFnB3jX",
+      "claimedStatus": "Claimed",
+      "winnerPaid": "1000",
+      "strangerClaimRejected": true,
+      "secondClaimRejected": true,
+      "refundAfterClaimRejected": true,
+      "pass": true
+    },
+    "refund": {
+      "sessionOwnerBeforeRefund": "DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh",
+      "refund": "2GXsLFfVEg2pMW19AqioY527f61Xf5ho2T5AXfQfVnq38zB5nCdCmVBujWLiXSFak5XLaLSKcFHH6RusNGJ281cF",
+      "creatorPaid": "6000",
+      "vaultAfter": "0",
+      "status": "Refunded",
+      "secondRefundRejected": true,
+      "lateUndelegate": "98zLhxyNySYKpgHvvXfdG6uokyLLJa7CwyU5drbuPksMamSoq28jFvunMTggptHvAKzx59JfTTJhPEuEr8f8sBd",
+      "lateOwner": "Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2",
+      "lateStatus": "Refunded",
+      "finalizeAfterRefundRejected": true,
+      "claimAfterRefundRejected": true,
+      "pass": true
+    },
+    "race1": {
+      "sendOrder": "finalize-first",
+      "confirmed": [
+        {
+          "label": "race1 finalize",
+          "ok": true,
+          "slot": 535729738,
+          "signature": "2GvRaYh6xw31W4eDymD9WjVTjmNi4rL6Xk5PvEPXDDnUKB8mDD3xYPUaUHb5BikYZmPfNz348MwaLFgbANrCm2JK",
+          "error": null
+        },
+        {
+          "label": "race1 refund",
+          "ok": false,
+          "slot": 535729739,
+          "signature": "nwz9iNNgCyPa2Jym2ZdWfBufR7aDEc8QxSYzHSASEsd2WgBH69Yw1BP9CRVQjC4njzy2QLk1b47Gnc4bEM1M3Dh",
+          "error": "Program log: AnchorError thrown in programs/clueraid/src/lib.rs:528. Error Code: NotActive. Error Number: 6038. Error Message: challenge is not active."
+        }
+      ],
+      "winnerBySlot": "race1 finalize",
+      "status": "Settled",
+      "vault": "1000",
+      "creatorAmount": "5000",
+      "winnerAmount": "1000",
+      "pass": true,
+      "claim": "Hwv6KRTVbnFpzF7G1oGmPmPuLVL1DH7Bu6ygzDQcYsUC3D7oiT9fnh24rwSAvCQ4Y8wk2aoU8tkhRNUnPjBd4cq"
+    },
+    "race2": {
+      "sendOrder": "refund-first",
+      "confirmed": [
+        {
+          "label": "race2 refund",
+          "ok": true,
+          "slot": 535730399,
+          "signature": "4m8DEMkErb52ojZGedmUWmcazev13zyBDRqFmWPF1G1arYAvtUN6KxKUaoSjCS6RQVcskF4x3gLxgTKC7f7TqGoR",
+          "error": null
+        },
+        {
+          "label": "race2 finalize",
+          "ok": false,
+          "slot": 535730400,
+          "signature": "3PfXuD4rgWZToGhyqcMqwtn9S6i9eWqAdCR5MRvznAFAAmvNGHscExJGWxDS5xYPuk7Rz8SndCQmoRGuUS3W81YL",
+          "error": "Program log: AnchorError thrown in programs/clueraid/src/lib.rs:447. Error Code: NotActive. Error Number: 6038. Error Message: challenge is not active."
+        }
+      ],
+      "winnerBySlot": "race2 refund",
+      "status": "Refunded",
+      "vault": "0",
+      "creatorAmount": "5000",
+      "winnerAmount": "2000",
+      "pass": true
+    },
+    "adversarial": {
+      "foreignSessionRejected": true,
+      "foreignVaultRejected": true,
+      "comboReverted": true,
+      "vaultUnchangedByFailedCombo": true,
+      "statusUnchangedByFailedCombo": true,
+      "laterClaim": "4kvyhbh9XdHnkpNJeFZCe52HjK7wXnfrCJTRYMRdvNrM5RYNMAH9oNk2CD3pxQdWjZgeu5LKETs2SLYtjgyjwRyc",
+      "pass": true
+    },
+    "confidentiality": {
+      "anyAnswerOnL1": false,
+      "anyGuessOnL1": false,
+      "pass": true
+    }
+  },
+  "challenges": {
+    "validator": {
+      "id": "17979101859190",
+      "challenge": "2BchEBvQPqTnxXFqAaoqp2mnpetfhJ9beC23EhpVxVyG",
+      "session": "DZBXio3dKpWHKoUS9nTiRqMKMYTbG49WoMFLwR4Cf3W4",
+      "vault": "Ez5DMQbpQHQXt2m4JuUZhVEhX21rasSVSyFuUXDFqkK7",
+      "expiresAt": "1797913785",
+      "clue": "m10-bad-validator",
+      "answerSha256": "55b6e61c900bf1a214e86dd5018d6822f50e6b3095a28c0c173f5022c90b0962",
+      "wrongSha256": "f8e7310119b664bccdd2d3b8b527cae05fdb025ba6068f8db5d22aa874eed710"
+    },
+    "l1": {
+      "id": "17979101880071",
+      "challenge": "6XqZzwJg7DjZ1N3CGJXE8JdzJM1R5EvsZ48FxfUYECsp",
+      "session": "GdTCJptK2YiDo3th2rxRLRp6STL1fdUiDwDCMXjUHYNM",
+      "vault": "FLzeMTR5VQ3rX5qDBcJpSGTAsA1uwna1erMZp8C8YEjj",
+      "expiresAt": "1797913787",
+      "clue": "m10-l1-gates",
+      "answerSha256": "03f3d8930e93dcc946221d42263678433fa107d9fcbb40879e576a832b7505bf",
+      "wrongSha256": "b2c0244f71cc99d31097a5e49f9dfd99949dea65e93a127262317e1fbdaa608d"
+    },
+    "happy": {
+      "id": "17979101991112",
+      "challenge": "H62JJgdMCqdzcrxA9gR8ccDDcEMyQi6Yh1uQE5gM4e6T",
+      "session": "486sZ8Dv8QCRAKYBwrjXwRH5cBQrTggp99qooQGrkRMV",
+      "vault": "2ZzBHuZ5F1wrLzVxayF3kb5dq5Z4n4rgEgA1PEccqGrt",
+      "expiresAt": "1797913797",
+      "clue": "m10-happy",
+      "answerSha256": "61f1602e14b9e4bdfd1ff67b287876cb52e8e19dc1347bc0b977fb178286e12d",
+      "wrongSha256": "d99a57acaa76d4a040f968e09de6c98da91c8e7bcd26f083241a1e34071ca8bc"
+    },
+    "refund": {
+      "id": "17979102348443",
+      "challenge": "5x7Z2JscDSbb9cuZ78wDmnnmGGtQdmSbH8NhqPVVN416",
+      "session": "7QzjFHbNGJSs7ouFqWgx63JHYBzLRrdfaGe3gbTA2X41",
+      "vault": "C7z4SZRPYmZLN6YSeRTzMzAHhH2ZPrTW4u6UaDniayRG",
+      "expiresAt": "1797910324",
+      "clue": "m10-refund",
+      "answerSha256": "cb477f71309aba8aadc3d9de55e67db68e8af5dcc36d19294a9656be062d89a0",
+      "wrongSha256": "5ed3bd46da10b332d479cc21fe0dbd693e45ae75ed5ec9bc885cde53d2055ecc"
+    },
+    "race1": {
+      "id": "17979103446034",
+      "challenge": "2Y9HJM3YGPD1BBHFqqGmkKdHf8CbZhVmGgZA6KBKHUYd",
+      "session": "6wVTwtDYT8fSiYQNhYwqcmRBdieDnR7x8QEn4qA9pmZ5",
+      "vault": "DhADCrV1MH9ASNFYi5eMUgP9EWi9CvC4D4SQntJgt9sL",
+      "expiresAt": "1797910463",
+      "clue": "m10-race1",
+      "answerSha256": "e9bcb97142d112deff9707bb35fd5d23c41a3640ac3e38fc00d04424606dde71",
+      "wrongSha256": "d312f7c5418880e8b6729d2b45617dde4cde9dc158af2437ea93fd5c465e0dfd"
+    },
+    "race2": {
+      "id": "17979104718675",
+      "challenge": "DKksPXBHKY6CMrEuC3CXK2wJG5ay9PZmsvYPXg9TzNZT",
+      "session": "FYsvp247DEzwDMWh9rE6muSWVweiUk4ERThZDf27XoUA",
+      "vault": "9k9W8qDvX7CPBNVCwazXUgYx2Td3rjAwY9TzqW8tzK1E",
+      "expiresAt": "1797910591",
+      "clue": "m10-race2",
+      "answerSha256": "9f53334494a2ba949fa810c12fa949eda51fdb2e7085e9fd6b878532bdcc3164",
+      "wrongSha256": "bf37b48448ff73656cb9a990a8bf718b2878b3282c15745d31e0491d4c6d2be8"
+    },
+    "combo": {
+      "id": "17979106324266",
+      "challenge": "DH99aS2KVagsvzdW8ABo5rz8vP9DxWUhGLRebRM97V45",
+      "session": "H8iTdUSyZKjoiagWaLoR6ZWkYtbM9bXVM4eu3uS2hbmT",
+      "vault": "BTBUThhpHv6iWUrTcVEHYfRu2TtZ2sKxbgHQ4DzASFuo",
+      "expiresAt": "1797914231",
+      "clue": "m10-combo",
+      "answerSha256": "c9f87019b96fbda862755cc694c5a51b885ba776b1897ffadbe27171262d5654",
+      "wrongSha256": "19e7382c2169035bcb711b795f4c5b12711b17485f9d5171cb9dad9769049fa6"
+    }
+  },
+  "versions": {
+    "solana": "solana-cli 4.4.1 (src:5bb30402; feat:9fd5a0b5, client:Agave)",
+    "node": "v24.21.0",
+    "web3": "1.98.4",
+    "sdk": "0.20.1"
+  },
+  "wallets": {
+    "deployer": "FrD3NjeseBMDGET5UsKFMmL3MpSvrxJfwpqDxg5NzNdv",
+    "creator": "GdDxLa1MHLhXwB7cjWSeTmPucf11sgj8AZYVcazUeENW",
+    "playerA": "CSDxtS6Gs2XbNPtLuuAGDVScEEdevPhZb2vHQvWwSs66",
+    "playerB": "8kr7t7ea3B5e67JjhrG4KT8PLDCV8mtzTXeXgZ8JzTLB",
+    "stranger": "9Jxbz2cEyD33zQvCgsB46TNN2qBxieUBTYqqDfk9Hbxp"
+  },
+  "mint": {
+    "address": "HWW1AhtWgbji5bRc5N2y8oRnAFDXSSNVVXgugsPZGtw7",
+    "decimals": 0,
+    "creatorAta": "89PFmLgyK525J7SptZgwdwZ7ty5Ue2cvZHGBgBJ5gAZ5",
+    "winnerAta": "6mB7o5At269vtMW13uAX198RUF8CT9zkqR9dPjqx5VXT"
+  },
+  "finishedAt": "2026-12-22T03:37:37.015Z",
+  "snapshots": {
+    "l1:after_init": {
+      "label": "after_init",
+      "challengeOwner": "Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2",
+      "sessionOwner": "DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh",
+      "vaultOwner": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+      "challenge": {
+        "dataLength": 243,
+        "serializedEnd": 243,
+        "lengthMatches": true,
+        "challengeId": "17979101880071",
+        "creator": "GdDxLa1MHLhXwB7cjWSeTmPucf11sgj8AZYVcazUeENW",
+        "mint": "HWW1AhtWgbji5bRc5N2y8oRnAFDXSSNVVXgugsPZGtw7",
+        "vault": "FLzeMTR5VQ3rX5qDBcJpSGTAsA1uwna1erMZp8C8YEjj",
+        "expiresAt": "1797913787",
+        "prize": "1000",
+        "clue": "m10-l1-gates",
+        "status": 1,
+        "statusName": "Active",
+        "winner": "11111111111111111111111111111111",
+        "session": "GdTCJptK2YiDo3th2rxRLRp6STL1fdUiDwDCMXjUHYNM",
+        "rentPayer": "GdDxLa1MHLhXwB7cjWSeTmPucf11sgj8AZYVcazUeENW",
+        "rollback": 0,
+        "bump": 255
+      },
+      "session": {
+        "discriminatorOk": true,
+        "challengeId": "17979101880071",
+        "creator": "GdDxLa1MHLhXwB7cjWSeTmPucf11sgj8AZYVcazUeENW",
+        "status": 0,
+        "winner": "11111111111111111111111111111111",
+        "answerIsZero": true,
+        "attemptCount": 0,
+        "bump": 255
+      },
+      "sessionContains": {
+        "answer": false,
+        "wrong": false
+      },
+      "challengeContains": {
+        "answer": false,
+        "wrong": false
+      },
+      "vaultAmount": "1000",
+      "vaultDelegate": null,
+      "creatorAmount": "7000",
+      "winnerAmount": "0"
+    },
+    "happy:after_undelegate": {
+      "label": "after_undelegate",
+      "challengeOwner": "Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2",
+      "sessionOwner": "Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2",
+      "vaultOwner": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+      "challenge": {
+        "dataLength": 240,
+        "serializedEnd": 240,
+        "lengthMatches": true,
+        "challengeId": "17979101991112",
+        "creator": "GdDxLa1MHLhXwB7cjWSeTmPucf11sgj8AZYVcazUeENW",
+        "mint": "HWW1AhtWgbji5bRc5N2y8oRnAFDXSSNVVXgugsPZGtw7",
+        "vault": "2ZzBHuZ5F1wrLzVxayF3kb5dq5Z4n4rgEgA1PEccqGrt",
+        "expiresAt": "1797913797",
+        "prize": "1000",
+        "clue": "m10-happy",
+        "status": 1,
+        "statusName": "Active",
+        "winner": "11111111111111111111111111111111",
+        "session": "486sZ8Dv8QCRAKYBwrjXwRH5cBQrTggp99qooQGrkRMV",
+        "rentPayer": "GdDxLa1MHLhXwB7cjWSeTmPucf11sgj8AZYVcazUeENW",
+        "rollback": 0,
+        "bump": 254
+      },
+      "session": {
+        "discriminatorOk": true,
+        "challengeId": "17979101991112",
+        "creator": "GdDxLa1MHLhXwB7cjWSeTmPucf11sgj8AZYVcazUeENW",
+        "status": 1,
+        "winner": "8kr7t7ea3B5e67JjhrG4KT8PLDCV8mtzTXeXgZ8JzTLB",
+        "answerIsZero": true,
+        "attemptCount": 2,
+        "bump": 255
+      },
+      "sessionContains": {
+        "answer": false,
+        "wrong": false
+      },
+      "challengeContains": {
+        "answer": false,
+        "wrong": false
+      },
+      "vaultAmount": "1000",
+      "vaultDelegate": null,
+      "creatorAmount": "6000",
+      "winnerAmount": "0"
+    },
+    "happy:after_finalize": {
+      "label": "after_finalize",
+      "challengeOwner": "Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2",
+      "sessionOwner": "Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2",
+      "vaultOwner": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+      "challenge": {
+        "dataLength": 240,
+        "serializedEnd": 240,
+        "lengthMatches": true,
+        "challengeId": "17979101991112",
+        "creator": "GdDxLa1MHLhXwB7cjWSeTmPucf11sgj8AZYVcazUeENW",
+        "mint": "HWW1AhtWgbji5bRc5N2y8oRnAFDXSSNVVXgugsPZGtw7",
+        "vault": "2ZzBHuZ5F1wrLzVxayF3kb5dq5Z4n4rgEgA1PEccqGrt",
+        "expiresAt": "1797913797",
+        "prize": "1000",
+        "clue": "m10-happy",
+        "status": 2,
+        "statusName": "Settled",
+        "winner": "8kr7t7ea3B5e67JjhrG4KT8PLDCV8mtzTXeXgZ8JzTLB",
+        "session": "486sZ8Dv8QCRAKYBwrjXwRH5cBQrTggp99qooQGrkRMV",
+        "rentPayer": "GdDxLa1MHLhXwB7cjWSeTmPucf11sgj8AZYVcazUeENW",
+        "rollback": 0,
+        "bump": 254
+      },
+      "session": {
+        "discriminatorOk": true,
+        "challengeId": "17979101991112",
+        "creator": "GdDxLa1MHLhXwB7cjWSeTmPucf11sgj8AZYVcazUeENW",
+        "status": 1,
+        "winner": "8kr7t7ea3B5e67JjhrG4KT8PLDCV8mtzTXeXgZ8JzTLB",
+        "answerIsZero": true,
+        "attemptCount": 2,
+        "bump": 255
+      },
+      "sessionContains": {
+        "answer": false,
+        "wrong": false
+      },
+      "challengeContains": {
+        "answer": false,
+        "wrong": false
+      },
+      "vaultAmount": "1000",
+      "vaultDelegate": null,
+      "creatorAmount": "6000",
+      "winnerAmount": "0"
+    },
+    "happy:after_claim": {
+      "label": "after_claim",
+      "challengeOwner": "Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2",
+      "sessionOwner": "Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2",
+      "vaultOwner": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+      "challenge": {
+        "dataLength": 240,
+        "serializedEnd": 240,
+        "lengthMatches": true,
+        "challengeId": "17979101991112",
+        "creator": "GdDxLa1MHLhXwB7cjWSeTmPucf11sgj8AZYVcazUeENW",
+        "mint": "HWW1AhtWgbji5bRc5N2y8oRnAFDXSSNVVXgugsPZGtw7",
+        "vault": "2ZzBHuZ5F1wrLzVxayF3kb5dq5Z4n4rgEgA1PEccqGrt",
+        "expiresAt": "1797913797",
+        "prize": "1000",
+        "clue": "m10-happy",
+        "status": 3,
+        "statusName": "Claimed",
+        "winner": "8kr7t7ea3B5e67JjhrG4KT8PLDCV8mtzTXeXgZ8JzTLB",
+        "session": "486sZ8Dv8QCRAKYBwrjXwRH5cBQrTggp99qooQGrkRMV",
+        "rentPayer": "GdDxLa1MHLhXwB7cjWSeTmPucf11sgj8AZYVcazUeENW",
+        "rollback": 0,
+        "bump": 254
+      },
+      "session": {
+        "discriminatorOk": true,
+        "challengeId": "17979101991112",
+        "creator": "GdDxLa1MHLhXwB7cjWSeTmPucf11sgj8AZYVcazUeENW",
+        "status": 1,
+        "winner": "8kr7t7ea3B5e67JjhrG4KT8PLDCV8mtzTXeXgZ8JzTLB",
+        "answerIsZero": true,
+        "attemptCount": 2,
+        "bump": 255
+      },
+      "sessionContains": {
+        "answer": false,
+        "wrong": false
+      },
+      "challengeContains": {
+        "answer": false,
+        "wrong": false
+      },
+      "vaultAmount": "0",
+      "vaultDelegate": null,
+      "creatorAmount": "6000",
+      "winnerAmount": "1000"
+    },
+    "refund:before_refund": {
+      "label": "before_refund",
+      "challengeOwner": "Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2",
+      "sessionOwner": "DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh",
+      "vaultOwner": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+      "challenge": {
+        "dataLength": 241,
+        "serializedEnd": 241,
+        "lengthMatches": true,
+        "challengeId": "17979102348443",
+        "creator": "GdDxLa1MHLhXwB7cjWSeTmPucf11sgj8AZYVcazUeENW",
+        "mint": "HWW1AhtWgbji5bRc5N2y8oRnAFDXSSNVVXgugsPZGtw7",
+        "vault": "C7z4SZRPYmZLN6YSeRTzMzAHhH2ZPrTW4u6UaDniayRG",
+        "expiresAt": "1797910324",
+        "prize": "1000",
+        "clue": "m10-refund",
+        "status": 1,
+        "statusName": "Active",
+        "winner": "11111111111111111111111111111111",
+        "session": "7QzjFHbNGJSs7ouFqWgx63JHYBzLRrdfaGe3gbTA2X41",
+        "rentPayer": "GdDxLa1MHLhXwB7cjWSeTmPucf11sgj8AZYVcazUeENW",
+        "rollback": 0,
+        "bump": 252
+      },
+      "session": {
+        "discriminatorOk": true,
+        "challengeId": "17979102348443",
+        "creator": "GdDxLa1MHLhXwB7cjWSeTmPucf11sgj8AZYVcazUeENW",
+        "status": 0,
+        "winner": "11111111111111111111111111111111",
+        "answerIsZero": true,
+        "attemptCount": 0,
+        "bump": 254
+      },
+      "sessionContains": {
+        "answer": false,
+        "wrong": false
+      },
+      "challengeContains": {
+        "answer": false,
+        "wrong": false
+      },
+      "vaultAmount": "1000",
+      "vaultDelegate": null,
+      "creatorAmount": "5000",
+      "winnerAmount": "1000"
+    },
+    "refund:after_refund": {
+      "label": "after_refund",
+      "challengeOwner": "Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2",
+      "sessionOwner": "DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh",
+      "vaultOwner": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+      "challenge": {
+        "dataLength": 241,
+        "serializedEnd": 241,
+        "lengthMatches": true,
+        "challengeId": "17979102348443",
+        "creator": "GdDxLa1MHLhXwB7cjWSeTmPucf11sgj8AZYVcazUeENW",
+        "mint": "HWW1AhtWgbji5bRc5N2y8oRnAFDXSSNVVXgugsPZGtw7",
+        "vault": "C7z4SZRPYmZLN6YSeRTzMzAHhH2ZPrTW4u6UaDniayRG",
+        "expiresAt": "1797910324",
+        "prize": "1000",
+        "clue": "m10-refund",
+        "status": 4,
+        "statusName": "Refunded",
+        "winner": "11111111111111111111111111111111",
+        "session": "7QzjFHbNGJSs7ouFqWgx63JHYBzLRrdfaGe3gbTA2X41",
+        "rentPayer": "GdDxLa1MHLhXwB7cjWSeTmPucf11sgj8AZYVcazUeENW",
+        "rollback": 0,
+        "bump": 252
+      },
+      "session": {
+        "discriminatorOk": true,
+        "challengeId": "17979102348443",
+        "creator": "GdDxLa1MHLhXwB7cjWSeTmPucf11sgj8AZYVcazUeENW",
+        "status": 0,
+        "winner": "11111111111111111111111111111111",
+        "answerIsZero": true,
+        "attemptCount": 0,
+        "bump": 254
+      },
+      "sessionContains": {
+        "answer": false,
+        "wrong": false
+      },
+      "challengeContains": {
+        "answer": false,
+        "wrong": false
+      },
+      "vaultAmount": "0",
+      "vaultDelegate": null,
+      "creatorAmount": "6000",
+      "winnerAmount": "1000"
+    },
+    "refund:after_late_undelegate": {
+      "label": "after_late_undelegate",
+      "challengeOwner": "Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2",
+      "sessionOwner": "Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2",
+      "vaultOwner": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+      "challenge": {
+        "dataLength": 241,
+        "serializedEnd": 241,
+        "lengthMatches": true,
+        "challengeId": "17979102348443",
+        "creator": "GdDxLa1MHLhXwB7cjWSeTmPucf11sgj8AZYVcazUeENW",
+        "mint": "HWW1AhtWgbji5bRc5N2y8oRnAFDXSSNVVXgugsPZGtw7",
+        "vault": "C7z4SZRPYmZLN6YSeRTzMzAHhH2ZPrTW4u6UaDniayRG",
+        "expiresAt": "1797910324",
+        "prize": "1000",
+        "clue": "m10-refund",
+        "status": 4,
+        "statusName": "Refunded",
+        "winner": "11111111111111111111111111111111",
+        "session": "7QzjFHbNGJSs7ouFqWgx63JHYBzLRrdfaGe3gbTA2X41",
+        "rentPayer": "GdDxLa1MHLhXwB7cjWSeTmPucf11sgj8AZYVcazUeENW",
+        "rollback": 0,
+        "bump": 252
+      },
+      "session": {
+        "discriminatorOk": true,
+        "challengeId": "17979102348443",
+        "creator": "GdDxLa1MHLhXwB7cjWSeTmPucf11sgj8AZYVcazUeENW",
+        "status": 1,
+        "winner": "8kr7t7ea3B5e67JjhrG4KT8PLDCV8mtzTXeXgZ8JzTLB",
+        "answerIsZero": true,
+        "attemptCount": 2,
+        "bump": 254
+      },
+      "sessionContains": {
+        "answer": false,
+        "wrong": false
+      },
+      "challengeContains": {
+        "answer": false,
+        "wrong": false
+      },
+      "vaultAmount": "0",
+      "vaultDelegate": null,
+      "creatorAmount": "6000",
+      "winnerAmount": "1000"
+    },
+    "race1:after_race": {
+      "label": "after_race",
+      "challengeOwner": "Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2",
+      "sessionOwner": "Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2",
+      "vaultOwner": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+      "challenge": {
+        "dataLength": 240,
+        "serializedEnd": 240,
+        "lengthMatches": true,
+        "challengeId": "17979103446034",
+        "creator": "GdDxLa1MHLhXwB7cjWSeTmPucf11sgj8AZYVcazUeENW",
+        "mint": "HWW1AhtWgbji5bRc5N2y8oRnAFDXSSNVVXgugsPZGtw7",
+        "vault": "DhADCrV1MH9ASNFYi5eMUgP9EWi9CvC4D4SQntJgt9sL",
+        "expiresAt": "1797910463",
+        "prize": "1000",
+        "clue": "m10-race1",
+        "status": 2,
+        "statusName": "Settled",
+        "winner": "8kr7t7ea3B5e67JjhrG4KT8PLDCV8mtzTXeXgZ8JzTLB",
+        "session": "6wVTwtDYT8fSiYQNhYwqcmRBdieDnR7x8QEn4qA9pmZ5",
+        "rentPayer": "GdDxLa1MHLhXwB7cjWSeTmPucf11sgj8AZYVcazUeENW",
+        "rollback": 0,
+        "bump": 255
+      },
+      "session": {
+        "discriminatorOk": true,
+        "challengeId": "17979103446034",
+        "creator": "GdDxLa1MHLhXwB7cjWSeTmPucf11sgj8AZYVcazUeENW",
+        "status": 1,
+        "winner": "8kr7t7ea3B5e67JjhrG4KT8PLDCV8mtzTXeXgZ8JzTLB",
+        "answerIsZero": true,
+        "attemptCount": 2,
+        "bump": 255
+      },
+      "sessionContains": {
+        "answer": false,
+        "wrong": false
+      },
+      "challengeContains": {
+        "answer": false,
+        "wrong": false
+      },
+      "vaultAmount": "1000",
+      "vaultDelegate": null,
+      "creatorAmount": "5000",
+      "winnerAmount": "1000"
+    },
+    "race2:after_race": {
+      "label": "after_race",
+      "challengeOwner": "Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2",
+      "sessionOwner": "Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2",
+      "vaultOwner": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+      "challenge": {
+        "dataLength": 240,
+        "serializedEnd": 240,
+        "lengthMatches": true,
+        "challengeId": "17979104718675",
+        "creator": "GdDxLa1MHLhXwB7cjWSeTmPucf11sgj8AZYVcazUeENW",
+        "mint": "HWW1AhtWgbji5bRc5N2y8oRnAFDXSSNVVXgugsPZGtw7",
+        "vault": "9k9W8qDvX7CPBNVCwazXUgYx2Td3rjAwY9TzqW8tzK1E",
+        "expiresAt": "1797910591",
+        "prize": "1000",
+        "clue": "m10-race2",
+        "status": 4,
+        "statusName": "Refunded",
+        "winner": "11111111111111111111111111111111",
+        "session": "FYsvp247DEzwDMWh9rE6muSWVweiUk4ERThZDf27XoUA",
+        "rentPayer": "GdDxLa1MHLhXwB7cjWSeTmPucf11sgj8AZYVcazUeENW",
+        "rollback": 0,
+        "bump": 254
+      },
+      "session": {
+        "discriminatorOk": true,
+        "challengeId": "17979104718675",
+        "creator": "GdDxLa1MHLhXwB7cjWSeTmPucf11sgj8AZYVcazUeENW",
+        "status": 1,
+        "winner": "8kr7t7ea3B5e67JjhrG4KT8PLDCV8mtzTXeXgZ8JzTLB",
+        "answerIsZero": true,
+        "attemptCount": 2,
+        "bump": 254
+      },
+      "sessionContains": {
+        "answer": false,
+        "wrong": false
+      },
+      "challengeContains": {
+        "answer": false,
+        "wrong": false
+      },
+      "vaultAmount": "0",
+      "vaultDelegate": null,
+      "creatorAmount": "5000",
+      "winnerAmount": "2000"
+    },
+    "combo:before_combo": {
+      "label": "before_combo",
+      "challengeOwner": "Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2",
+      "sessionOwner": "Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2",
+      "vaultOwner": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+      "challenge": {
+        "dataLength": 240,
+        "serializedEnd": 240,
+        "lengthMatches": true,
+        "challengeId": "17979106324266",
+        "creator": "GdDxLa1MHLhXwB7cjWSeTmPucf11sgj8AZYVcazUeENW",
+        "mint": "HWW1AhtWgbji5bRc5N2y8oRnAFDXSSNVVXgugsPZGtw7",
+        "vault": "BTBUThhpHv6iWUrTcVEHYfRu2TtZ2sKxbgHQ4DzASFuo",
+        "expiresAt": "1797914231",
+        "prize": "1000",
+        "clue": "m10-combo",
+        "status": 2,
+        "statusName": "Settled",
+        "winner": "8kr7t7ea3B5e67JjhrG4KT8PLDCV8mtzTXeXgZ8JzTLB",
+        "session": "H8iTdUSyZKjoiagWaLoR6ZWkYtbM9bXVM4eu3uS2hbmT",
+        "rentPayer": "GdDxLa1MHLhXwB7cjWSeTmPucf11sgj8AZYVcazUeENW",
+        "rollback": 0,
+        "bump": 251
+      },
+      "session": {
+        "discriminatorOk": true,
+        "challengeId": "17979106324266",
+        "creator": "GdDxLa1MHLhXwB7cjWSeTmPucf11sgj8AZYVcazUeENW",
+        "status": 1,
+        "winner": "8kr7t7ea3B5e67JjhrG4KT8PLDCV8mtzTXeXgZ8JzTLB",
+        "answerIsZero": true,
+        "attemptCount": 2,
+        "bump": 255
+      },
+      "sessionContains": {
+        "answer": false,
+        "wrong": false
+      },
+      "challengeContains": {
+        "answer": false,
+        "wrong": false
+      },
+      "vaultAmount": "1000",
+      "vaultDelegate": null,
+      "creatorAmount": "4000",
+      "winnerAmount": "2000"
+    },
+    "combo:after_failed_combo": {
+      "label": "after_failed_combo",
+      "challengeOwner": "Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2",
+      "sessionOwner": "Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2",
+      "vaultOwner": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+      "challenge": {
+        "dataLength": 240,
+        "serializedEnd": 240,
+        "lengthMatches": true,
+        "challengeId": "17979106324266",
+        "creator": "GdDxLa1MHLhXwB7cjWSeTmPucf11sgj8AZYVcazUeENW",
+        "mint": "HWW1AhtWgbji5bRc5N2y8oRnAFDXSSNVVXgugsPZGtw7",
+        "vault": "BTBUThhpHv6iWUrTcVEHYfRu2TtZ2sKxbgHQ4DzASFuo",
+        "expiresAt": "1797914231",
+        "prize": "1000",
+        "clue": "m10-combo",
+        "status": 2,
+        "statusName": "Settled",
+        "winner": "8kr7t7ea3B5e67JjhrG4KT8PLDCV8mtzTXeXgZ8JzTLB",
+        "session": "H8iTdUSyZKjoiagWaLoR6ZWkYtbM9bXVM4eu3uS2hbmT",
+        "rentPayer": "GdDxLa1MHLhXwB7cjWSeTmPucf11sgj8AZYVcazUeENW",
+        "rollback": 0,
+        "bump": 251
+      },
+      "session": {
+        "discriminatorOk": true,
+        "challengeId": "17979106324266",
+        "creator": "GdDxLa1MHLhXwB7cjWSeTmPucf11sgj8AZYVcazUeENW",
+        "status": 1,
+        "winner": "8kr7t7ea3B5e67JjhrG4KT8PLDCV8mtzTXeXgZ8JzTLB",
+        "answerIsZero": true,
+        "attemptCount": 2,
+        "bump": 255
+      },
+      "sessionContains": {
+        "answer": false,
+        "wrong": false
+      },
+      "challengeContains": {
+        "answer": false,
+        "wrong": false
+      },
+      "vaultAmount": "1000",
+      "vaultDelegate": null,
+      "creatorAmount": "4000",
+      "winnerAmount": "2000"
+    }
+  },
+  "teeIntegrity": {
+    "ok": true
+  },
+  "leakScan": [
+    {
+      "caseId": "validator",
+      "name": "challenge",
+      "exists": false
+    },
+    {
+      "caseId": "validator",
+      "name": "session",
+      "exists": false
+    },
+    {
+      "caseId": "validator",
+      "name": "vault",
+      "exists": false
+    },
+    {
+      "caseId": "l1",
+      "name": "challenge",
+      "owner": "Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2",
+      "contains": {
+        "answer": false,
+        "wrong": false
+      }
+    },
+    {
+      "caseId": "l1",
+      "name": "session",
+      "owner": "DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh",
+      "contains": {
+        "answer": false,
+        "wrong": false
+      }
+    },
+    {
+      "caseId": "l1",
+      "name": "vault",
+      "owner": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+      "contains": {
+        "answer": false,
+        "wrong": false
+      }
+    },
+    {
+      "caseId": "happy",
+      "name": "challenge",
+      "owner": "Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2",
+      "contains": {
+        "answer": false,
+        "wrong": false
+      }
+    },
+    {
+      "caseId": "happy",
+      "name": "session",
+      "owner": "Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2",
+      "contains": {
+        "answer": false,
+        "wrong": false
+      }
+    },
+    {
+      "caseId": "happy",
+      "name": "vault",
+      "owner": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+      "contains": {
+        "answer": false,
+        "wrong": false
+      }
+    },
+    {
+      "caseId": "refund",
+      "name": "challenge",
+      "owner": "Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2",
+      "contains": {
+        "answer": false,
+        "wrong": false
+      }
+    },
+    {
+      "caseId": "refund",
+      "name": "session",
+      "owner": "Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2",
+      "contains": {
+        "answer": false,
+        "wrong": false
+      }
+    },
+    {
+      "caseId": "refund",
+      "name": "vault",
+      "owner": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+      "contains": {
+        "answer": false,
+        "wrong": false
+      }
+    },
+    {
+      "caseId": "race1",
+      "name": "challenge",
+      "owner": "Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2",
+      "contains": {
+        "answer": false,
+        "wrong": false
+      }
+    },
+    {
+      "caseId": "race1",
+      "name": "session",
+      "owner": "Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2",
+      "contains": {
+        "answer": false,
+        "wrong": false
+      }
+    },
+    {
+      "caseId": "race1",
+      "name": "vault",
+      "owner": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+      "contains": {
+        "answer": false,
+        "wrong": false
+      }
+    },
+    {
+      "caseId": "race2",
+      "name": "challenge",
+      "owner": "Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2",
+      "contains": {
+        "answer": false,
+        "wrong": false
+      }
+    },
+    {
+      "caseId": "race2",
+      "name": "session",
+      "owner": "Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2",
+      "contains": {
+        "answer": false,
+        "wrong": false
+      }
+    },
+    {
+      "caseId": "race2",
+      "name": "vault",
+      "owner": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+      "contains": {
+        "answer": false,
+        "wrong": false
+      }
+    },
+    {
+      "caseId": "combo",
+      "name": "challenge",
+      "owner": "Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2",
+      "contains": {
+        "answer": false,
+        "wrong": false
+      }
+    },
+    {
+      "caseId": "combo",
+      "name": "session",
+      "owner": "Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2",
+      "contains": {
+        "answer": false,
+        "wrong": false
+      }
+    },
+    {
+      "caseId": "combo",
+      "name": "vault",
+      "owner": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+      "contains": {
+        "answer": false,
+        "wrong": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "markers": {
+    "answer": "3e7089eb02acf0cfdb10271700adca66c9c76ceb1ec4ece9e4ce8a961a2eb55c",
+    "wrong": "6f6158db9cafdb99db8a03d8221e1e4595f04dcaf679e16628b60f4dbea8052c",
+    "decoy": "7e15df158b8d6790e5ba8154f884f6cfc371b71b504ec3381f856620d5ed3c99"
+  },
+  "minted": true,
+  "challengeId": "1797905573995",
+  "expiresAt": "1797909173",
+  "sessionBump": 254,
+  "addresses": {
+    "mint": "7Zmgpq2JMSjr7Tikyi5TwDSrAw7rZ8CE8LXgU3KofgUj",
+    "creatorAta": "BGh7jcuzSQW9CTWCE3GEfi2Mv1JPAWupXScZgDgKS5q4",
+    "challenge": "D9teZpjRcVa9x9NapBptQpfqN8ZTWApbH1qR3CufW7SU",
+    "session": "GxNazHJcr7rWQdGAsMwrY5oyAyttc3KHh4dUbaEhiZPZ",
+    "vaultAuthority": "6FwtZVk13mvTm5ruUpuwBETiHUDmUGF9SQEQs3WaK3Gj",
+    "vault": "ChZKkUdQwVTCEpgNRNfZq71PWFW89z8D5bcUD4RgERP9",
+    "permission": "6SHgNBvS8CtPa56pfk9JRjm9uA4d5bgT3BMQKfCqbF4r"
+  },
+  "signatures": {
+    "init": "3bvUA99h6A1y2xXRKLW1iYm1FNHgtyk7cizFCTAx4N6AqJVnzch4oK95FKJHd8HaHWKeg47Gvgp5dFHqudypLNd8",
+    "seal": "2qv6ADfpJYrHjJqdUfJJtCEvcWzN5QXdFCH9mNEtN8J681raZtWxZHYeDygAdkpohzYzDyKMvry9DXWBPTS8wVTx"
+  }
+}

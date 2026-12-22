@@ -1,0 +1,34 @@
+{
+  "label": "F anon bundle wrong-marker",
+  "result": {
+    "context": {
+      "slot": 1114765261
+    },
+    "value": {
+      "accounts": null,
+      "err": {
+        "InstructionError": [
+          0,
+          {
+            "Custom": 6036
+          }
+        ]
+      },
+      "fee": null,
+      "innerInstructions": null,
+      "loadedAccountsDataSize": null,
+      "loadedAddresses": null,
+      "logs": [],
+      "postBalances": null,
+      "postTokenBalances": null,
+      "preBalances": null,
+      "preTokenBalances": null,
+      "replacementBlockhash": {
+        "blockhash": "2N3vkcqiZ64amJtP9fTcr2SaWEeHp3iBDZXqXq8UEpjJ",
+        "lastValidBlockHeight": 1114771260
+      },
+      "returnData": null,
+      "unitsConsumed": 0
+    }
+  }
+}

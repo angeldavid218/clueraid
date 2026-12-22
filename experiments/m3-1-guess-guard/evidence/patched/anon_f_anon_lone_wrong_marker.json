@@ -1,0 +1,27 @@
+{
+  "label": "F anon lone wrong-marker",
+  "result": {
+    "context": {
+      "slot": 1114765237
+    },
+    "value": {
+      "accounts": null,
+      "err": null,
+      "fee": null,
+      "innerInstructions": null,
+      "loadedAccountsDataSize": null,
+      "loadedAddresses": null,
+      "logs": [],
+      "postBalances": null,
+      "postTokenBalances": null,
+      "preBalances": null,
+      "preTokenBalances": null,
+      "replacementBlockhash": {
+        "blockhash": "EuErivH6MmP4KhXGURYuUmCBtJFdQfeZdhVhn4gAyUjm",
+        "lastValidBlockHeight": 1114771236
+      },
+      "returnData": null,
+      "unitsConsumed": 0
+    }
+  }
+}

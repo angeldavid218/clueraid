@@ -1,0 +1,39 @@
+# OS
+.DS_Store
+**/.DS_Store
+
+# Planning docs kept local. Research, architecture, milestones, and frontend notes
+# are working papers, not part of the published repository.
+/docs/
+
+# Secrets and local environment files
+.env
+.env.*
+!.env.example
+!**/.env.example
+!**/.env.production
+**/.env.local
+**/.env*.local
+**/*.pem
+**/keys/
+**/*-keypair.json
+**/id.json
+
+# Dependencies and build output
+**/node_modules/
+**/.next/
+**/out/
+**/build/
+**/coverage/
+**/target/
+**/.anchor/
+**/test-ledger/
+**/.vercel/
+**/*.tsbuildinfo
+**/next-env.d.ts
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*

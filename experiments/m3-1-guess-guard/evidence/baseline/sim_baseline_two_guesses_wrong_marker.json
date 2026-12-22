@@ -1,0 +1,31 @@
+{
+  "label": "baseline two guesses wrong-marker",
+  "result": {
+    "context": {
+      "slot": 1114754363
+    },
+    "value": {
+      "accounts": null,
+      "err": {
+        "InstructionError": [
+          1,
+          {
+            "Custom": 6026
+          }
+        ]
+      },
+      "fee": null,
+      "innerInstructions": null,
+      "loadedAccountsDataSize": null,
+      "loadedAddresses": null,
+      "logs": [],
+      "postBalances": null,
+      "postTokenBalances": null,
+      "preBalances": null,
+      "preTokenBalances": null,
+      "replacementBlockhash": null,
+      "returnData": null,
+      "unitsConsumed": 0
+    }
+  }
+}

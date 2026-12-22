@@ -1,0 +1,138 @@
+{
+  "blockTime": 1797885037,
+  "meta": {
+    "computeUnitsConsumed": 6903,
+    "costUnits": 8616,
+    "err": {
+      "InstructionError": [
+        1,
+        {
+          "Custom": 2040
+        }
+      ]
+    },
+    "fee": 5000,
+    "innerInstructions": [],
+    "loadedAddresses": {
+      "readonly": [],
+      "writable": []
+    },
+    "logMessages": [
+      "Program ComputeBudget111111111111111111111111111111 invoke [1]",
+      "Program ComputeBudget111111111111111111111111111111 success",
+      "Program Fn8tmrH5Um6ENddFzu2TRMCQdGadvARB5CHC8Djwwuqz invoke [1]",
+      "Program log: Instruction: Refund",
+      "Program log: AnchorError caused by account: destination. Error Code: ConstraintDuplicateMutableAccount. Error Number: 2040. Error Message: A duplicate mutable account constraint was violated.",
+      "Program Fn8tmrH5Um6ENddFzu2TRMCQdGadvARB5CHC8Djwwuqz consumed 6753 of 1399850 compute units",
+      "Program Fn8tmrH5Um6ENddFzu2TRMCQdGadvARB5CHC8Djwwuqz failed: custom program error: 0x7f8"
+    ],
+    "postBalances": [
+      1585699691,
+      754475,
+      1254025,
+      0,
+      1,
+      540750,
+      422300,
+      20518277857
+    ],
+    "postTokenBalances": [
+      {
+        "accountIndex": 1,
+        "mint": "EFsBZwXJFwqMfkS1ZPbpdmo7wrKHaD37EPn2VBQzt5uZ",
+        "owner": "FrD3NjeseBMDGET5UsKFMmL3MpSvrxJfwpqDxg5NzNdv",
+        "programId": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+        "uiTokenAmount": {
+          "amount": "0",
+          "decimals": 0,
+          "uiAmount": null,
+          "uiAmountString": "0"
+        }
+      }
+    ],
+    "preBalances": [
+      1585704691,
+      754475,
+      1254025,
+      0,
+      1,
+      540750,
+      422300,
+      20518277857
+    ],
+    "preTokenBalances": [
+      {
+        "accountIndex": 1,
+        "mint": "EFsBZwXJFwqMfkS1ZPbpdmo7wrKHaD37EPn2VBQzt5uZ",
+        "owner": "FrD3NjeseBMDGET5UsKFMmL3MpSvrxJfwpqDxg5NzNdv",
+        "programId": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+        "uiTokenAmount": {
+          "amount": "0",
+          "decimals": 0,
+          "uiAmount": null,
+          "uiAmountString": "0"
+        }
+      }
+    ],
+    "rewards": [],
+    "status": {
+      "Err": {
+        "InstructionError": [
+          1,
+          {
+            "Custom": 2040
+          }
+        ]
+      }
+    }
+  },
+  "slot": 535623509,
+  "transaction": {
+    "message": {
+      "header": {
+        "numReadonlySignedAccounts": 0,
+        "numReadonlyUnsignedAccounts": 5,
+        "numRequiredSignatures": 1
+      },
+      "accountKeys": [
+        "FrD3NjeseBMDGET5UsKFMmL3MpSvrxJfwpqDxg5NzNdv",
+        "2aBjtxuyGDmRfhEVaZdTtt2Fo21neFY8TKBnJ2XkZHqj",
+        "FqDh9vgdAXZgVDt1y4VftqTVCpJHEFZ9CuRHGtCDqjXJ",
+        "BFENFFXawNX8Pzv1bbeA8yWzy6PdWu285PVgpCce5YTr",
+        "ComputeBudget111111111111111111111111111111",
+        "EFsBZwXJFwqMfkS1ZPbpdmo7wrKHaD37EPn2VBQzt5uZ",
+        "Fn8tmrH5Um6ENddFzu2TRMCQdGadvARB5CHC8Djwwuqz",
+        "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
+      ],
+      "recentBlockhash": "AfnbVyFSpigDbyRHfPDoV6F8wZAD4wo6ksiJb7f5UVKE",
+      "instructions": [
+        {
+          "accounts": [],
+          "data": "K1FDJ7",
+          "programIdIndex": 4,
+          "stackHeight": 1
+        },
+        {
+          "accounts": [
+            0,
+            2,
+            3,
+            1,
+            1,
+            5,
+            7
+          ],
+          "data": "J2k8mxhK9VFq5SR4Vij3V",
+          "programIdIndex": 6,
+          "stackHeight": 1
+        }
+      ],
+      "indexToProgramIds": {}
+    },
+    "signatures": [
+      "SW9g22pRfAq7KPH5yybu6qRFk9yJaaaV1M6YvrMLmqivtPZwmDRSQPzrpAVuV3e8TFTBW5v38YBj2G4bJw6TXZj"
+    ]
+  },
+  "transactionIndex": 1,
+  "version": "legacy"
+}

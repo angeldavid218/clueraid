@@ -1,0 +1,102 @@
+{
+  "blockTime": 1797899903,
+  "meta": {
+    "computeUnitsConsumed": 10661,
+    "costUnits": 12072,
+    "err": {
+      "InstructionError": [
+        1,
+        {
+          "Custom": 6014
+        }
+      ]
+    },
+    "fee": 5000,
+    "innerInstructions": [],
+    "loadedAddresses": {
+      "readonly": [],
+      "writable": []
+    },
+    "logMessages": [
+      "Program ComputeBudget111111111111111111111111111111 invoke [1]",
+      "Program ComputeBudget111111111111111111111111111111 success",
+      "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw invoke [1]",
+      "Program log: Instruction: SubmitGuess",
+      "Program log: AnchorError thrown in programs/m3-sanitize/src/lib.rs:407. Error Code: MagicContextRejected. Error Number: 6014. Error Message: magic context is not owned by the magic program.",
+      "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw consumed 10511 of 1399850 compute units",
+      "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw failed: custom program error: 0x177e"
+    ],
+    "postBalances": [
+      2995000,
+      1944125,
+      1,
+      422300,
+      0,
+      0
+    ],
+    "postTokenBalances": [],
+    "preBalances": [
+      3000000,
+      1944125,
+      1,
+      422300,
+      0,
+      0
+    ],
+    "preTokenBalances": [],
+    "rewards": [],
+    "status": {
+      "Err": {
+        "InstructionError": [
+          1,
+          {
+            "Custom": 6014
+          }
+        ]
+      }
+    }
+  },
+  "slot": 535685670,
+  "transaction": {
+    "message": {
+      "accountKeys": [
+        "ARzfNAeHuZdKYhoWQSi26ANDPyLA4QAQRQPffrVyFtEY",
+        "2WLTstS2HxjqVBXzPtwvQMdt2hyhH3xRAkmvZfy7YMy1",
+        "ComputeBudget111111111111111111111111111111",
+        "DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw",
+        "Magic11111111111111111111111111111111111111",
+        "MagicContext1111111111111111111111111111111"
+      ],
+      "header": {
+        "numReadonlySignedAccounts": 0,
+        "numReadonlyUnsignedAccounts": 4,
+        "numRequiredSignatures": 1
+      },
+      "instructions": [
+        {
+          "accounts": [],
+          "data": "K1FDJ7",
+          "programIdIndex": 2,
+          "stackHeight": 1
+        },
+        {
+          "accounts": [
+            0,
+            1,
+            5,
+            4
+          ],
+          "data": "44C7mfm9YnhykkEA9PfgyY4REXgERgdyG6WenPyfY7KkWwhwZ3qfsuV",
+          "programIdIndex": 3,
+          "stackHeight": 1
+        }
+      ],
+      "recentBlockhash": "8KauH9NmcTQiYhGpdmHsMzA84uyvMXvkpzw3XH6w3bjn"
+    },
+    "signatures": [
+      "35EesufDGoS44TdLBQCLprTtgFaacWgvM5jLnyyMkJRVyJjgC9WnJTfdKiu9BD5j3mo7p6JLDx9xy1imf1KYqkwE"
+    ]
+  },
+  "transactionIndex": 10,
+  "version": "legacy"
+}

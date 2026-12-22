@@ -1,0 +1,20 @@
+{
+  "at": "2026-12-22T00:48:19.074Z",
+  "reader": "no token",
+  "dataLength": 5242880,
+  "nonZeroBytes": 3,
+  "sessions": {
+    "main": {
+      "containsAnswer": false,
+      "containsWrongGuess": false
+    },
+    "adversarial/": {
+      "containsAnswer": false,
+      "containsWrongGuess": false
+    },
+    "surfaces/": {
+      "containsAnswer": false,
+      "containsWrongGuess": false
+    }
+  }
+}

@@ -1,0 +1,22 @@
+[package]
+name = "m5-deadline-race"
+version = "0.1.0"
+description = "M5 fixture: L1 deadline race between finalize, claim, and refund. Not the ClueRaid game and not a TEE settlement."
+edition = "2021"
+
+[lib]
+crate-type = ["cdylib", "lib"]
+name = "m5_deadline_race"
+
+[features]
+default = []
+cpi = ["no-entrypoint"]
+no-entrypoint = []
+no-idl = []
+no-log-ix-name = []
+idl-build = ["anchor-lang/idl-build", "anchor-spl/idl-build"]
+anchor-debug = []
+
+[dependencies]
+anchor-lang = "1.2.2"
+anchor-spl = "1.2.2"

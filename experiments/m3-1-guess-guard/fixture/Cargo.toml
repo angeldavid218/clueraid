@@ -1,0 +1,20 @@
+[package]
+name = "m3-1-fixture"
+version = "0.1.0"
+description = "M3.1 test fixture only. A third-party program that reports what it can see of a transaction and forwards calls as CPIs."
+edition = "2021"
+
+[lib]
+crate-type = ["cdylib", "lib"]
+name = "m3_1_fixture"
+
+[dependencies]
+solana-program = "=3.0.0"
+
+[profile.release]
+overflow-checks = true
+lto = "fat"
+codegen-units = 1
+opt-level = "z"
+
+[workspace]

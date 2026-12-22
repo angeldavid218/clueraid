@@ -1,0 +1,1642 @@
+{
+  "programId": "DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw",
+  "phases": {
+    "setup": {
+      "finishedAt": "2026-12-21T22:04:49.066Z"
+    },
+    "privacy": {
+      "finishedAt": "2026-12-21T22:05:18.663Z"
+    },
+    "seal": {
+      "finishedAt": "2026-12-21T22:06:21.100Z"
+    }
+  },
+  "steps": [
+    {
+      "layer": "devnet",
+      "label": "fund test wallets",
+      "signature": "3y7pN7qfeZmZJmzSuoMg8cNcNq9ZSm7kGjkL9n132Huyb6yBHZLTSzLMiW6m1WSbQN3ozEafLr3Hf8Bh4AL2a1hV",
+      "slot": 535647142,
+      "ok": true,
+      "err": null,
+      "errorCode": null,
+      "errorNumber": null,
+      "custom": null,
+      "file": "tx_l1_fund_test_wallets.json",
+      "logs": [
+        "Program ComputeBudget111111111111111111111111111111 invoke [1]",
+        "Program ComputeBudget111111111111111111111111111111 success",
+        "Program 11111111111111111111111111111111 invoke [1]",
+        "Program 11111111111111111111111111111111 success",
+        "Program 11111111111111111111111111111111 invoke [1]",
+        "Program 11111111111111111111111111111111 success",
+        "Program 11111111111111111111111111111111 invoke [1]",
+        "Program 11111111111111111111111111111111 success",
+        "Program 11111111111111111111111111111111 invoke [1]",
+        "Program 11111111111111111111111111111111 success",
+        "Program 11111111111111111111111111111111 invoke [1]",
+        "Program 11111111111111111111111111111111 success"
+      ]
+    },
+    {
+      "layer": "devnet",
+      "label": "initialize_and_delegate",
+      "signature": "2ZRBk9Jwn2snHwvmnLxndfPFTAHbhfD8fyk4BUDqLvbP2HVmqFd1B4jkjkA8HaPmsPXkRDG74Lpxziw2YEbamd5e",
+      "slot": 535647161,
+      "ok": true,
+      "err": null,
+      "errorCode": null,
+      "errorNumber": null,
+      "custom": null,
+      "file": "tx_l1_initialize_and_delegate.json",
+      "logs": [
+        "Program ComputeBudget111111111111111111111111111111 invoke [1]",
+        "Program ComputeBudget111111111111111111111111111111 success",
+        "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw invoke [1]",
+        "Program log: Instruction: InitializeAndDelegate",
+        "Program 11111111111111111111111111111111 invoke [2]",
+        "Program 11111111111111111111111111111111 success",
+        "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL invoke [2]",
+        "Program log: Create",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [3]",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 179 of 1368672 compute units",
+        "Program return: TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA pQAAAAAAAAA=",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success",
+        "Program 11111111111111111111111111111111 invoke [3]",
+        "Program 11111111111111111111111111111111 success",
+        "Program log: Initialize the associated token account",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [3]",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 37 of 1363583 compute units",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [3]",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 233 of 1361120 compute units",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success",
+        "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL consumed 15010 of 1375593 compute units",
+        "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL success",
+        "Program 11111111111111111111111111111111 invoke [2]",
+        "Program 11111111111111111111111111111111 success",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 105 of 1312537 compute units",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success",
+        "Program 11111111111111111111111111111111 invoke [2]",
+        "Program 11111111111111111111111111111111 success",
+        "Program 11111111111111111111111111111111 invoke [2]",
+        "Program 11111111111111111111111111111111 success",
+        "Program DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh invoke [2]",
+        "Program 11111111111111111111111111111111 invoke [3]",
+        "Program 11111111111111111111111111111111 success",
+        "Program 11111111111111111111111111111111 invoke [3]",
+        "Program 11111111111111111111111111111111 success",
+        "Program DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh consumed 22044 of 1288286 compute units",
+        "Program DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh success",
+        "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw consumed 136393 of 1399850 compute units",
+        "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw success"
+      ]
+    },
+    {
+      "layer": "tee",
+      "label": "B1 seal (decoy) before a permission account exists",
+      "sender": "creator",
+      "feePayer": "Es3JCK5az7pTDkBhEoTm48Tk9TtwRPrM9BiEHvzk2FHy",
+      "signature": "3hG2jdGTdcr8hwe9it1nTUC6LrYfqxZM8TTtazL5mSnXUojgiL1KSd3No1aZFQfGKUfDwoB3uUVKG5bwzCocdXE9",
+      "ok": false,
+      "landed": false,
+      "message": "Simulation failed. \nMessage: transaction verification error: Error processing Instruction 0: custom program error: 0x1783. \n\nCatch the `SendTransactionError` and call `getLogs()` on it for full details.",
+      "logs": null,
+      "errorCode": null,
+      "errorNumber": null,
+      "custom": null,
+      "expectedError": "PermissionMissing (6019, 0x1783)",
+      "matchedByName": false,
+      "matchedByCode": true,
+      "pass": true
+    },
+    {
+      "layer": "tee",
+      "label": "B2 init_permission by player A",
+      "sender": "playerA",
+      "feePayer": "33Dq64P8K3FCk9SB7RgwCX2YbzeXGPNsZd22BG2QU8g8",
+      "signature": "4vHQtnTuH9P4zW6saR5kABMwckmTm6sXsJRoop6ciksu7HvjhdG5x8xHzcR72yWMunXvpXEw7Aw7VHriYYCc9aSk",
+      "ok": false,
+      "landed": false,
+      "message": "Simulation failed. \nMessage: transaction verification error: Error processing Instruction 0: custom program error: 0x177c. \n\nCatch the `SendTransactionError` and call `getLogs()` on it for full details.",
+      "logs": null,
+      "errorCode": null,
+      "errorNumber": null,
+      "custom": null,
+      "expectedError": "NotCreator (6012, 0x177c)",
+      "matchedByName": false,
+      "matchedByCode": true,
+      "pass": true
+    },
+    {
+      "layer": "tee",
+      "label": "B3 init_permission by creator",
+      "sender": "creator",
+      "feePayer": "Es3JCK5az7pTDkBhEoTm48Tk9TtwRPrM9BiEHvzk2FHy",
+      "signature": "5mqmsq46bhpTcXnZQsfQo1ZgcmMPFSmKHaeYjudhdv8LkpU37uQMYbgoQXafUgxuPXJ4YAjNTMoJr62YtHicUS5Q",
+      "confirm": "subscription",
+      "ok": true,
+      "landed": true,
+      "err": null,
+      "slot": null,
+      "pass": true
+    },
+    {
+      "layer": "tee",
+      "label": "B4 seal (decoy) while the permission is public",
+      "sender": "creator",
+      "feePayer": "Es3JCK5az7pTDkBhEoTm48Tk9TtwRPrM9BiEHvzk2FHy",
+      "signature": "4Mnhh8gchoN573SddwaFKSiFUaQjRAy78DEt8LxPBeSK6fyc1zp88jppdrqCL47YGWenZTVyytzrbQUM4a1LXrLs",
+      "ok": false,
+      "landed": false,
+      "message": "Simulation failed. \nMessage: transaction verification error: Error processing Instruction 0: custom program error: 0x1785. \n\nCatch the `SendTransactionError` and call `getLogs()` on it for full details.",
+      "logs": null,
+      "errorCode": null,
+      "errorNumber": null,
+      "custom": null,
+      "expectedError": "PermissionNotPrivate (6021, 0x1785)",
+      "matchedByName": false,
+      "matchedByCode": true,
+      "pass": true
+    },
+    {
+      "layer": "tee",
+      "label": "B5 set_private by player A",
+      "sender": "playerA",
+      "feePayer": "33Dq64P8K3FCk9SB7RgwCX2YbzeXGPNsZd22BG2QU8g8",
+      "signature": "5Tv5bzAjmUVQFDreyZB8XCpD4eyaPKspxrraoe6JSmuqkLL2WBPJBEU6KM6yxhMXsuQ1f9QNnby7N7anHTJZc35y",
+      "ok": false,
+      "landed": false,
+      "message": "Simulation failed. \nMessage: transaction verification error: Error processing Instruction 0: custom program error: 0x177c. \n\nCatch the `SendTransactionError` and call `getLogs()` on it for full details.",
+      "logs": null,
+      "errorCode": null,
+      "errorNumber": null,
+      "custom": null,
+      "expectedError": "NotCreator (6012, 0x177c)",
+      "matchedByName": false,
+      "matchedByCode": true,
+      "pass": true
+    },
+    {
+      "layer": "tee",
+      "label": "B6 set_private by creator",
+      "sender": "creator",
+      "feePayer": "Es3JCK5az7pTDkBhEoTm48Tk9TtwRPrM9BiEHvzk2FHy",
+      "signature": "4BzhmyNYgFUqPDpVgRhpW2Jr2UD8y9i42nMahYmoKz9sfchZLmhNVtTfmrZBnnDoMEoQrPpijkM11zXwnBdi2YVU",
+      "confirm": "subscription",
+      "ok": true,
+      "landed": true,
+      "err": null,
+      "slot": null,
+      "pass": true
+    },
+    {
+      "layer": "tee",
+      "label": "C1 seal (decoy) by player A",
+      "sender": "playerA",
+      "feePayer": "33Dq64P8K3FCk9SB7RgwCX2YbzeXGPNsZd22BG2QU8g8",
+      "signature": "6Cr53yWzngmMbDDsgSuQBvYGRQq1dQXBiCVuRewGfaZ1uGKt51UMqo6UKxLTytcgAtoUseVnrp5AvWtLoqSUnz2",
+      "ok": false,
+      "landed": false,
+      "message": "Simulation failed. \nMessage: transaction verification error: Error processing Instruction 0: custom program error: 0x177c. \n\nCatch the `SendTransactionError` and call `getLogs()` on it for full details.",
+      "logs": null,
+      "errorCode": null,
+      "errorNumber": null,
+      "custom": null,
+      "expectedError": "NotCreator (6012, 0x177c)",
+      "matchedByName": false,
+      "matchedByCode": true,
+      "pass": true
+    },
+    {
+      "layer": "tee",
+      "label": "C2 seal with an all-zero value",
+      "sender": "creator",
+      "feePayer": "Es3JCK5az7pTDkBhEoTm48Tk9TtwRPrM9BiEHvzk2FHy",
+      "signature": "55B1iNeEdwqxjCzQZzqW61wjqJVQ8W48HvJHxU9wSKYGDJDxM5e9WTzAXqGDBSx1fk367G2iEEYYcVd32se1RLea",
+      "ok": false,
+      "landed": false,
+      "message": "Simulation failed. \nMessage: transaction verification error: Error processing Instruction 0: custom program error: 0x1782. \n\nCatch the `SendTransactionError` and call `getLogs()` on it for full details.",
+      "logs": null,
+      "errorCode": null,
+      "errorNumber": null,
+      "custom": null,
+      "expectedError": "ZeroValue (6018, 0x1782)",
+      "matchedByName": false,
+      "matchedByCode": true,
+      "pass": true
+    },
+    {
+      "layer": "tee",
+      "label": "C3 seal answer marker by creator",
+      "sender": "creator",
+      "feePayer": "Es3JCK5az7pTDkBhEoTm48Tk9TtwRPrM9BiEHvzk2FHy",
+      "signature": "5kLCeQ6DFJDLd4T2TzxJ3L21pztmBLG5oAEBSG3USQ4Fw4Adqd7YZ8R1micJuJToMmA1MnGHSdQdKaUcK6L721dx",
+      "confirm": "subscription",
+      "ok": true,
+      "landed": true,
+      "err": null,
+      "slot": null,
+      "pass": true
+    },
+    {
+      "layer": "tee",
+      "label": "C4 seal (decoy) a second time",
+      "sender": "creator",
+      "feePayer": "Es3JCK5az7pTDkBhEoTm48Tk9TtwRPrM9BiEHvzk2FHy",
+      "signature": "3umSy4XVVUjvu2jfErECCgSYAofF23sxsVTBMzEUrwnPYzxhzo76sJMNQCtXgf46eX78PT316WXnqDCUZc6uV7as",
+      "ok": false,
+      "landed": false,
+      "message": "Simulation failed. \nMessage: transaction verification error: Error processing Instruction 0: custom program error: 0x1780. \n\nCatch the `SendTransactionError` and call `getLogs()` on it for full details.",
+      "logs": null,
+      "errorCode": null,
+      "errorNumber": null,
+      "custom": null,
+      "expectedError": "AlreadySealed (6016, 0x1780)",
+      "matchedByName": false,
+      "matchedByCode": true,
+      "pass": true
+    },
+    {
+      "layer": "tee",
+      "label": "C5 set_private after the answer is sealed",
+      "sender": "creator",
+      "feePayer": "Es3JCK5az7pTDkBhEoTm48Tk9TtwRPrM9BiEHvzk2FHy",
+      "signature": "pGyE6GkRLcciyqGNX6yyFwM3SEd5Jm45qNF3L33QbLpVsWJSC4K4pBrD9AhwgPS3GjUn23byqdpudk3bvy2gYnS",
+      "ok": false,
+      "landed": false,
+      "message": "Simulation failed. \nMessage: transaction verification error: Error processing Instruction 0: custom program error: 0x1780. \n\nCatch the `SendTransactionError` and call `getLogs()` on it for full details.",
+      "logs": null,
+      "errorCode": null,
+      "errorNumber": null,
+      "custom": null,
+      "expectedError": "AlreadySealed (6016, 0x1780)",
+      "matchedByName": false,
+      "matchedByCode": true,
+      "pass": true
+    },
+    {
+      "layer": "tee",
+      "label": "D1 creator submits the answer as a guess",
+      "sender": "creator",
+      "feePayer": "Es3JCK5az7pTDkBhEoTm48Tk9TtwRPrM9BiEHvzk2FHy",
+      "signature": "5hLtEoF9U6zqhXuFvWFzry37SNP4PgpUf7nrmAJFXwCHymoTx55tawFh6M2n8qgKLWSifxAsWDojy5iQ7N7kdB2G",
+      "ok": false,
+      "landed": false,
+      "message": "Simulation failed. \nMessage: transaction verification error: Error processing Instruction 0: custom program error: 0x1788. \n\nCatch the `SendTransactionError` and call `getLogs()` on it for full details.",
+      "logs": null,
+      "errorCode": null,
+      "errorNumber": null,
+      "custom": null,
+      "expectedError": "CreatorCannotPlay (6024, 0x1788)",
+      "matchedByName": false,
+      "matchedByCode": true,
+      "pass": true
+    },
+    {
+      "layer": "tee",
+      "label": "D2 player D submits an all-zero guess",
+      "sender": "playerD",
+      "feePayer": "ARzfNAeHuZdKYhoWQSi26ANDPyLA4QAQRQPffrVyFtEY",
+      "signature": "2QZTHtMDRTvY8TnRh3m4d6bSEvRB5TmrBE21RkFEwBVauP7Ax74ZfgvUds1GFMEkLN9zNNhdaSujMan7KV9Zwenq",
+      "ok": false,
+      "landed": false,
+      "message": "Simulation failed. \nMessage: transaction verification error: Error processing Instruction 0: custom program error: 0x1782. \n\nCatch the `SendTransactionError` and call `getLogs()` on it for full details.",
+      "logs": null,
+      "errorCode": null,
+      "errorNumber": null,
+      "custom": null,
+      "expectedError": "ZeroValue (6018, 0x1782)",
+      "matchedByName": false,
+      "matchedByCode": true,
+      "pass": true
+    },
+    {
+      "layer": "tee",
+      "label": "D3 player A submits the wrong-guess marker",
+      "sender": "playerA",
+      "feePayer": "33Dq64P8K3FCk9SB7RgwCX2YbzeXGPNsZd22BG2QU8g8",
+      "signature": "xMsWewCNUFy9FUMzpbFiLAFgbrVrXbAgpprvWwTe3izKbEgNc5jcWTdcDH9qfSx5FYRBcBFDdyrY7jP2f42FyJm",
+      "confirm": "subscription",
+      "ok": true,
+      "landed": true,
+      "err": null,
+      "slot": null,
+      "pass": true
+    },
+    {
+      "layer": "tee",
+      "label": "D4 player A submits a second guess (decoy)",
+      "sender": "playerA",
+      "feePayer": "33Dq64P8K3FCk9SB7RgwCX2YbzeXGPNsZd22BG2QU8g8",
+      "signature": "3MQr5kzLMLuphbaC2kTv2fESNeaAmEmKky3DCVK8kJjmDkqgdxJoRi6ZiTZUgrf3hmtyKAEdeknK1nryLxwz8t1s",
+      "ok": false,
+      "landed": false,
+      "message": "Simulation failed. \nMessage: transaction verification error: Error processing Instruction 0: custom program error: 0x178a. \n\nCatch the `SendTransactionError` and call `getLogs()` on it for full details.",
+      "logs": null,
+      "errorCode": null,
+      "errorNumber": null,
+      "custom": null,
+      "expectedError": "AlreadyAttempted (6026, 0x178a)",
+      "matchedByName": false,
+      "matchedByCode": true,
+      "pass": true
+    },
+    {
+      "layer": "tee",
+      "label": "D5 sanitize before any winner",
+      "sender": "playerA",
+      "feePayer": "33Dq64P8K3FCk9SB7RgwCX2YbzeXGPNsZd22BG2QU8g8",
+      "signature": "3wv51g2YsTAJb8AQEPpR1pCj82yGjLVCEBYVYbGfHNVDd53UEDJufiUhaQ1dqNd32fRGEv12dacHnozPXkHgTFg1",
+      "ok": false,
+      "landed": false,
+      "message": "Simulation failed. \nMessage: transaction verification error: Error processing Instruction 0: custom program error: 0x178b. \n\nCatch the `SendTransactionError` and call `getLogs()` on it for full details.",
+      "logs": null,
+      "errorCode": null,
+      "errorNumber": null,
+      "custom": null,
+      "expectedError": "NoWinner (6027, 0x178b)",
+      "matchedByName": false,
+      "matchedByCode": true,
+      "pass": true
+    }
+  ],
+  "tests": {
+    "minimum_instruction_set": {
+      "expected": "no finalize, claim, refund, or standalone delegate instruction",
+      "actual": [
+        "init_permission",
+        "initialize_and_delegate",
+        "process_undelegation",
+        "sanitize",
+        "seal_answer",
+        "set_private",
+        "submit_guess",
+        "undelegate"
+      ],
+      "pass": true
+    },
+    "A_atomic_init": {
+      "expected": "one L1 transaction creates Challenge, Session, and vault, moves the prize, and delegates Session to the public TEE",
+      "signature": "2ZRBk9Jwn2snHwvmnLxndfPFTAHbhfD8fyk4BUDqLvbP2HVmqFd1B4jkjkA8HaPmsPXkRDG74Lpxziw2YEbamd5e",
+      "slot": 535647161,
+      "before": {
+        "challengeExists": false,
+        "sessionExists": false,
+        "vaultExists": false,
+        "creatorTokens": "1000"
+      },
+      "after": {
+        "challengeOwner": "DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw",
+        "challengeStatus": 1,
+        "challengeWinner": "11111111111111111111111111111111",
+        "sessionOwner": "DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh",
+        "sessionLength": 627,
+        "sessionLamports": 1948221,
+        "sessionRentMinimum": 1944125,
+        "sessionSurplusLamports": 4096,
+        "sessionImageIsOpenAndEmpty": true,
+        "vaultOwnerProgram": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+        "vaultAuthority": "CdEWShbQa1wgBQhqabC3LXTFrqyeRpDmWnTQppwweG6L",
+        "vaultDelegate": null,
+        "vaultAmount": "1000",
+        "creatorTokens": "0",
+        "recordAuthority": "MTEWGuqxUpYZGFJQcp8tLN7x5v9BSeoFHYWQQ3n3xzo",
+        "recordOwner": "DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw"
+      },
+      "pass": true
+    },
+    "B_privacy": {
+      "expected": "permission created public, then private with an empty member list; no wallet reader can fetch Session afterwards",
+      "sealBeforePermission": true,
+      "initPermissionByPlayerRejected": true,
+      "initPermission": true,
+      "sealWhilePublicRejected": true,
+      "setPrivateByPlayerRejected": true,
+      "setPrivate": true,
+      "visibleBeforePermission": {
+        "bare": true,
+        "observer": true,
+        "creator": true,
+        "playerA": true,
+        "playerB": true,
+        "playerC": true,
+        "playerD": true,
+        "deployer": true
+      },
+      "visibleWhilePublic": {
+        "bare": true,
+        "observer": true,
+        "creator": true,
+        "playerA": true,
+        "playerB": true,
+        "playerC": true,
+        "playerD": true,
+        "deployer": true
+      },
+      "visibleAfterPrivate": {
+        "bare": false,
+        "observer": false,
+        "creator": false,
+        "playerA": false,
+        "playerB": false,
+        "playerC": false,
+        "playerD": false,
+        "deployer": false
+      },
+      "permissionVisibleWhilePublic": {
+        "bare": true,
+        "observer": true,
+        "creator": true,
+        "playerA": true,
+        "playerB": true,
+        "playerC": true,
+        "playerD": true,
+        "deployer": true
+      },
+      "permissionVisibleAfterPrivate": {
+        "bare": false,
+        "observer": false,
+        "creator": false,
+        "playerA": false,
+        "playerB": false,
+        "playerC": false,
+        "playerD": false,
+        "deployer": false
+      },
+      "programKeyReaderSeesSession": null,
+      "pass": true
+    },
+    "C_seal": {
+      "expected": "creator seals once on the TEE; the marker is not readable by any wallet reader on the TEE or on devnet",
+      "sealByPlayerRejected": true,
+      "zeroValueRejected": true,
+      "sealed": true,
+      "signature": "5kLCeQ6DFJDLd4T2TzxJ3L21pztmBLG5oAEBSG3USQ4Fw4Adqd7YZ8R1micJuJToMmA1MnGHSdQdKaUcK6L721dx",
+      "secondSealRejected": true,
+      "setPrivateAfterSealRejected": true,
+      "sessionVisibleOnTee": {
+        "bare": false,
+        "observer": false,
+        "creator": false,
+        "playerA": false,
+        "playerB": false,
+        "playerC": false,
+        "playerD": false,
+        "deployer": false
+      },
+      "permissionVisibleOnTee": {
+        "bare": false,
+        "observer": false,
+        "creator": false,
+        "playerA": false,
+        "playerB": false,
+        "playerC": false,
+        "playerD": false,
+        "deployer": false
+      },
+      "markerInTeeAccountRead": {
+        "bare": false,
+        "observer": false,
+        "creator": false,
+        "playerA": false,
+        "playerB": false,
+        "playerC": false,
+        "playerD": false,
+        "deployer": false
+      },
+      "sealTransactionFetchable": {
+        "bare": true,
+        "observer": true,
+        "creator": true,
+        "playerA": true,
+        "playerB": true,
+        "playerC": true,
+        "playerD": true,
+        "deployer": true
+      },
+      "markerInFetchedSealTransaction": {
+        "bare": false,
+        "observer": false,
+        "creator": false,
+        "playerA": false,
+        "playerB": false,
+        "playerC": false,
+        "playerD": false,
+        "deployer": false
+      },
+      "sealSignatureOnDevnet": "not found",
+      "l1SessionOwner": "DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh",
+      "l1SessionContainsMarker": false,
+      "l1DelegationAccountsContainMarker": false,
+      "pass": true
+    }
+  },
+  "versions": {
+    "solana": "solana-cli 4.4.1 (src:5bb30402; feat:9fd5a0b5, client:Agave)",
+    "rustc": "rustc 1.100.0 (0ef1bc386 2026-11-09)",
+    "node": "v24.21.0",
+    "web3": "1.98.4",
+    "splToken": "0.4.14",
+    "sdk": "0.20.1",
+    "bs58": "6.0.0",
+    "tweetnacl": "1.0.3"
+  },
+  "wallets": {
+    "deployer": "FrD3NjeseBMDGET5UsKFMmL3MpSvrxJfwpqDxg5NzNdv",
+    "creator": "Es3JCK5az7pTDkBhEoTm48Tk9TtwRPrM9BiEHvzk2FHy",
+    "playerA": "33Dq64P8K3FCk9SB7RgwCX2YbzeXGPNsZd22BG2QU8g8",
+    "playerB": "84BT6T1k1uAd8bt3h7hXcfxvKXGfiozHtv8ab3oqmgQa",
+    "playerC": "3EsLCpXfgChJkuCXXTbZcKyDGnYs3tSWNUu3BkdE6RSS",
+    "playerD": "ARzfNAeHuZdKYhoWQSi26ANDPyLA4QAQRQPffrVyFtEY",
+    "observer": "7XCpSDn5tWKE1zXS78zjHr8BJb3wieKKqqxsvKQkiEVf"
+  },
+  "instructionNames": [
+    "init_permission",
+    "initialize_and_delegate",
+    "process_undelegation",
+    "sanitize",
+    "seal_answer",
+    "set_private",
+    "submit_guess",
+    "undelegate"
+  ],
+  "markers": {
+    "note": "Random 32-byte test values. `decoy` is used for calls that are expected to be rejected.",
+    "answerSha256": "a5722eed42bd316c8525176c5529f3a97e2a3f4eca5a0e961bbc0d8fa1b91044",
+    "wrongSha256": "7011496edee9330358b87097515b0e5be2cf3786bfda94bf797bf1c16f557505",
+    "decoySha256": "67dff9fe594fd2d738675c7246cabad2f2b6fb219bc9544d8571191d19899fde"
+  },
+  "challengeId": "1797890687731",
+  "expiresAt": "1797894287",
+  "addresses": {
+    "mint": "G4eXjfE3Jz9XFCWFDWWteL3MSn5WBEJzL9s8Gba6283k",
+    "creatorAta": "BKpQVXvMdyJcvehkzc834HnVE275Vy6p93fnVMfGegae",
+    "challenge": "9qnw9mEsJx3srxmdpxKGNTZCmZLXNSJQ9CLQxTkzCiXM",
+    "session": "2WLTstS2HxjqVBXzPtwvQMdt2hyhH3xRAkmvZfy7YMy1",
+    "vaultAuthority": "CdEWShbQa1wgBQhqabC3LXTFrqyeRpDmWnTQppwweG6L",
+    "vault": "EQEiG2NwMBS6ffC8GFFwBAC7nRtACSpf45r6ajc87dRe",
+    "permission": "2Zzq9YF1peJ3gYqvMdhqX78E1t6gJcGnNBvJAhkdFcq8",
+    "delegationRecord": "BkqpdHhAwLm8eq15EWRKx4opoqk4ZGUztatPoe25gUaW",
+    "delegationMetadata": "GCRqrmV6K25Yr3MYUBhgDhAUD8V7t9XFAcNwEBk3TUAE",
+    "delegateBuffer": "7cDPc3qfPvi2EvqMZueDgTTayZ2XTckaxPbsxCCJY27e",
+    "commitState": "DbCg9WzEAoFQdHG2iodBEoZnzP6kMAr6xRUn45QcujQZ",
+    "commitRecord": "98ZLz1trQhyNmvrfE1nFQFF4JiNCXq9iJDV5zPoHBKGu",
+    "undelegateBuffer": "9wr6kcoAXC6yXxcTU4HNsJviMxjDUMkHfCU8PxU4wwMJ"
+  },
+  "l1Views": {
+    "before_init": {
+      "challenge": {
+        "address": "9qnw9mEsJx3srxmdpxKGNTZCmZLXNSJQ9CLQxTkzCiXM",
+        "exists": false,
+        "owner": null,
+        "lamports": 0,
+        "dataLength": 0
+      },
+      "session": {
+        "address": "2WLTstS2HxjqVBXzPtwvQMdt2hyhH3xRAkmvZfy7YMy1",
+        "exists": false,
+        "owner": null,
+        "lamports": 0,
+        "dataLength": 0
+      },
+      "vault": {
+        "address": "EQEiG2NwMBS6ffC8GFFwBAC7nRtACSpf45r6ajc87dRe",
+        "exists": false,
+        "owner": null,
+        "lamports": 0,
+        "dataLength": 0
+      },
+      "creatorAta": {
+        "address": "BKpQVXvMdyJcvehkzc834HnVE275Vy6p93fnVMfGegae",
+        "exists": true,
+        "owner": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+        "lamports": 754475,
+        "dataLength": 165,
+        "contains": {
+          "answer": false,
+          "wrong": false
+        },
+        "tokenAmount": "1000",
+        "tokenAuthority": "Es3JCK5az7pTDkBhEoTm48Tk9TtwRPrM9BiEHvzk2FHy",
+        "tokenDelegate": null,
+        "mint": "G4eXjfE3Jz9XFCWFDWWteL3MSn5WBEJzL9s8Gba6283k"
+      },
+      "delegationRecord": {
+        "address": "BkqpdHhAwLm8eq15EWRKx4opoqk4ZGUztatPoe25gUaW",
+        "exists": false,
+        "owner": null,
+        "lamports": 0,
+        "dataLength": 0
+      },
+      "delegationMetadata": {
+        "address": "GCRqrmV6K25Yr3MYUBhgDhAUD8V7t9XFAcNwEBk3TUAE",
+        "exists": false,
+        "owner": null,
+        "lamports": 0,
+        "dataLength": 0
+      },
+      "commitState": {
+        "address": "DbCg9WzEAoFQdHG2iodBEoZnzP6kMAr6xRUn45QcujQZ",
+        "exists": false,
+        "owner": null,
+        "lamports": 0,
+        "dataLength": 0
+      },
+      "commitRecord": {
+        "address": "98ZLz1trQhyNmvrfE1nFQFF4JiNCXq9iJDV5zPoHBKGu",
+        "exists": false,
+        "owner": null,
+        "lamports": 0,
+        "dataLength": 0
+      },
+      "undelegateBuffer": {
+        "address": "9wr6kcoAXC6yXxcTU4HNsJviMxjDUMkHfCU8PxU4wwMJ",
+        "exists": false,
+        "owner": null,
+        "lamports": 0,
+        "dataLength": 0
+      },
+      "delegateBuffer": {
+        "address": "7cDPc3qfPvi2EvqMZueDgTTayZ2XTckaxPbsxCCJY27e",
+        "exists": false,
+        "owner": null,
+        "lamports": 0,
+        "dataLength": 0
+      },
+      "permission": {
+        "address": "2Zzq9YF1peJ3gYqvMdhqX78E1t6gJcGnNBvJAhkdFcq8",
+        "exists": false,
+        "owner": null,
+        "lamports": 0,
+        "dataLength": 0
+      }
+    },
+    "after_init": {
+      "challenge": {
+        "address": "9qnw9mEsJx3srxmdpxKGNTZCmZLXNSJQ9CLQxTkzCiXM",
+        "exists": true,
+        "owner": "DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw",
+        "lamports": 1254025,
+        "dataLength": 359,
+        "contains": {
+          "answer": false,
+          "wrong": false
+        },
+        "challenge": {
+          "challengeId": "1797890687731",
+          "creator": "Es3JCK5az7pTDkBhEoTm48Tk9TtwRPrM9BiEHvzk2FHy",
+          "mint": "G4eXjfE3Jz9XFCWFDWWteL3MSn5WBEJzL9s8Gba6283k",
+          "vault": "EQEiG2NwMBS6ffC8GFFwBAC7nRtACSpf45r6ajc87dRe",
+          "expiresAt": "1797894287",
+          "prize": "1000",
+          "clue": "m3-sanitize-probe",
+          "status": 1,
+          "winner": "11111111111111111111111111111111",
+          "session": "2WLTstS2HxjqVBXzPtwvQMdt2hyhH3xRAkmvZfy7YMy1",
+          "rentPayer": "Es3JCK5az7pTDkBhEoTm48Tk9TtwRPrM9BiEHvzk2FHy",
+          "rollback": 0,
+          "bump": 253
+        }
+      },
+      "session": {
+        "address": "2WLTstS2HxjqVBXzPtwvQMdt2hyhH3xRAkmvZfy7YMy1",
+        "exists": true,
+        "owner": "DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh",
+        "lamports": 1948221,
+        "dataLength": 627,
+        "contains": {
+          "answer": false,
+          "wrong": false
+        },
+        "sessionDecoded": {
+          "discriminatorOk": true,
+          "challengeId": "1797890687731",
+          "creator": "Es3JCK5az7pTDkBhEoTm48Tk9TtwRPrM9BiEHvzk2FHy",
+          "status": 0,
+          "winner": "11111111111111111111111111111111",
+          "answerHex": "0000000000000000000000000000000000000000000000000000000000000000",
+          "answerIsZero": true,
+          "attempts": [],
+          "unusedAttemptSlotsAreDefault": true,
+          "attemptCount": 0,
+          "bump": 252
+        },
+        "dataHex": "f3514873d6bc4890f3c2a29aa2010000cdf9912eb1b1213b30365fa0f6993eae752da472e9f059c2a79dd37e854a0a880000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000fc"
+      },
+      "vault": {
+        "address": "EQEiG2NwMBS6ffC8GFFwBAC7nRtACSpf45r6ajc87dRe",
+        "exists": true,
+        "owner": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+        "lamports": 754475,
+        "dataLength": 165,
+        "contains": {
+          "answer": false,
+          "wrong": false
+        },
+        "tokenAmount": "1000",
+        "tokenAuthority": "CdEWShbQa1wgBQhqabC3LXTFrqyeRpDmWnTQppwweG6L",
+        "tokenDelegate": null,
+        "mint": "G4eXjfE3Jz9XFCWFDWWteL3MSn5WBEJzL9s8Gba6283k"
+      },
+      "creatorAta": {
+        "address": "BKpQVXvMdyJcvehkzc834HnVE275Vy6p93fnVMfGegae",
+        "exists": true,
+        "owner": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+        "lamports": 754475,
+        "dataLength": 165,
+        "contains": {
+          "answer": false,
+          "wrong": false
+        },
+        "tokenAmount": "0",
+        "tokenAuthority": "Es3JCK5az7pTDkBhEoTm48Tk9TtwRPrM9BiEHvzk2FHy",
+        "tokenDelegate": null,
+        "mint": "G4eXjfE3Jz9XFCWFDWWteL3MSn5WBEJzL9s8Gba6283k"
+      },
+      "delegationRecord": {
+        "address": "BkqpdHhAwLm8eq15EWRKx4opoqk4ZGUztatPoe25gUaW",
+        "exists": true,
+        "owner": "DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh",
+        "lamports": 1559040,
+        "dataLength": 96,
+        "contains": {
+          "answer": false,
+          "wrong": false
+        },
+        "dataHex": "6400000000000000053d471a859e732e680bc958f841072b8f3fbc19739be697c4c681126f8c1f74b7b2f54a86c74398c3855964cd85dfa831b7eddc6090a20774f13ae19c0682bcb953ed1f000000003dba1d00000000000000000000000000",
+        "recordAuthority": "MTEWGuqxUpYZGFJQcp8tLN7x5v9BSeoFHYWQQ3n3xzo",
+        "recordOwner": "DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw"
+      },
+      "delegationMetadata": {
+        "address": "GCRqrmV6K25Yr3MYUBhgDhAUD8V7t9XFAcNwEBk3TUAE",
+        "exists": true,
+        "owner": "DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh",
+        "lamports": 1419840,
+        "dataLength": 76,
+        "contains": {
+          "answer": false,
+          "wrong": false
+        },
+        "dataHex": "6600000000000000000000000000000000020000000700000073657373696f6e08000000f3c2a29aa2010000cdf9912eb1b1213b30365fa0f6993eae752da472e9f059c2a79dd37e854a0a88"
+      },
+      "commitState": {
+        "address": "DbCg9WzEAoFQdHG2iodBEoZnzP6kMAr6xRUn45QcujQZ",
+        "exists": false,
+        "owner": null,
+        "lamports": 0,
+        "dataLength": 0
+      },
+      "commitRecord": {
+        "address": "98ZLz1trQhyNmvrfE1nFQFF4JiNCXq9iJDV5zPoHBKGu",
+        "exists": false,
+        "owner": null,
+        "lamports": 0,
+        "dataLength": 0
+      },
+      "undelegateBuffer": {
+        "address": "9wr6kcoAXC6yXxcTU4HNsJviMxjDUMkHfCU8PxU4wwMJ",
+        "exists": false,
+        "owner": null,
+        "lamports": 0,
+        "dataLength": 0
+      },
+      "delegateBuffer": {
+        "address": "7cDPc3qfPvi2EvqMZueDgTTayZ2XTckaxPbsxCCJY27e",
+        "exists": false,
+        "owner": null,
+        "lamports": 0,
+        "dataLength": 0
+      },
+      "permission": {
+        "address": "2Zzq9YF1peJ3gYqvMdhqX78E1t6gJcGnNBvJAhkdFcq8",
+        "exists": false,
+        "owner": null,
+        "lamports": 0,
+        "dataLength": 0
+      }
+    },
+    "after_seal": {
+      "challenge": {
+        "address": "9qnw9mEsJx3srxmdpxKGNTZCmZLXNSJQ9CLQxTkzCiXM",
+        "exists": true,
+        "owner": "DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw",
+        "lamports": 1254025,
+        "dataLength": 359,
+        "contains": {
+          "answer": false,
+          "wrong": false
+        },
+        "challenge": {
+          "challengeId": "1797890687731",
+          "creator": "Es3JCK5az7pTDkBhEoTm48Tk9TtwRPrM9BiEHvzk2FHy",
+          "mint": "G4eXjfE3Jz9XFCWFDWWteL3MSn5WBEJzL9s8Gba6283k",
+          "vault": "EQEiG2NwMBS6ffC8GFFwBAC7nRtACSpf45r6ajc87dRe",
+          "expiresAt": "1797894287",
+          "prize": "1000",
+          "clue": "m3-sanitize-probe",
+          "status": 1,
+          "winner": "11111111111111111111111111111111",
+          "session": "2WLTstS2HxjqVBXzPtwvQMdt2hyhH3xRAkmvZfy7YMy1",
+          "rentPayer": "Es3JCK5az7pTDkBhEoTm48Tk9TtwRPrM9BiEHvzk2FHy",
+          "rollback": 0,
+          "bump": 253
+        }
+      },
+      "session": {
+        "address": "2WLTstS2HxjqVBXzPtwvQMdt2hyhH3xRAkmvZfy7YMy1",
+        "exists": true,
+        "owner": "DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh",
+        "lamports": 1948221,
+        "dataLength": 627,
+        "contains": {
+          "answer": false,
+          "wrong": false
+        },
+        "sessionDecoded": {
+          "discriminatorOk": true,
+          "challengeId": "1797890687731",
+          "creator": "Es3JCK5az7pTDkBhEoTm48Tk9TtwRPrM9BiEHvzk2FHy",
+          "status": 0,
+          "winner": "11111111111111111111111111111111",
+          "answerHex": "0000000000000000000000000000000000000000000000000000000000000000",
+          "answerIsZero": true,
+          "attempts": [],
+          "unusedAttemptSlotsAreDefault": true,
+          "attemptCount": 0,
+          "bump": 252
+        },
+        "dataHex": "f3514873d6bc4890f3c2a29aa2010000cdf9912eb1b1213b30365fa0f6993eae752da472e9f059c2a79dd37e854a0a880000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000fc"
+      },
+      "vault": {
+        "address": "EQEiG2NwMBS6ffC8GFFwBAC7nRtACSpf45r6ajc87dRe",
+        "exists": true,
+        "owner": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+        "lamports": 754475,
+        "dataLength": 165,
+        "contains": {
+          "answer": false,
+          "wrong": false
+        },
+        "tokenAmount": "1000",
+        "tokenAuthority": "CdEWShbQa1wgBQhqabC3LXTFrqyeRpDmWnTQppwweG6L",
+        "tokenDelegate": null,
+        "mint": "G4eXjfE3Jz9XFCWFDWWteL3MSn5WBEJzL9s8Gba6283k"
+      },
+      "creatorAta": {
+        "address": "BKpQVXvMdyJcvehkzc834HnVE275Vy6p93fnVMfGegae",
+        "exists": true,
+        "owner": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+        "lamports": 754475,
+        "dataLength": 165,
+        "contains": {
+          "answer": false,
+          "wrong": false
+        },
+        "tokenAmount": "0",
+        "tokenAuthority": "Es3JCK5az7pTDkBhEoTm48Tk9TtwRPrM9BiEHvzk2FHy",
+        "tokenDelegate": null,
+        "mint": "G4eXjfE3Jz9XFCWFDWWteL3MSn5WBEJzL9s8Gba6283k"
+      },
+      "delegationRecord": {
+        "address": "BkqpdHhAwLm8eq15EWRKx4opoqk4ZGUztatPoe25gUaW",
+        "exists": true,
+        "owner": "DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh",
+        "lamports": 1559040,
+        "dataLength": 96,
+        "contains": {
+          "answer": false,
+          "wrong": false
+        },
+        "dataHex": "6400000000000000053d471a859e732e680bc958f841072b8f3fbc19739be697c4c681126f8c1f74b7b2f54a86c74398c3855964cd85dfa831b7eddc6090a20774f13ae19c0682bcb953ed1f000000003dba1d00000000000000000000000000",
+        "recordAuthority": "MTEWGuqxUpYZGFJQcp8tLN7x5v9BSeoFHYWQQ3n3xzo",
+        "recordOwner": "DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw"
+      },
+      "delegationMetadata": {
+        "address": "GCRqrmV6K25Yr3MYUBhgDhAUD8V7t9XFAcNwEBk3TUAE",
+        "exists": true,
+        "owner": "DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh",
+        "lamports": 1419840,
+        "dataLength": 76,
+        "contains": {
+          "answer": false,
+          "wrong": false
+        },
+        "dataHex": "6600000000000000000000000000000000020000000700000073657373696f6e08000000f3c2a29aa2010000cdf9912eb1b1213b30365fa0f6993eae752da472e9f059c2a79dd37e854a0a88"
+      },
+      "commitState": {
+        "address": "DbCg9WzEAoFQdHG2iodBEoZnzP6kMAr6xRUn45QcujQZ",
+        "exists": false,
+        "owner": null,
+        "lamports": 0,
+        "dataLength": 0
+      },
+      "commitRecord": {
+        "address": "98ZLz1trQhyNmvrfE1nFQFF4JiNCXq9iJDV5zPoHBKGu",
+        "exists": false,
+        "owner": null,
+        "lamports": 0,
+        "dataLength": 0
+      },
+      "undelegateBuffer": {
+        "address": "9wr6kcoAXC6yXxcTU4HNsJviMxjDUMkHfCU8PxU4wwMJ",
+        "exists": false,
+        "owner": null,
+        "lamports": 0,
+        "dataLength": 0
+      },
+      "delegateBuffer": {
+        "address": "7cDPc3qfPvi2EvqMZueDgTTayZ2XTckaxPbsxCCJY27e",
+        "exists": false,
+        "owner": null,
+        "lamports": 0,
+        "dataLength": 0
+      },
+      "permission": {
+        "address": "2Zzq9YF1peJ3gYqvMdhqX78E1t6gJcGnNBvJAhkdFcq8",
+        "exists": false,
+        "owner": null,
+        "lamports": 0,
+        "dataLength": 0
+      }
+    }
+  },
+  "programKeyAuthError": "Failed to authenticate: Programs are not allowed to get tokens",
+  "tee": {
+    "url": "https://devnet-tee.magicblock.app",
+    "version": {
+      "core": "2.1.3",
+      "solana-core": "4.2.2",
+      "feature-set": 565236538,
+      "git-commit": "v2.1.3"
+    },
+    "identity": "MTEWGuqxUpYZGFJQcp8tLN7x5v9BSeoFHYWQQ3n3xzo",
+    "integrity": {
+      "ok": false,
+      "measurementPinned": false
+    },
+    "integrityPrivacyPhaseNote": "The privacy phase stored ok=false because the harness coerced the SDK function's undefined return value to false. No error was thrown in that call. The value below is the corrected check, taken before sealing.",
+    "integrityBeforeSeal": {
+      "ok": true,
+      "threw": false,
+      "measurementPinned": false,
+      "at": "2026-12-21T22:06:08.118Z"
+    }
+  },
+  "reads": [
+    {
+      "label": "B0 session before any permission",
+      "account": "2WLTstS2HxjqVBXzPtwvQMdt2hyhH3xRAkmvZfy7YMy1",
+      "readers": {
+        "bare": {
+          "visible": true,
+          "owner": "DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw",
+          "lamports": 1948221,
+          "dataLength": 627,
+          "contains": {
+            "answer": false,
+            "wrong": false
+          },
+          "dataHex": "f3514873d6bc4890f3c2a29aa2010000cdf9912eb1b1213b30365fa0f6993eae752da472e9f059c2a79dd37e854a0a880000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000fc"
+        },
+        "observer": {
+          "visible": true,
+          "owner": "DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw",
+          "lamports": 1948221,
+          "dataLength": 627,
+          "contains": {
+            "answer": false,
+            "wrong": false
+          },
+          "dataHex": "f3514873d6bc4890f3c2a29aa2010000cdf9912eb1b1213b30365fa0f6993eae752da472e9f059c2a79dd37e854a0a880000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000fc"
+        },
+        "creator": {
+          "visible": true,
+          "owner": "DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw",
+          "lamports": 1948221,
+          "dataLength": 627,
+          "contains": {
+            "answer": false,
+            "wrong": false
+          },
+          "dataHex": "f3514873d6bc4890f3c2a29aa2010000cdf9912eb1b1213b30365fa0f6993eae752da472e9f059c2a79dd37e854a0a880000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000fc"
+        },
+        "playerA": {
+          "visible": true,
+          "owner": "DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw",
+          "lamports": 1948221,
+          "dataLength": 627,
+          "contains": {
+            "answer": false,
+            "wrong": false
+          },
+          "dataHex": "f3514873d6bc4890f3c2a29aa2010000cdf9912eb1b1213b30365fa0f6993eae752da472e9f059c2a79dd37e854a0a880000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000fc"
+        },
+        "playerB": {
+          "visible": true,
+          "owner": "DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw",
+          "lamports": 1948221,
+          "dataLength": 627,
+          "contains": {
+            "answer": false,
+            "wrong": false
+          },
+          "dataHex": "f3514873d6bc4890f3c2a29aa2010000cdf9912eb1b1213b30365fa0f6993eae752da472e9f059c2a79dd37e854a0a880000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000fc"
+        },
+        "playerC": {
+          "visible": true,
+          "owner": "DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw",
+          "lamports": 1948221,
+          "dataLength": 627,
+          "contains": {
+            "answer": false,
+            "wrong": false
+          },
+          "dataHex": "f3514873d6bc4890f3c2a29aa2010000cdf9912eb1b1213b30365fa0f6993eae752da472e9f059c2a79dd37e854a0a880000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000fc"
+        },
+        "playerD": {
+          "visible": true,
+          "owner": "DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw",
+          "lamports": 1948221,
+          "dataLength": 627,
+          "contains": {
+            "answer": false,
+            "wrong": false
+          },
+          "dataHex": "f3514873d6bc4890f3c2a29aa2010000cdf9912eb1b1213b30365fa0f6993eae752da472e9f059c2a79dd37e854a0a880000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000fc"
+        },
+        "deployer": {
+          "visible": true,
+          "owner": "DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw",
+          "lamports": 1948221,
+          "dataLength": 627,
+          "contains": {
+            "answer": false,
+            "wrong": false
+          },
+          "dataHex": "f3514873d6bc4890f3c2a29aa2010000cdf9912eb1b1213b30365fa0f6993eae752da472e9f059c2a79dd37e854a0a880000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000fc"
+        }
+      }
+    },
+    {
+      "label": "B0 permission before any permission",
+      "account": "2Zzq9YF1peJ3gYqvMdhqX78E1t6gJcGnNBvJAhkdFcq8",
+      "readers": {
+        "bare": {
+          "visible": false
+        },
+        "observer": {
+          "visible": false
+        },
+        "creator": {
+          "visible": false
+        },
+        "playerA": {
+          "visible": false
+        },
+        "playerB": {
+          "visible": false
+        },
+        "playerC": {
+          "visible": false
+        },
+        "playerD": {
+          "visible": false
+        },
+        "deployer": {
+          "visible": false
+        }
+      }
+    },
+    {
+      "label": "B3 session after init_permission (public)",
+      "account": "2WLTstS2HxjqVBXzPtwvQMdt2hyhH3xRAkmvZfy7YMy1",
+      "readers": {
+        "bare": {
+          "visible": true,
+          "owner": "DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw",
+          "lamports": 1944125,
+          "dataLength": 627,
+          "contains": {
+            "answer": false,
+            "wrong": false
+          },
+          "dataHex": "f3514873d6bc4890f3c2a29aa2010000cdf9912eb1b1213b30365fa0f6993eae752da472e9f059c2a79dd37e854a0a880000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000fc"
+        },
+        "observer": {
+          "visible": true,
+          "owner": "DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw",
+          "lamports": 1944125,
+          "dataLength": 627,
+          "contains": {
+            "answer": false,
+            "wrong": false
+          },
+          "dataHex": "f3514873d6bc4890f3c2a29aa2010000cdf9912eb1b1213b30365fa0f6993eae752da472e9f059c2a79dd37e854a0a880000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000fc"
+        },
+        "creator": {
+          "visible": true,
+          "owner": "DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw",
+          "lamports": 1944125,
+          "dataLength": 627,
+          "contains": {
+            "answer": false,
+            "wrong": false
+          },
+          "dataHex": "f3514873d6bc4890f3c2a29aa2010000cdf9912eb1b1213b30365fa0f6993eae752da472e9f059c2a79dd37e854a0a880000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000fc"
+        },
+        "playerA": {
+          "visible": true,
+          "owner": "DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw",
+          "lamports": 1944125,
+          "dataLength": 627,
+          "contains": {
+            "answer": false,
+            "wrong": false
+          },
+          "dataHex": "f3514873d6bc4890f3c2a29aa2010000cdf9912eb1b1213b30365fa0f6993eae752da472e9f059c2a79dd37e854a0a880000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000fc"
+        },
+        "playerB": {
+          "visible": true,
+          "owner": "DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw",
+          "lamports": 1944125,
+          "dataLength": 627,
+          "contains": {
+            "answer": false,
+            "wrong": false
+          },
+          "dataHex": "f3514873d6bc4890f3c2a29aa2010000cdf9912eb1b1213b30365fa0f6993eae752da472e9f059c2a79dd37e854a0a880000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000fc"
+        },
+        "playerC": {
+          "visible": true,
+          "owner": "DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw",
+          "lamports": 1944125,
+          "dataLength": 627,
+          "contains": {
+            "answer": false,
+            "wrong": false
+          },
+          "dataHex": "f3514873d6bc4890f3c2a29aa2010000cdf9912eb1b1213b30365fa0f6993eae752da472e9f059c2a79dd37e854a0a880000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000fc"
+        },
+        "playerD": {
+          "visible": true,
+          "owner": "DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw",
+          "lamports": 1944125,
+          "dataLength": 627,
+          "contains": {
+            "answer": false,
+            "wrong": false
+          },
+          "dataHex": "f3514873d6bc4890f3c2a29aa2010000cdf9912eb1b1213b30365fa0f6993eae752da472e9f059c2a79dd37e854a0a880000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000fc"
+        },
+        "deployer": {
+          "visible": true,
+          "owner": "DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw",
+          "lamports": 1944125,
+          "dataLength": 627,
+          "contains": {
+            "answer": false,
+            "wrong": false
+          },
+          "dataHex": "f3514873d6bc4890f3c2a29aa2010000cdf9912eb1b1213b30365fa0f6993eae752da472e9f059c2a79dd37e854a0a880000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000fc"
+        }
+      }
+    },
+    {
+      "label": "B3 permission after init_permission (public)",
+      "account": "2Zzq9YF1peJ3gYqvMdhqX78E1t6gJcGnNBvJAhkdFcq8",
+      "readers": {
+        "bare": {
+          "visible": true,
+          "owner": "ACLseoPoyC3cBqoUtkbjZ4aDrkurZW86v19pXz2XQnp1",
+          "lamports": 0,
+          "dataLength": 68,
+          "contains": {
+            "answer": false,
+            "wrong": false
+          },
+          "dataHex": "01ff165f89a89e00164bc2629c2fa26e44b61401b4a01ff7dd7d4bb472ea7e50c6380000b7b2f54a86c74398c3855964cd85dfa831b7eddc6090a20774f13ae19c0682bc"
+        },
+        "observer": {
+          "visible": true,
+          "owner": "ACLseoPoyC3cBqoUtkbjZ4aDrkurZW86v19pXz2XQnp1",
+          "lamports": 0,
+          "dataLength": 68,
+          "contains": {
+            "answer": false,
+            "wrong": false
+          },
+          "dataHex": "01ff165f89a89e00164bc2629c2fa26e44b61401b4a01ff7dd7d4bb472ea7e50c6380000b7b2f54a86c74398c3855964cd85dfa831b7eddc6090a20774f13ae19c0682bc"
+        },
+        "creator": {
+          "visible": true,
+          "owner": "ACLseoPoyC3cBqoUtkbjZ4aDrkurZW86v19pXz2XQnp1",
+          "lamports": 0,
+          "dataLength": 68,
+          "contains": {
+            "answer": false,
+            "wrong": false
+          },
+          "dataHex": "01ff165f89a89e00164bc2629c2fa26e44b61401b4a01ff7dd7d4bb472ea7e50c6380000b7b2f54a86c74398c3855964cd85dfa831b7eddc6090a20774f13ae19c0682bc"
+        },
+        "playerA": {
+          "visible": true,
+          "owner": "ACLseoPoyC3cBqoUtkbjZ4aDrkurZW86v19pXz2XQnp1",
+          "lamports": 0,
+          "dataLength": 68,
+          "contains": {
+            "answer": false,
+            "wrong": false
+          },
+          "dataHex": "01ff165f89a89e00164bc2629c2fa26e44b61401b4a01ff7dd7d4bb472ea7e50c6380000b7b2f54a86c74398c3855964cd85dfa831b7eddc6090a20774f13ae19c0682bc"
+        },
+        "playerB": {
+          "visible": true,
+          "owner": "ACLseoPoyC3cBqoUtkbjZ4aDrkurZW86v19pXz2XQnp1",
+          "lamports": 0,
+          "dataLength": 68,
+          "contains": {
+            "answer": false,
+            "wrong": false
+          },
+          "dataHex": "01ff165f89a89e00164bc2629c2fa26e44b61401b4a01ff7dd7d4bb472ea7e50c6380000b7b2f54a86c74398c3855964cd85dfa831b7eddc6090a20774f13ae19c0682bc"
+        },
+        "playerC": {
+          "visible": true,
+          "owner": "ACLseoPoyC3cBqoUtkbjZ4aDrkurZW86v19pXz2XQnp1",
+          "lamports": 0,
+          "dataLength": 68,
+          "contains": {
+            "answer": false,
+            "wrong": false
+          },
+          "dataHex": "01ff165f89a89e00164bc2629c2fa26e44b61401b4a01ff7dd7d4bb472ea7e50c6380000b7b2f54a86c74398c3855964cd85dfa831b7eddc6090a20774f13ae19c0682bc"
+        },
+        "playerD": {
+          "visible": true,
+          "owner": "ACLseoPoyC3cBqoUtkbjZ4aDrkurZW86v19pXz2XQnp1",
+          "lamports": 0,
+          "dataLength": 68,
+          "contains": {
+            "answer": false,
+            "wrong": false
+          },
+          "dataHex": "01ff165f89a89e00164bc2629c2fa26e44b61401b4a01ff7dd7d4bb472ea7e50c6380000b7b2f54a86c74398c3855964cd85dfa831b7eddc6090a20774f13ae19c0682bc"
+        },
+        "deployer": {
+          "visible": true,
+          "owner": "ACLseoPoyC3cBqoUtkbjZ4aDrkurZW86v19pXz2XQnp1",
+          "lamports": 0,
+          "dataLength": 68,
+          "contains": {
+            "answer": false,
+            "wrong": false
+          },
+          "dataHex": "01ff165f89a89e00164bc2629c2fa26e44b61401b4a01ff7dd7d4bb472ea7e50c6380000b7b2f54a86c74398c3855964cd85dfa831b7eddc6090a20774f13ae19c0682bc"
+        }
+      }
+    },
+    {
+      "label": "B6 session after set_private",
+      "account": "2WLTstS2HxjqVBXzPtwvQMdt2hyhH3xRAkmvZfy7YMy1",
+      "readers": {
+        "bare": {
+          "visible": false
+        },
+        "observer": {
+          "visible": false
+        },
+        "creator": {
+          "visible": false
+        },
+        "playerA": {
+          "visible": false
+        },
+        "playerB": {
+          "visible": false
+        },
+        "playerC": {
+          "visible": false
+        },
+        "playerD": {
+          "visible": false
+        },
+        "deployer": {
+          "visible": false
+        }
+      }
+    },
+    {
+      "label": "B6 permission after set_private",
+      "account": "2Zzq9YF1peJ3gYqvMdhqX78E1t6gJcGnNBvJAhkdFcq8",
+      "readers": {
+        "bare": {
+          "visible": false
+        },
+        "observer": {
+          "visible": false
+        },
+        "creator": {
+          "visible": false
+        },
+        "playerA": {
+          "visible": false
+        },
+        "playerB": {
+          "visible": false
+        },
+        "playerC": {
+          "visible": false
+        },
+        "playerD": {
+          "visible": false
+        },
+        "deployer": {
+          "visible": false
+        }
+      }
+    },
+    {
+      "label": "C session after seal",
+      "account": "2WLTstS2HxjqVBXzPtwvQMdt2hyhH3xRAkmvZfy7YMy1",
+      "readers": {
+        "bare": {
+          "visible": false
+        },
+        "observer": {
+          "visible": false
+        },
+        "creator": {
+          "visible": false
+        },
+        "playerA": {
+          "visible": false
+        },
+        "playerB": {
+          "visible": false
+        },
+        "playerC": {
+          "visible": false
+        },
+        "playerD": {
+          "visible": false
+        },
+        "deployer": {
+          "visible": false
+        }
+      }
+    },
+    {
+      "label": "C permission after seal",
+      "account": "2Zzq9YF1peJ3gYqvMdhqX78E1t6gJcGnNBvJAhkdFcq8",
+      "readers": {
+        "bare": {
+          "visible": false
+        },
+        "observer": {
+          "visible": false
+        },
+        "creator": {
+          "visible": false
+        },
+        "playerA": {
+          "visible": false
+        },
+        "playerB": {
+          "visible": false
+        },
+        "playerC": {
+          "visible": false
+        },
+        "playerD": {
+          "visible": false
+        },
+        "deployer": {
+          "visible": false
+        }
+      }
+    }
+  ],
+  "txInspections": [
+    {
+      "label": "C3 seal",
+      "signature": "5kLCeQ6DFJDLd4T2TzxJ3L21pztmBLG5oAEBSG3USQ4Fw4Adqd7YZ8R1micJuJToMmA1MnGHSdQdKaUcK6L721dx",
+      "readers": {
+        "bare": {
+          "found": true,
+          "version": null,
+          "err": null,
+          "logCount": 0,
+          "logs": [],
+          "instructionDataFields": 0,
+          "contains": {
+            "answer": false,
+            "wrong": false
+          },
+          "file": "tee_tx_c3_seal_bare.json"
+        },
+        "observer": {
+          "found": true,
+          "version": null,
+          "err": null,
+          "logCount": 0,
+          "logs": [],
+          "instructionDataFields": 0,
+          "contains": {
+            "answer": false,
+            "wrong": false
+          },
+          "file": "tee_tx_c3_seal_observer.json"
+        },
+        "creator": {
+          "found": true,
+          "version": null,
+          "err": null,
+          "logCount": 0,
+          "logs": [],
+          "instructionDataFields": 0,
+          "contains": {
+            "answer": false,
+            "wrong": false
+          },
+          "file": "tee_tx_c3_seal_creator.json"
+        },
+        "playerA": {
+          "found": true,
+          "version": null,
+          "err": null,
+          "logCount": 0,
+          "logs": [],
+          "instructionDataFields": 0,
+          "contains": {
+            "answer": false,
+            "wrong": false
+          },
+          "file": "tee_tx_c3_seal_playerA.json"
+        },
+        "playerB": {
+          "found": true,
+          "version": null,
+          "err": null,
+          "logCount": 0,
+          "logs": [],
+          "instructionDataFields": 0,
+          "contains": {
+            "answer": false,
+            "wrong": false
+          },
+          "file": "tee_tx_c3_seal_playerB.json"
+        },
+        "playerC": {
+          "found": true,
+          "version": null,
+          "err": null,
+          "logCount": 0,
+          "logs": [],
+          "instructionDataFields": 0,
+          "contains": {
+            "answer": false,
+            "wrong": false
+          },
+          "file": "tee_tx_c3_seal_playerC.json"
+        },
+        "playerD": {
+          "found": true,
+          "version": null,
+          "err": null,
+          "logCount": 0,
+          "logs": [],
+          "instructionDataFields": 0,
+          "contains": {
+            "answer": false,
+            "wrong": false
+          },
+          "file": "tee_tx_c3_seal_playerD.json"
+        },
+        "deployer": {
+          "found": true,
+          "version": null,
+          "err": null,
+          "logCount": 0,
+          "logs": [],
+          "instructionDataFields": 0,
+          "contains": {
+            "answer": false,
+            "wrong": false
+          },
+          "file": "tee_tx_c3_seal_deployer.json"
+        }
+      }
+    }
+  ],
+  "teeSignaturesForSession": {
+    "afterSeal": {
+      "bare": {
+        "count": 0,
+        "signatures": []
+      },
+      "observer": {
+        "count": 0,
+        "signatures": []
+      },
+      "creator": {
+        "count": 8,
+        "signatures": [
+          "pGyE6GkRLcciyqGNX6yyFwM3SEd5Jm45qNF3L33QbLpVsWJSC4K4pBrD9AhwgPS3GjUn23byqdpudk3bvy2gYnS",
+          "3umSy4XVVUjvu2jfErECCgSYAofF23sxsVTBMzEUrwnPYzxhzo76sJMNQCtXgf46eX78PT316WXnqDCUZc6uV7as",
+          "5kLCeQ6DFJDLd4T2TzxJ3L21pztmBLG5oAEBSG3USQ4Fw4Adqd7YZ8R1micJuJToMmA1MnGHSdQdKaUcK6L721dx",
+          "55B1iNeEdwqxjCzQZzqW61wjqJVQ8W48HvJHxU9wSKYGDJDxM5e9WTzAXqGDBSx1fk367G2iEEYYcVd32se1RLea",
+          "4BzhmyNYgFUqPDpVgRhpW2Jr2UD8y9i42nMahYmoKz9sfchZLmhNVtTfmrZBnnDoMEoQrPpijkM11zXwnBdi2YVU",
+          "4Mnhh8gchoN573SddwaFKSiFUaQjRAy78DEt8LxPBeSK6fyc1zp88jppdrqCL47YGWenZTVyytzrbQUM4a1LXrLs",
+          "5mqmsq46bhpTcXnZQsfQo1ZgcmMPFSmKHaeYjudhdv8LkpU37uQMYbgoQXafUgxuPXJ4YAjNTMoJr62YtHicUS5Q",
+          "3hG2jdGTdcr8hwe9it1nTUC6LrYfqxZM8TTtazL5mSnXUojgiL1KSd3No1aZFQfGKUfDwoB3uUVKG5bwzCocdXE9"
+        ]
+      },
+      "playerA": {
+        "count": 3,
+        "signatures": [
+          "6Cr53yWzngmMbDDsgSuQBvYGRQq1dQXBiCVuRewGfaZ1uGKt51UMqo6UKxLTytcgAtoUseVnrp5AvWtLoqSUnz2",
+          "5Tv5bzAjmUVQFDreyZB8XCpD4eyaPKspxrraoe6JSmuqkLL2WBPJBEU6KM6yxhMXsuQ1f9QNnby7N7anHTJZc35y",
+          "4vHQtnTuH9P4zW6saR5kABMwckmTm6sXsJRoop6ciksu7HvjhdG5x8xHzcR72yWMunXvpXEw7Aw7VHriYYCc9aSk"
+        ]
+      },
+      "playerB": {
+        "count": 0,
+        "signatures": []
+      },
+      "playerC": {
+        "count": 0,
+        "signatures": []
+      },
+      "playerD": {
+        "count": 0,
+        "signatures": []
+      },
+      "deployer": {
+        "count": 0,
+        "signatures": []
+      }
+    }
+  },
+  "simulations": [
+    {
+      "layer": "tee-simulate",
+      "label": "D6 simulate a wrong guess as player D (not sent)",
+      "sender": "playerD",
+      "err": null,
+      "unitsConsumed": 0,
+      "logs": [],
+      "returnData": null,
+      "errorCode": null,
+      "errorNumber": null,
+      "custom": null
+    },
+    {
+      "layer": "tee-simulate",
+      "label": "D6 simulate the correct guess as player D (not sent)",
+      "sender": "playerD",
+      "err": null,
+      "unitsConsumed": 0,
+      "logs": [],
+      "returnData": null,
+      "errorCode": null,
+      "errorNumber": null,
+      "custom": null
+    },
+    {
+      "layer": "tee-simulate",
+      "label": "D7 simulate a direct Magic-program commit of the unsanitized session as player D (not sent)",
+      "sender": "playerD",
+      "err": {
+        "InstructionError": [
+          0,
+          "InvalidInstructionData"
+        ]
+      },
+      "unitsConsumed": 0,
+      "logs": [],
+      "returnData": null,
+      "errorCode": null,
+      "errorNumber": null,
+      "custom": null
+    },
+    {
+      "layer": "tee-simulate",
+      "label": "D7 simulate a direct Magic-program commit-and-undelegate of the unsanitized session as player D (not sent)",
+      "sender": "playerD",
+      "err": {
+        "InstructionError": [
+          0,
+          "InvalidInstructionData"
+        ]
+      },
+      "unitsConsumed": 0,
+      "logs": [],
+      "returnData": null,
+      "errorCode": null,
+      "errorNumber": null,
+      "custom": null
+    }
+  ]
+}

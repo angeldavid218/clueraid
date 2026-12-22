@@ -1,0 +1,123 @@
+{
+  "blockTime": 1797905798,
+  "meta": {
+    "computeUnitsConsumed": 45342,
+    "costUnits": 48698,
+    "err": null,
+    "fee": 24280,
+    "innerInstructions": [
+      {
+        "index": 1,
+        "instructions": [
+          {
+            "accounts": [
+              0,
+              1
+            ],
+            "data": "11113GCPofFQqjvWBrhHqTJ6piu555uHk9QpaUUeSe6tEK4vFqf5bA4sDtFSwJ1EdinPfs",
+            "programIdIndex": 8,
+            "stackHeight": 2
+          },
+          {
+            "accounts": [
+              3,
+              1,
+              2,
+              8
+            ],
+            "data": "LZwDRWLSPg6xThHhjQ3hMeizyCNCi7xAt2QNri6TpsiQPAhm",
+            "programIdIndex": 11,
+            "stackHeight": 2
+          },
+          {
+            "accounts": [
+              2,
+              3
+            ],
+            "data": "11113GCPofFQqjvWBrhHqTJ6piseRNzFJWKEkdsbHcaGREEtbz8YGaZfypWhiw82Kpskcz",
+            "programIdIndex": 8,
+            "stackHeight": 3
+          },
+          {
+            "accounts": [
+              2
+            ],
+            "data": "SYXsPCwrekpboY3nY8WZNXh2Xn3pQMFYk8ZW9YoRhKeGdMnD",
+            "programIdIndex": 8,
+            "stackHeight": 2
+          }
+        ]
+      }
+    ],
+    "loadedAddresses": {
+      "readonly": [],
+      "writable": []
+    },
+    "logMessages": [
+      "Program DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh invoke [1]",
+      "Program DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh consumed 1840 of 241000 compute units",
+      "Program DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh success",
+      "Program DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh invoke [1]",
+      "Program 11111111111111111111111111111111 invoke [2]",
+      "Program 11111111111111111111111111111111 success",
+      "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp invoke [2]",
+      "Program log: Instruction: ProcessUndelegation",
+      "Program 11111111111111111111111111111111 invoke [3]",
+      "Program 11111111111111111111111111111111 success",
+      "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp consumed 16268 of 214220 compute units",
+      "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp success",
+      "Program 11111111111111111111111111111111 invoke [2]",
+      "Program 11111111111111111111111111111111 success",
+      "Program DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh consumed 43405 of 239160 compute units",
+      "Program DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh success",
+      "Program noopb9bkMVfRPU8AsbpTUg8AQkHtKwMYZiFUjNRtMmV invoke [1]",
+      "Program noopb9bkMVfRPU8AsbpTUg8AQkHtKwMYZiFUjNRtMmV consumed 97 of 195755 compute units",
+      "Program noopb9bkMVfRPU8AsbpTUg8AQkHtKwMYZiFUjNRtMmV success"
+    ],
+    "postBalances": [
+      81540253003,
+      0,
+      0,
+      1944125,
+      67760104851,
+      11744174,
+      5329405017,
+      0,
+      1,
+      1141440,
+      0,
+      422300,
+      0,
+      1141440
+    ],
+    "postTokenBalances": [],
+    "preBalances": [
+      81540277283,
+      0,
+      1559040,
+      1948221,
+      67759806963,
+      11744174,
+      5326719929,
+      1419840,
+      1,
+      1141440,
+      0,
+      422300,
+      0,
+      1141440
+    ],
+    "preTokenBalances": [],
+    "rewards": [],
+    "status": {
+      "Ok": null
+    }
+  },
+  "slot": 535710276,
+  "transaction": [
+    "gQEABg8AAACfVnUVlX/wXmILZjjc081m9gFqtiFYUjR8iDj5mvvTDwMOBT1HGoWecy5oC8lY+EEHK48/vBlzm+aXxMaBEm+MH3QKz87YyR1fA4xfNFxqLk2nNLhklx7N+lUjNZwa8QbbsEaLBnrtcZQSVkukjFUy2XucvYLDO66y+b1FUr08P5wZWyggFS7zXHQOp3yNBTm41PFljo8/2WMUtMnO1xRwSOtduUCgM8tbqT8QvvoGfzIiU0XKJM8CGn9JDkAqqHDz92JDmxtUGAkfrTEvu9zTYEK/2iV+g5gT5cKkKtRCduJptOQyX5pcknjjpXGSfPQJAXbDJ723iQcFck41PbrP1dW6vx01T3BJsONG0oGXi4XJPnRpJc3/eAQmpKFF6+YDlQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAC7wPwLtHyi90xBEulKsTz6PGNOXcF+rLA80aI81+eHyEA+/Tc0WRNnewFYK1Pfbp1MlcCV0KH1N9+NJVjidhV6CKvlJ753bL1H/XsGgHi6HFZUMaRqOacc0uFzHWbYvzq9T+e3KDCF09eWg+YiIIBEVwVUDFJ8lYFZ4AfT0fsye1twDh8lc6wMwGIgE0Ss+XuDUG64zlGZjMYn4Yk4CnPlBLAAAAAAAAaK0DAAAAAAQNBsIADQwIAAkACAAAAwIHBggVAAAAAAAAAAEAAAAAAAAAPaodAAAAAAABAf/+/wAAAHMCAAADAAAAAAAAADAAAAAhAAAAcQAAAIEAAABxAgAAAeBII0XBxAy7uYDKLSEoGw24neoflvPd4i8Pn76eKIR336pURFi0SZAjk8HH5Z/sqyyhcwR0R3hFPdOu9UpATe/gSCNFwcQMu7mAyi0hKBsNuJ3qH5bz3eIvD5++niiEdyarqasehyRumFE3MGXasLkPTTV0qTTxzq0YhsIWuqKwAwADCwEKDAIHBQQGCAMAAAAAAAAALlIDAAAAAADmD9PNX4w9zO864BQ3GSibUGUHMokNwEhTfNH1cIUP9VxPhGLgUHnIZk9pXOZDwitMXM3qVmy3qEmNY8iZc8YL",
+    "base64"
+  ],
+  "transactionIndex": 3,
+  "version": 1
+}

@@ -1,0 +1,9 @@
+docs
+experiments
+spikes
+game/keys
+game/target
+game/.anchor
+game/test-ledger
+**/.env.local
+**/.DS_Store

@@ -1,0 +1,44 @@
+{
+  "note": "Devnet deployment record for M3.1. Signatures and slots copied from solana CLI output. On-chain dumps were taken with solana program dump and hashed locally. The vulnerable binary is the M3 program, left deployed and unmodified.",
+  "cluster": "devnet",
+  "rpc": "https://api.devnet.solana.com",
+  "deployer": "FrD3NjeseBMDGET5UsKFMmL3MpSvrxJfwpqDxg5NzNdv",
+  "balanceBeforeDeploysSol": "2.562483771",
+  "balanceAfterDeploysSol": "1.704410421",
+  "patched": {
+    "programId": "BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp",
+    "deploySignature": "3o2ZYQyb87UFzxmkExM78u8GSt6MJP4BR5yNSgTHDoV4jU2Ayxysf2HraudtamKnuPHULpSiZqW7E2eFYQ5Nzd5Y",
+    "slot": 535708451,
+    "blockTime": "2026-12-21T19:09:18-07:00",
+    "programData": "41bTSfwKTFGi2SYLgRxNC1qkbVvepnck4K5Hr3DWDXva",
+    "upgradeAuthority": "FrD3NjeseBMDGET5UsKFMmL3MpSvrxJfwpqDxg5NzNdv",
+    "dataLength": 305024,
+    "localSha256": "800f53e67ea785fb6011742ee4af6f155166d4bfa0b6229f140f122c4bfed3bf",
+    "onchainSha256": "800f53e67ea785fb6011742ee4af6f155166d4bfa0b6229f140f122c4bfed3bf",
+    "sourceSha256": "7566d496ddfbcc81634c3fb43a927e9b366588fa7f3f3586fe4a3c3cbc0251e9",
+    "idlSha256": "b63e5005b1ac7dcf8998b1d6ab4f91768d47886319c853ddd89b5fd61c92532c"
+  },
+  "fixture": {
+    "programId": "E4bKvhdGPML9ThT8ypCbhjWVmsPgius57sZYsLyokwem",
+    "deploySignature": "2xGxpDdAQTxtAGqK81wSDSWVKNKUyn4uDZQxtpFZ4YETcBm19144KKU61G81SDGsPyeYrLPa2eWYaPoSZiwBiczi",
+    "slot": 535708608,
+    "blockTime": "2026-12-21T19:09:56-07:00",
+    "programData": "BSpXiLnshgzdvbhq8jwN8F6F6vYdoEY1fZNq6G1J6HQE",
+    "upgradeAuthority": "FrD3NjeseBMDGET5UsKFMmL3MpSvrxJfwpqDxg5NzNdv",
+    "dataLength": 26880,
+    "localSha256": "eddb8a177c203038160f1d233c77062c5128d40716eeb893a762984e3ad3669c",
+    "onchainSha256": "eddb8a177c203038160f1d233c77062c5128d40716eeb893a762984e3ad3669c",
+    "sourceSha256": "b0a8984b1c52e59ab3203c411228e7663cec1237857318f354bfebf5243da1fc",
+    "role": "hostile test fixture, not part of ClueRaid"
+  },
+  "vulnerable": {
+    "programId": "DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw",
+    "note": "M3 program, not redeployed for M3.1. Dump taken during this milestone to confirm the on-chain bytes still match the M3 binary.",
+    "programData": "9FWCjZgAG4FZ3vKoDFNN4PN1Z5TDDAXS8FNXefk7kq7v",
+    "lastDeployedInSlot": 535645910,
+    "dataLength": 296216,
+    "onchainSha256": "108c183420ef6a045c259457e905202f2b028d36c371fa8729d15d373619b4f2",
+    "baselineCopySha256": "108c183420ef6a045c259457e905202f2b028d36c371fa8729d15d373619b4f2",
+    "sourceSha256": "6d6041cde40f4bbcf920da0bd6798260fa8bea650a567fa93690ddc9a21249cc"
+  }
+}

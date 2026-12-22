@@ -1,0 +1,10 @@
+{
+  "name": "privacy-probe-client",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@magicblock-labs/ephemeral-rollups-sdk": "0.20.1",
+    "@solana/web3.js": "1.98.4",
+    "tweetnacl": "1.0.3"
+  }
+}

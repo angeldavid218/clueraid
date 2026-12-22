@@ -1,0 +1,3067 @@
+{
+  "target": "vulnerable",
+  "programId": "DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw",
+  "guarded": false,
+  "phases": {
+    "setup": {
+      "finishedAt": "2026-12-22T02:12:55.150Z"
+    },
+    "privacy": {
+      "finishedAt": "2026-12-22T02:13:18.256Z"
+    },
+    "seal": {
+      "finishedAt": "2026-12-22T02:13:28.730Z"
+    },
+    "baseline": {
+      "finishedAt": "2026-12-22T02:14:03.895Z"
+    }
+  },
+  "steps": [
+    {
+      "layer": "devnet",
+      "label": "fund test wallets",
+      "signature": "2hPZ3gfAXoUJyKtxznv7gQZGgqjwEFjMdw3R6E6RJ6wosTQwcxaczkxzv88eoAyQbRVXjWSEzAr6fJpone6Gdh5K",
+      "slot": 535709325,
+      "ok": true,
+      "err": null,
+      "errorCode": null,
+      "errorNumber": null,
+      "custom": null,
+      "file": "tx_l1_fund_test_wallets.json",
+      "logs": [
+        "Program ComputeBudget111111111111111111111111111111 invoke [1]",
+        "Program ComputeBudget111111111111111111111111111111 success",
+        "Program 11111111111111111111111111111111 invoke [1]",
+        "Program 11111111111111111111111111111111 success",
+        "Program 11111111111111111111111111111111 invoke [1]",
+        "Program 11111111111111111111111111111111 success",
+        "Program 11111111111111111111111111111111 invoke [1]",
+        "Program 11111111111111111111111111111111 success",
+        "Program 11111111111111111111111111111111 invoke [1]",
+        "Program 11111111111111111111111111111111 success",
+        "Program 11111111111111111111111111111111 invoke [1]",
+        "Program 11111111111111111111111111111111 success"
+      ]
+    },
+    {
+      "layer": "devnet",
+      "label": "initialize_and_delegate",
+      "signature": "3bvUA99h6A1y2xXRKLW1iYm1FNHgtyk7cizFCTAx4N6AqJVnzch4oK95FKJHd8HaHWKeg47Gvgp5dFHqudypLNd8",
+      "slot": 535709343,
+      "ok": true,
+      "err": null,
+      "errorCode": null,
+      "errorNumber": null,
+      "custom": null,
+      "file": "tx_l1_initialize_and_delegate.json",
+      "logs": [
+        "Program ComputeBudget111111111111111111111111111111 invoke [1]",
+        "Program ComputeBudget111111111111111111111111111111 success",
+        "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw invoke [1]",
+        "Program log: Instruction: InitializeAndDelegate",
+        "Program 11111111111111111111111111111111 invoke [2]",
+        "Program 11111111111111111111111111111111 success",
+        "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL invoke [2]",
+        "Program log: Create",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [3]",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 179 of 1368672 compute units",
+        "Program return: TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA pQAAAAAAAAA=",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success",
+        "Program 11111111111111111111111111111111 invoke [3]",
+        "Program 11111111111111111111111111111111 success",
+        "Program log: Initialize the associated token account",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [3]",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 37 of 1363583 compute units",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [3]",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 233 of 1361120 compute units",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success",
+        "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL consumed 16510 of 1377093 compute units",
+        "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL success",
+        "Program 11111111111111111111111111111111 invoke [2]",
+        "Program 11111111111111111111111111111111 success",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 105 of 1317037 compute units",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success",
+        "Program 11111111111111111111111111111111 invoke [2]",
+        "Program 11111111111111111111111111111111 success",
+        "Program 11111111111111111111111111111111 invoke [2]",
+        "Program 11111111111111111111111111111111 success",
+        "Program DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh invoke [2]",
+        "Program 11111111111111111111111111111111 invoke [3]",
+        "Program 11111111111111111111111111111111 success",
+        "Program 11111111111111111111111111111111 invoke [3]",
+        "Program 11111111111111111111111111111111 success",
+        "Program DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh consumed 20544 of 1295786 compute units",
+        "Program DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh success",
+        "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw consumed 127393 of 1399850 compute units",
+        "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw success"
+      ]
+    },
+    {
+      "layer": "tee",
+      "label": "init_permission by creator",
+      "sender": "creator",
+      "feePayer": "H3bAtC4ewJ77AqeCg8ETqrfQ598QcJb1oxnR8VeyXy7H",
+      "signature": "2jvsyEQDy5a3Y7Z1ajrLkcaBdYTBXcQ74Ej9g1uhmKJSN1X52bkqvWhro1MvYojKxYNQETs4rSRfAkD91y4UtdBp",
+      "confirm": "subscription",
+      "ok": true,
+      "landed": true,
+      "err": null,
+      "slot": null,
+      "pass": true
+    },
+    {
+      "layer": "tee",
+      "label": "set_private by creator",
+      "sender": "creator",
+      "feePayer": "H3bAtC4ewJ77AqeCg8ETqrfQ598QcJb1oxnR8VeyXy7H",
+      "signature": "Rj69iaNMDygq2DeXgBJEuY14AKYedQMcMa3tNGaRQvM5xkFMiqCdjs45h8j1LHSDtwh3fYtuVdRfaLowcBena5f",
+      "confirm": "subscription",
+      "ok": true,
+      "landed": true,
+      "err": null,
+      "slot": null,
+      "pass": true
+    },
+    {
+      "layer": "tee",
+      "label": "seal answer by creator",
+      "sender": "creator",
+      "feePayer": "H3bAtC4ewJ77AqeCg8ETqrfQ598QcJb1oxnR8VeyXy7H",
+      "signature": "2qv6ADfpJYrHjJqdUfJJtCEvcWzN5QXdFCH9mNEtN8J681raZtWxZHYeDygAdkpohzYzDyKMvry9DXWBPTS8wVTx",
+      "confirm": "subscription",
+      "ok": true,
+      "landed": true,
+      "err": null,
+      "slot": null,
+      "pass": true
+    },
+    {
+      "layer": "tee",
+      "label": "baseline wrong guess bundled with sanitize, real send",
+      "sender": "playerD",
+      "feePayer": "Hteue3iLUYfv7AWraFBVj1B6isjUaQVJxob3XizmkTGy",
+      "signature": "SYfHSQC8H46eiox6ywyybXSeesT8MS7VxkhtipZydtb55faHoybFsVdQmvVyj5wji3uL1UKohCcyiLJEbH4M6Jh",
+      "ok": false,
+      "landed": false,
+      "message": "Simulation failed. \nMessage: transaction verification error: Error processing Instruction 1: custom program error: 0x178b. \n\nCatch the `SendTransactionError` and call `getLogs()` on it for full details.",
+      "logs": null,
+      "errorCode": null,
+      "errorNumber": null,
+      "custom": null,
+      "expectedError": "NoWinner (6027, 0x178b)",
+      "matchedByName": false,
+      "matchedByCode": true,
+      "pass": true
+    }
+  ],
+  "tests": {
+    "setup": {
+      "signature": "3bvUA99h6A1y2xXRKLW1iYm1FNHgtyk7cizFCTAx4N6AqJVnzch4oK95FKJHd8HaHWKeg47Gvgp5dFHqudypLNd8",
+      "slot": 535709343,
+      "sessionOwner": "DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh",
+      "sessionLength": 627,
+      "pass": true
+    },
+    "privacy": {
+      "visibleWhilePublic": {
+        "bare": true,
+        "observer": true,
+        "creator": true,
+        "playerA": true,
+        "playerB": true,
+        "playerC": true,
+        "playerD": true,
+        "deployer": true
+      },
+      "visibleAfterPrivate": {
+        "bare": false,
+        "observer": false,
+        "creator": false,
+        "playerA": false,
+        "playerB": false,
+        "playerC": false,
+        "playerD": false,
+        "deployer": false
+      },
+      "pass": true
+    },
+    "seal": {
+      "signature": "2qv6ADfpJYrHjJqdUfJJtCEvcWzN5QXdFCH9mNEtN8J681raZtWxZHYeDygAdkpohzYzDyKMvry9DXWBPTS8wVTx",
+      "sessionHidden": true,
+      "pass": true
+    },
+    "baseline": {
+      "question": "Does the original oracle still work against the unchanged M3 program?",
+      "bundle": {
+        "rows": [
+          {
+            "candidate": "answer",
+            "isAnswer": true,
+            "err": null,
+            "rpcError": null,
+            "unitsConsumed": 0,
+            "logs": [],
+            "returnData": null,
+            "innerInstructions": null,
+            "custom": null,
+            "failedInstruction": null
+          },
+          {
+            "candidate": "wrong-marker",
+            "isAnswer": false,
+            "err": {
+              "InstructionError": [
+                1,
+                {
+                  "Custom": 6027
+                }
+              ]
+            },
+            "rpcError": null,
+            "unitsConsumed": 0,
+            "logs": [],
+            "returnData": null,
+            "innerInstructions": null,
+            "custom": 6027,
+            "failedInstruction": 1
+          },
+          {
+            "candidate": "first-byte-differs",
+            "isAnswer": false,
+            "err": {
+              "InstructionError": [
+                1,
+                {
+                  "Custom": 6027
+                }
+              ]
+            },
+            "rpcError": null,
+            "unitsConsumed": 0,
+            "logs": [],
+            "returnData": null,
+            "innerInstructions": null,
+            "custom": 6027,
+            "failedInstruction": 1
+          },
+          {
+            "candidate": "last-byte-differs",
+            "isAnswer": false,
+            "err": {
+              "InstructionError": [
+                1,
+                {
+                  "Custom": 6027
+                }
+              ]
+            },
+            "rpcError": null,
+            "unitsConsumed": 0,
+            "logs": [],
+            "returnData": null,
+            "innerInstructions": null,
+            "custom": 6027,
+            "failedInstruction": 1
+          },
+          {
+            "candidate": "every-byte-differs",
+            "isAnswer": false,
+            "err": {
+              "InstructionError": [
+                1,
+                {
+                  "Custom": 6027
+                }
+              ]
+            },
+            "rpcError": null,
+            "unitsConsumed": 0,
+            "logs": [],
+            "returnData": null,
+            "innerInstructions": null,
+            "custom": 6027,
+            "failedInstruction": 1
+          },
+          {
+            "candidate": "random",
+            "isAnswer": false,
+            "err": {
+              "InstructionError": [
+                1,
+                {
+                  "Custom": 6027
+                }
+              ]
+            },
+            "rpcError": null,
+            "unitsConsumed": 0,
+            "logs": [],
+            "returnData": null,
+            "innerInstructions": null,
+            "custom": 6027,
+            "failedInstruction": 1
+          }
+        ],
+        "identical": false,
+        "fingerprints": [
+          "{\"rpcError\":null,\"err\":null,\"unitsConsumed\":0,\"logs\":[],\"returnData\":null,\"innerInstructions\":null,\"accounts\":[],\"fee\":null,\"loadedAccountsDataSize\":null}",
+          "{\"rpcError\":null,\"err\":{\"InstructionError\":[1,{\"Custom\":6027}]},\"unitsConsumed\":0,\"logs\":[],\"returnData\":null,\"innerInstructions\":null,\"accounts\":[],\"fee\":null,\"loadedAccountsDataSize\":null}",
+          "{\"rpcError\":null,\"err\":{\"InstructionError\":[1,{\"Custom\":6027}]},\"unitsConsumed\":0,\"logs\":[],\"returnData\":null,\"innerInstructions\":null,\"accounts\":[],\"fee\":null,\"loadedAccountsDataSize\":null}",
+          "{\"rpcError\":null,\"err\":{\"InstructionError\":[1,{\"Custom\":6027}]},\"unitsConsumed\":0,\"logs\":[],\"returnData\":null,\"innerInstructions\":null,\"accounts\":[],\"fee\":null,\"loadedAccountsDataSize\":null}",
+          "{\"rpcError\":null,\"err\":{\"InstructionError\":[1,{\"Custom\":6027}]},\"unitsConsumed\":0,\"logs\":[],\"returnData\":null,\"innerInstructions\":null,\"accounts\":[],\"fee\":null,\"loadedAccountsDataSize\":null}",
+          "{\"rpcError\":null,\"err\":{\"InstructionError\":[1,{\"Custom\":6027}]},\"unitsConsumed\":0,\"logs\":[],\"returnData\":null,\"innerInstructions\":null,\"accounts\":[],\"fee\":null,\"loadedAccountsDataSize\":null}"
+        ]
+      },
+      "reverse": {
+        "rows": [
+          {
+            "candidate": "answer",
+            "isAnswer": true,
+            "err": {
+              "InstructionError": [
+                0,
+                {
+                  "Custom": 6027
+                }
+              ]
+            },
+            "rpcError": null,
+            "unitsConsumed": 0,
+            "logs": [],
+            "returnData": null,
+            "innerInstructions": null,
+            "custom": 6027,
+            "failedInstruction": 0
+          },
+          {
+            "candidate": "wrong-marker",
+            "isAnswer": false,
+            "err": {
+              "InstructionError": [
+                0,
+                {
+                  "Custom": 6027
+                }
+              ]
+            },
+            "rpcError": null,
+            "unitsConsumed": 0,
+            "logs": [],
+            "returnData": null,
+            "innerInstructions": null,
+            "custom": 6027,
+            "failedInstruction": 0
+          },
+          {
+            "candidate": "first-byte-differs",
+            "isAnswer": false,
+            "err": {
+              "InstructionError": [
+                0,
+                {
+                  "Custom": 6027
+                }
+              ]
+            },
+            "rpcError": null,
+            "unitsConsumed": 0,
+            "logs": [],
+            "returnData": null,
+            "innerInstructions": null,
+            "custom": 6027,
+            "failedInstruction": 0
+          },
+          {
+            "candidate": "last-byte-differs",
+            "isAnswer": false,
+            "err": {
+              "InstructionError": [
+                0,
+                {
+                  "Custom": 6027
+                }
+              ]
+            },
+            "rpcError": null,
+            "unitsConsumed": 0,
+            "logs": [],
+            "returnData": null,
+            "innerInstructions": null,
+            "custom": 6027,
+            "failedInstruction": 0
+          },
+          {
+            "candidate": "every-byte-differs",
+            "isAnswer": false,
+            "err": {
+              "InstructionError": [
+                0,
+                {
+                  "Custom": 6027
+                }
+              ]
+            },
+            "rpcError": null,
+            "unitsConsumed": 0,
+            "logs": [],
+            "returnData": null,
+            "innerInstructions": null,
+            "custom": 6027,
+            "failedInstruction": 0
+          },
+          {
+            "candidate": "random",
+            "isAnswer": false,
+            "err": {
+              "InstructionError": [
+                0,
+                {
+                  "Custom": 6027
+                }
+              ]
+            },
+            "rpcError": null,
+            "unitsConsumed": 0,
+            "logs": [],
+            "returnData": null,
+            "innerInstructions": null,
+            "custom": 6027,
+            "failedInstruction": 0
+          }
+        ],
+        "identical": true,
+        "fingerprints": [
+          "{\"rpcError\":null,\"err\":{\"InstructionError\":[0,{\"Custom\":6027}]},\"unitsConsumed\":0,\"logs\":[],\"returnData\":null,\"innerInstructions\":null,\"accounts\":[],\"fee\":null,\"loadedAccountsDataSize\":null}",
+          "{\"rpcError\":null,\"err\":{\"InstructionError\":[0,{\"Custom\":6027}]},\"unitsConsumed\":0,\"logs\":[],\"returnData\":null,\"innerInstructions\":null,\"accounts\":[],\"fee\":null,\"loadedAccountsDataSize\":null}",
+          "{\"rpcError\":null,\"err\":{\"InstructionError\":[0,{\"Custom\":6027}]},\"unitsConsumed\":0,\"logs\":[],\"returnData\":null,\"innerInstructions\":null,\"accounts\":[],\"fee\":null,\"loadedAccountsDataSize\":null}",
+          "{\"rpcError\":null,\"err\":{\"InstructionError\":[0,{\"Custom\":6027}]},\"unitsConsumed\":0,\"logs\":[],\"returnData\":null,\"innerInstructions\":null,\"accounts\":[],\"fee\":null,\"loadedAccountsDataSize\":null}",
+          "{\"rpcError\":null,\"err\":{\"InstructionError\":[0,{\"Custom\":6027}]},\"unitsConsumed\":0,\"logs\":[],\"returnData\":null,\"innerInstructions\":null,\"accounts\":[],\"fee\":null,\"loadedAccountsDataSize\":null}",
+          "{\"rpcError\":null,\"err\":{\"InstructionError\":[0,{\"Custom\":6027}]},\"unitsConsumed\":0,\"logs\":[],\"returnData\":null,\"innerInstructions\":null,\"accounts\":[],\"fee\":null,\"loadedAccountsDataSize\":null}"
+        ]
+      },
+      "twoGuesses": {
+        "rows": [
+          {
+            "candidate": "answer",
+            "isAnswer": true,
+            "err": {
+              "InstructionError": [
+                1,
+                {
+                  "Custom": 6026
+                }
+              ]
+            },
+            "rpcError": null,
+            "unitsConsumed": 0,
+            "logs": [],
+            "returnData": null,
+            "innerInstructions": null,
+            "custom": 6026,
+            "failedInstruction": 1
+          },
+          {
+            "candidate": "wrong-marker",
+            "isAnswer": false,
+            "err": {
+              "InstructionError": [
+                1,
+                {
+                  "Custom": 6026
+                }
+              ]
+            },
+            "rpcError": null,
+            "unitsConsumed": 0,
+            "logs": [],
+            "returnData": null,
+            "innerInstructions": null,
+            "custom": 6026,
+            "failedInstruction": 1
+          },
+          {
+            "candidate": "first-byte-differs",
+            "isAnswer": false,
+            "err": {
+              "InstructionError": [
+                1,
+                {
+                  "Custom": 6026
+                }
+              ]
+            },
+            "rpcError": null,
+            "unitsConsumed": 0,
+            "logs": [],
+            "returnData": null,
+            "innerInstructions": null,
+            "custom": 6026,
+            "failedInstruction": 1
+          },
+          {
+            "candidate": "last-byte-differs",
+            "isAnswer": false,
+            "err": {
+              "InstructionError": [
+                1,
+                {
+                  "Custom": 6026
+                }
+              ]
+            },
+            "rpcError": null,
+            "unitsConsumed": 0,
+            "logs": [],
+            "returnData": null,
+            "innerInstructions": null,
+            "custom": 6026,
+            "failedInstruction": 1
+          },
+          {
+            "candidate": "every-byte-differs",
+            "isAnswer": false,
+            "err": {
+              "InstructionError": [
+                1,
+                {
+                  "Custom": 6026
+                }
+              ]
+            },
+            "rpcError": null,
+            "unitsConsumed": 0,
+            "logs": [],
+            "returnData": null,
+            "innerInstructions": null,
+            "custom": 6026,
+            "failedInstruction": 1
+          },
+          {
+            "candidate": "random",
+            "isAnswer": false,
+            "err": {
+              "InstructionError": [
+                1,
+                {
+                  "Custom": 6026
+                }
+              ]
+            },
+            "rpcError": null,
+            "unitsConsumed": 0,
+            "logs": [],
+            "returnData": null,
+            "innerInstructions": null,
+            "custom": 6026,
+            "failedInstruction": 1
+          }
+        ],
+        "identical": true,
+        "fingerprints": [
+          "{\"rpcError\":null,\"err\":{\"InstructionError\":[1,{\"Custom\":6026}]},\"unitsConsumed\":0,\"logs\":[],\"returnData\":null,\"innerInstructions\":null,\"accounts\":[],\"fee\":null,\"loadedAccountsDataSize\":null}",
+          "{\"rpcError\":null,\"err\":{\"InstructionError\":[1,{\"Custom\":6026}]},\"unitsConsumed\":0,\"logs\":[],\"returnData\":null,\"innerInstructions\":null,\"accounts\":[],\"fee\":null,\"loadedAccountsDataSize\":null}",
+          "{\"rpcError\":null,\"err\":{\"InstructionError\":[1,{\"Custom\":6026}]},\"unitsConsumed\":0,\"logs\":[],\"returnData\":null,\"innerInstructions\":null,\"accounts\":[],\"fee\":null,\"loadedAccountsDataSize\":null}",
+          "{\"rpcError\":null,\"err\":{\"InstructionError\":[1,{\"Custom\":6026}]},\"unitsConsumed\":0,\"logs\":[],\"returnData\":null,\"innerInstructions\":null,\"accounts\":[],\"fee\":null,\"loadedAccountsDataSize\":null}",
+          "{\"rpcError\":null,\"err\":{\"InstructionError\":[1,{\"Custom\":6026}]},\"unitsConsumed\":0,\"logs\":[],\"returnData\":null,\"innerInstructions\":null,\"accounts\":[],\"fee\":null,\"loadedAccountsDataSize\":null}",
+          "{\"rpcError\":null,\"err\":{\"InstructionError\":[1,{\"Custom\":6026}]},\"unitsConsumed\":0,\"logs\":[],\"returnData\":null,\"innerInstructions\":null,\"accounts\":[],\"fee\":null,\"loadedAccountsDataSize\":null}"
+        ]
+      },
+      "loneGuess": {
+        "rows": [
+          {
+            "candidate": "answer",
+            "isAnswer": true,
+            "err": null,
+            "rpcError": null,
+            "unitsConsumed": 0,
+            "logs": [],
+            "returnData": null,
+            "innerInstructions": null,
+            "custom": null,
+            "failedInstruction": null
+          },
+          {
+            "candidate": "wrong-marker",
+            "isAnswer": false,
+            "err": null,
+            "rpcError": null,
+            "unitsConsumed": 0,
+            "logs": [],
+            "returnData": null,
+            "innerInstructions": null,
+            "custom": null,
+            "failedInstruction": null
+          },
+          {
+            "candidate": "first-byte-differs",
+            "isAnswer": false,
+            "err": null,
+            "rpcError": null,
+            "unitsConsumed": 0,
+            "logs": [],
+            "returnData": null,
+            "innerInstructions": null,
+            "custom": null,
+            "failedInstruction": null
+          },
+          {
+            "candidate": "last-byte-differs",
+            "isAnswer": false,
+            "err": null,
+            "rpcError": null,
+            "unitsConsumed": 0,
+            "logs": [],
+            "returnData": null,
+            "innerInstructions": null,
+            "custom": null,
+            "failedInstruction": null
+          },
+          {
+            "candidate": "every-byte-differs",
+            "isAnswer": false,
+            "err": null,
+            "rpcError": null,
+            "unitsConsumed": 0,
+            "logs": [],
+            "returnData": null,
+            "innerInstructions": null,
+            "custom": null,
+            "failedInstruction": null
+          },
+          {
+            "candidate": "random",
+            "isAnswer": false,
+            "err": null,
+            "rpcError": null,
+            "unitsConsumed": 0,
+            "logs": [],
+            "returnData": null,
+            "innerInstructions": null,
+            "custom": null,
+            "failedInstruction": null
+          }
+        ],
+        "identical": true,
+        "fingerprints": [
+          "{\"rpcError\":null,\"err\":null,\"unitsConsumed\":0,\"logs\":[],\"returnData\":null,\"innerInstructions\":null,\"accounts\":[],\"fee\":null,\"loadedAccountsDataSize\":null}",
+          "{\"rpcError\":null,\"err\":null,\"unitsConsumed\":0,\"logs\":[],\"returnData\":null,\"innerInstructions\":null,\"accounts\":[],\"fee\":null,\"loadedAccountsDataSize\":null}",
+          "{\"rpcError\":null,\"err\":null,\"unitsConsumed\":0,\"logs\":[],\"returnData\":null,\"innerInstructions\":null,\"accounts\":[],\"fee\":null,\"loadedAccountsDataSize\":null}",
+          "{\"rpcError\":null,\"err\":null,\"unitsConsumed\":0,\"logs\":[],\"returnData\":null,\"innerInstructions\":null,\"accounts\":[],\"fee\":null,\"loadedAccountsDataSize\":null}",
+          "{\"rpcError\":null,\"err\":null,\"unitsConsumed\":0,\"logs\":[],\"returnData\":null,\"innerInstructions\":null,\"accounts\":[],\"fee\":null,\"loadedAccountsDataSize\":null}",
+          "{\"rpcError\":null,\"err\":null,\"unitsConsumed\":0,\"logs\":[],\"returnData\":null,\"innerInstructions\":null,\"accounts\":[],\"fee\":null,\"loadedAccountsDataSize\":null}"
+        ]
+      },
+      "cpi": {
+        "rows": [
+          {
+            "candidate": "answer",
+            "isAnswer": true,
+            "err": null,
+            "rpcError": "\"Access denied\"",
+            "unitsConsumed": null,
+            "logs": null,
+            "returnData": null,
+            "innerInstructions": null,
+            "custom": null,
+            "failedInstruction": null
+          },
+          {
+            "candidate": "wrong-marker",
+            "isAnswer": false,
+            "err": null,
+            "rpcError": "\"Access denied\"",
+            "unitsConsumed": null,
+            "logs": null,
+            "returnData": null,
+            "innerInstructions": null,
+            "custom": null,
+            "failedInstruction": null
+          },
+          {
+            "candidate": "first-byte-differs",
+            "isAnswer": false,
+            "err": null,
+            "rpcError": "\"Access denied\"",
+            "unitsConsumed": null,
+            "logs": null,
+            "returnData": null,
+            "innerInstructions": null,
+            "custom": null,
+            "failedInstruction": null
+          },
+          {
+            "candidate": "last-byte-differs",
+            "isAnswer": false,
+            "err": null,
+            "rpcError": "\"Access denied\"",
+            "unitsConsumed": null,
+            "logs": null,
+            "returnData": null,
+            "innerInstructions": null,
+            "custom": null,
+            "failedInstruction": null
+          },
+          {
+            "candidate": "every-byte-differs",
+            "isAnswer": false,
+            "err": null,
+            "rpcError": "\"Access denied\"",
+            "unitsConsumed": null,
+            "logs": null,
+            "returnData": null,
+            "innerInstructions": null,
+            "custom": null,
+            "failedInstruction": null
+          },
+          {
+            "candidate": "random",
+            "isAnswer": false,
+            "err": null,
+            "rpcError": "\"Access denied\"",
+            "unitsConsumed": null,
+            "logs": null,
+            "returnData": null,
+            "innerInstructions": null,
+            "custom": null,
+            "failedInstruction": null
+          }
+        ],
+        "identical": true,
+        "fingerprints": [
+          "{\"rpcError\":\"\\\"Access denied\\\"\",\"err\":null,\"unitsConsumed\":null,\"logs\":null,\"returnData\":null,\"innerInstructions\":null,\"accounts\":null,\"fee\":null,\"loadedAccountsDataSize\":null}",
+          "{\"rpcError\":\"\\\"Access denied\\\"\",\"err\":null,\"unitsConsumed\":null,\"logs\":null,\"returnData\":null,\"innerInstructions\":null,\"accounts\":null,\"fee\":null,\"loadedAccountsDataSize\":null}",
+          "{\"rpcError\":\"\\\"Access denied\\\"\",\"err\":null,\"unitsConsumed\":null,\"logs\":null,\"returnData\":null,\"innerInstructions\":null,\"accounts\":null,\"fee\":null,\"loadedAccountsDataSize\":null}",
+          "{\"rpcError\":\"\\\"Access denied\\\"\",\"err\":null,\"unitsConsumed\":null,\"logs\":null,\"returnData\":null,\"innerInstructions\":null,\"accounts\":null,\"fee\":null,\"loadedAccountsDataSize\":null}",
+          "{\"rpcError\":\"\\\"Access denied\\\"\",\"err\":null,\"unitsConsumed\":null,\"logs\":null,\"returnData\":null,\"innerInstructions\":null,\"accounts\":null,\"fee\":null,\"loadedAccountsDataSize\":null}",
+          "{\"rpcError\":\"\\\"Access denied\\\"\",\"err\":null,\"unitsConsumed\":null,\"logs\":null,\"returnData\":null,\"innerInstructions\":null,\"accounts\":null,\"fee\":null,\"loadedAccountsDataSize\":null}"
+        ]
+      },
+      "oracleReproduced": true,
+      "realSendOfWrongBundleRejectedWithNoWinner": true,
+      "anonymous": {
+        "rows": [
+          {
+            "candidate": "answer",
+            "isAnswer": true,
+            "err": null,
+            "rpcError": null,
+            "unitsConsumed": 0,
+            "logs": [],
+            "custom": null
+          },
+          {
+            "candidate": "wrong-marker",
+            "isAnswer": false,
+            "err": {
+              "InstructionError": [
+                1,
+                {
+                  "Custom": 6027
+                }
+              ]
+            },
+            "rpcError": null,
+            "unitsConsumed": 0,
+            "logs": [],
+            "custom": 6027
+          },
+          {
+            "candidate": "first-byte-differs",
+            "isAnswer": false,
+            "err": {
+              "InstructionError": [
+                1,
+                {
+                  "Custom": 6027
+                }
+              ]
+            },
+            "rpcError": null,
+            "unitsConsumed": 0,
+            "logs": [],
+            "custom": 6027
+          },
+          {
+            "candidate": "last-byte-differs",
+            "isAnswer": false,
+            "err": {
+              "InstructionError": [
+                1,
+                {
+                  "Custom": 6027
+                }
+              ]
+            },
+            "rpcError": null,
+            "unitsConsumed": 0,
+            "logs": [],
+            "custom": 6027
+          },
+          {
+            "candidate": "every-byte-differs",
+            "isAnswer": false,
+            "err": {
+              "InstructionError": [
+                1,
+                {
+                  "Custom": 6027
+                }
+              ]
+            },
+            "rpcError": null,
+            "unitsConsumed": 0,
+            "logs": [],
+            "custom": 6027
+          },
+          {
+            "candidate": "random",
+            "isAnswer": false,
+            "err": {
+              "InstructionError": [
+                1,
+                {
+                  "Custom": 6027
+                }
+              ]
+            },
+            "rpcError": null,
+            "unitsConsumed": 0,
+            "logs": [],
+            "custom": 6027
+          }
+        ],
+        "oracleReproduced": true
+      },
+      "unitLimit": {
+        "threshold": {
+          "enforced": true,
+          "smallestLimitWhereWrongGuessSucceeds": 10426
+        },
+        "rows": [
+          {
+            "candidate": "answer",
+            "isAnswer": true,
+            "err": {
+              "InstructionError": [
+                1,
+                "ProgramFailedToComplete"
+              ]
+            },
+            "rpcError": null,
+            "unitsConsumed": 0
+          },
+          {
+            "candidate": "wrong-marker",
+            "isAnswer": false,
+            "err": null,
+            "rpcError": null,
+            "unitsConsumed": 0
+          },
+          {
+            "candidate": "first-byte-differs",
+            "isAnswer": false,
+            "err": null,
+            "rpcError": null,
+            "unitsConsumed": 0
+          },
+          {
+            "candidate": "last-byte-differs",
+            "isAnswer": false,
+            "err": null,
+            "rpcError": null,
+            "unitsConsumed": 0
+          },
+          {
+            "candidate": "every-byte-differs",
+            "isAnswer": false,
+            "err": null,
+            "rpcError": null,
+            "unitsConsumed": 0
+          },
+          {
+            "candidate": "random",
+            "isAnswer": false,
+            "err": null,
+            "rpcError": null,
+            "unitsConsumed": 0
+          }
+        ],
+        "distinguishable": true
+      },
+      "sessionStillHidden": true,
+      "pass": true
+    }
+  },
+  "versions": {
+    "solana": "solana-cli 4.4.1 (src:5bb30402; feat:9fd5a0b5, client:Agave)",
+    "rustc": "rustc 1.100.0 (0ef1bc386 2026-11-09)",
+    "node": "v24.21.0",
+    "anchor": "anchor-cli 0.31.1",
+    "web3": "1.98.4",
+    "splToken": "0.4.14",
+    "sdk": "0.20.1"
+  },
+  "wallets": {
+    "deployer": "FrD3NjeseBMDGET5UsKFMmL3MpSvrxJfwpqDxg5NzNdv",
+    "creator": "H3bAtC4ewJ77AqeCg8ETqrfQ598QcJb1oxnR8VeyXy7H",
+    "playerA": "CxrbGesFKv5wmF2QTq3CaVT1xyr4moPJTxgd212wAQ6J",
+    "playerB": "CPir2ijhLgnAavxMGpbW39FMSj3daQ4y85VDwUJy5GvN",
+    "playerC": "6zMRZmh4u8Hd14apMT85mLc9ajk9AmmhTYS5XhZLzKV6",
+    "playerD": "Hteue3iLUYfv7AWraFBVj1B6isjUaQVJxob3XizmkTGy",
+    "observer": "2HdvhLUdEdS9opyMhuq4SaryMgcJhw3FeoDRfLCWKwKH"
+  },
+  "deployerBalanceBefore": 1704410421,
+  "markers": {
+    "note": "Random 32-byte test values. Stored only as hashes in this report.",
+    "answerSha256": "a1c6d7528b21636c7f1b3be3cad2344e25e1a8082693685e5494cd9e1022e3db",
+    "wrongSha256": "caaa3ce51f94f60ae234fc53afe1795859b27953dc8d7d2406e7398eec47c5a0",
+    "decoySha256": "96ff7f27ec8b271c3609b0d9495f0d79531d814e54aeb88f02ca0155ee162cc9"
+  },
+  "challengeId": "1797905573995",
+  "addresses": {
+    "mint": "7Zmgpq2JMSjr7Tikyi5TwDSrAw7rZ8CE8LXgU3KofgUj",
+    "creatorAta": "BGh7jcuzSQW9CTWCE3GEfi2Mv1JPAWupXScZgDgKS5q4",
+    "challenge": "D9teZpjRcVa9x9NapBptQpfqN8ZTWApbH1qR3CufW7SU",
+    "session": "GxNazHJcr7rWQdGAsMwrY5oyAyttc3KHh4dUbaEhiZPZ",
+    "vaultAuthority": "6FwtZVk13mvTm5ruUpuwBETiHUDmUGF9SQEQs3WaK3Gj",
+    "vault": "ChZKkUdQwVTCEpgNRNfZq71PWFW89z8D5bcUD4RgERP9",
+    "permission": "6SHgNBvS8CtPa56pfk9JRjm9uA4d5bgT3BMQKfCqbF4r"
+  },
+  "l1Views": {
+    "after_init": {
+      "challenge": {
+        "address": "D9teZpjRcVa9x9NapBptQpfqN8ZTWApbH1qR3CufW7SU",
+        "exists": true,
+        "owner": "DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw",
+        "lamports": 1254025,
+        "dataLength": 359,
+        "contains": {
+          "answer": false,
+          "wrong": false
+        },
+        "challenge": {
+          "challengeId": "1797905573995",
+          "creator": "H3bAtC4ewJ77AqeCg8ETqrfQ598QcJb1oxnR8VeyXy7H",
+          "mint": "7Zmgpq2JMSjr7Tikyi5TwDSrAw7rZ8CE8LXgU3KofgUj",
+          "vault": "ChZKkUdQwVTCEpgNRNfZq71PWFW89z8D5bcUD4RgERP9",
+          "expiresAt": "1797909173",
+          "prize": "1000",
+          "clue": "m3-1-baseline",
+          "status": 1,
+          "winner": "11111111111111111111111111111111",
+          "session": "GxNazHJcr7rWQdGAsMwrY5oyAyttc3KHh4dUbaEhiZPZ",
+          "rentPayer": "H3bAtC4ewJ77AqeCg8ETqrfQ598QcJb1oxnR8VeyXy7H",
+          "rollback": 0,
+          "bump": 255
+        }
+      },
+      "session": {
+        "address": "GxNazHJcr7rWQdGAsMwrY5oyAyttc3KHh4dUbaEhiZPZ",
+        "exists": true,
+        "owner": "DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh",
+        "lamports": 1948221,
+        "dataLength": 627,
+        "contains": {
+          "answer": false,
+          "wrong": false
+        },
+        "sessionDecoded": {
+          "discriminatorOk": true,
+          "challengeId": "1797905573995",
+          "creator": "H3bAtC4ewJ77AqeCg8ETqrfQ598QcJb1oxnR8VeyXy7H",
+          "status": 0,
+          "winner": "11111111111111111111111111111111",
+          "answerIsZero": true,
+          "attempts": [],
+          "attemptCount": 0,
+          "bump": 254
+        },
+        "dataHex": "f3514873d6bc48906be8859ba2010000ee64c9fd615d09e69de61a7fcf2a75b7ed4586b3c2957560a2a1c7011da59c1c0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000fe"
+      },
+      "vault": {
+        "address": "ChZKkUdQwVTCEpgNRNfZq71PWFW89z8D5bcUD4RgERP9",
+        "exists": true,
+        "owner": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+        "lamports": 754475,
+        "dataLength": 165,
+        "contains": {
+          "answer": false,
+          "wrong": false
+        },
+        "tokenAmount": "1000",
+        "tokenAuthority": "6FwtZVk13mvTm5ruUpuwBETiHUDmUGF9SQEQs3WaK3Gj",
+        "tokenDelegate": null
+      },
+      "creatorAta": {
+        "address": "BGh7jcuzSQW9CTWCE3GEfi2Mv1JPAWupXScZgDgKS5q4",
+        "exists": true,
+        "owner": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+        "lamports": 754475,
+        "dataLength": 165,
+        "contains": {
+          "answer": false,
+          "wrong": false
+        },
+        "tokenAmount": "0",
+        "tokenAuthority": "H3bAtC4ewJ77AqeCg8ETqrfQ598QcJb1oxnR8VeyXy7H",
+        "tokenDelegate": null
+      },
+      "delegationRecord": {
+        "address": "Fc9S4ACmeANp3ZCohWkQ1gH48uqSkg92FosACLwbinf2",
+        "exists": true,
+        "owner": "DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh",
+        "lamports": 1559040,
+        "dataLength": 96,
+        "contains": {
+          "answer": false,
+          "wrong": false
+        }
+      },
+      "delegationMetadata": {
+        "address": "4PB3ZMAZUss7f6m78GiSzEo5v3GCuDbYTCjA9VG3jpkn",
+        "exists": true,
+        "owner": "DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh",
+        "lamports": 1419840,
+        "dataLength": 76,
+        "contains": {
+          "answer": false,
+          "wrong": false
+        }
+      },
+      "commitState": {
+        "address": "7pLX6CLL2NHeUTgPrch2sPNPtTNthqitKW6uv5Zjec1H",
+        "exists": false,
+        "owner": null,
+        "lamports": 0,
+        "dataLength": 0
+      },
+      "commitRecord": {
+        "address": "DBDZT3Qd6KgbSjR22ueKZZZXDELDajyyd2kS8d2LQN1U",
+        "exists": false,
+        "owner": null,
+        "lamports": 0,
+        "dataLength": 0
+      },
+      "undelegateBuffer": {
+        "address": "ETBZBVCQ5Xm8MqVDmBSHMrcNud9QAHZ5kVdUnbeZTVp9",
+        "exists": false,
+        "owner": null,
+        "lamports": 0,
+        "dataLength": 0
+      },
+      "delegateBuffer": {
+        "address": "Ge1ayJSjwgHdQPprWTM1mqnkqzN9ehmtuC5FXkZRoFiD",
+        "exists": false,
+        "owner": null,
+        "lamports": 0,
+        "dataLength": 0
+      },
+      "permission": {
+        "address": "6SHgNBvS8CtPa56pfk9JRjm9uA4d5bgT3BMQKfCqbF4r",
+        "exists": false,
+        "owner": null,
+        "lamports": 0,
+        "dataLength": 0
+      }
+    }
+  },
+  "programKeyAuthError": "Failed to authenticate: Programs are not allowed to get tokens",
+  "tee": {
+    "url": "https://devnet-tee.magicblock.app",
+    "version": {
+      "core": "2.1.3",
+      "solana-core": "4.2.2",
+      "feature-set": 565236538,
+      "git-commit": "v2.1.3"
+    },
+    "identity": "MTEWGuqxUpYZGFJQcp8tLN7x5v9BSeoFHYWQQ3n3xzo",
+    "integrity": {
+      "ok": true,
+      "threw": false,
+      "at": "2026-12-22T02:13:10.160Z"
+    },
+    "integrityBeforeSeal": {
+      "ok": true,
+      "threw": false,
+      "at": "2026-12-22T02:13:23.971Z"
+    }
+  },
+  "reads": [
+    {
+      "label": "session while permission is public",
+      "account": "GxNazHJcr7rWQdGAsMwrY5oyAyttc3KHh4dUbaEhiZPZ",
+      "readers": {
+        "bare": {
+          "visible": true,
+          "owner": "DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw",
+          "lamports": 1944125,
+          "dataLength": 627,
+          "contains": {
+            "answer": false,
+            "wrong": false
+          }
+        },
+        "observer": {
+          "visible": true,
+          "owner": "DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw",
+          "lamports": 1944125,
+          "dataLength": 627,
+          "contains": {
+            "answer": false,
+            "wrong": false
+          }
+        },
+        "creator": {
+          "visible": true,
+          "owner": "DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw",
+          "lamports": 1944125,
+          "dataLength": 627,
+          "contains": {
+            "answer": false,
+            "wrong": false
+          }
+        },
+        "playerA": {
+          "visible": true,
+          "owner": "DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw",
+          "lamports": 1944125,
+          "dataLength": 627,
+          "contains": {
+            "answer": false,
+            "wrong": false
+          }
+        },
+        "playerB": {
+          "visible": true,
+          "owner": "DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw",
+          "lamports": 1944125,
+          "dataLength": 627,
+          "contains": {
+            "answer": false,
+            "wrong": false
+          }
+        },
+        "playerC": {
+          "visible": true,
+          "owner": "DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw",
+          "lamports": 1944125,
+          "dataLength": 627,
+          "contains": {
+            "answer": false,
+            "wrong": false
+          }
+        },
+        "playerD": {
+          "visible": true,
+          "owner": "DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw",
+          "lamports": 1944125,
+          "dataLength": 627,
+          "contains": {
+            "answer": false,
+            "wrong": false
+          }
+        },
+        "deployer": {
+          "visible": true,
+          "owner": "DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw",
+          "lamports": 1944125,
+          "dataLength": 627,
+          "contains": {
+            "answer": false,
+            "wrong": false
+          }
+        }
+      }
+    },
+    {
+      "label": "session after set_private",
+      "account": "GxNazHJcr7rWQdGAsMwrY5oyAyttc3KHh4dUbaEhiZPZ",
+      "readers": {
+        "bare": {
+          "visible": false
+        },
+        "observer": {
+          "visible": false
+        },
+        "creator": {
+          "visible": false
+        },
+        "playerA": {
+          "visible": false
+        },
+        "playerB": {
+          "visible": false
+        },
+        "playerC": {
+          "visible": false
+        },
+        "playerD": {
+          "visible": false
+        },
+        "deployer": {
+          "visible": false
+        }
+      }
+    },
+    {
+      "label": "session after seal",
+      "account": "GxNazHJcr7rWQdGAsMwrY5oyAyttc3KHh4dUbaEhiZPZ",
+      "readers": {
+        "bare": {
+          "visible": false
+        },
+        "observer": {
+          "visible": false
+        },
+        "creator": {
+          "visible": false
+        },
+        "playerA": {
+          "visible": false
+        },
+        "playerB": {
+          "visible": false
+        },
+        "playerC": {
+          "visible": false
+        },
+        "playerD": {
+          "visible": false
+        },
+        "deployer": {
+          "visible": false
+        }
+      }
+    },
+    {
+      "label": "baseline session after probes",
+      "account": "GxNazHJcr7rWQdGAsMwrY5oyAyttc3KHh4dUbaEhiZPZ",
+      "readers": {
+        "playerD": {
+          "visible": false
+        },
+        "bare": {
+          "visible": false
+        }
+      }
+    }
+  ],
+  "simulations": [
+    {
+      "layer": "tee-simulate",
+      "label": "baseline bundle guess then sanitize answer",
+      "sender": "playerD",
+      "err": null,
+      "unitsConsumed": 0,
+      "logs": [],
+      "returnData": null,
+      "innerInstructions": null,
+      "accounts": [],
+      "resultKeys": [
+        "accounts",
+        "err",
+        "fee",
+        "innerInstructions",
+        "loadedAccountsDataSize",
+        "loadedAddresses",
+        "logs",
+        "postBalances",
+        "postTokenBalances",
+        "preBalances",
+        "preTokenBalances",
+        "replacementBlockhash",
+        "returnData",
+        "unitsConsumed"
+      ],
+      "rawFile": "sim_baseline_bundle_guess_then_sanitize_answer.json",
+      "elapsedMs": 536
+    },
+    {
+      "layer": "tee-simulate",
+      "label": "baseline bundle guess then sanitize wrong-marker",
+      "sender": "playerD",
+      "err": {
+        "InstructionError": [
+          1,
+          {
+            "Custom": 6027
+          }
+        ]
+      },
+      "unitsConsumed": 0,
+      "logs": [],
+      "returnData": null,
+      "innerInstructions": null,
+      "accounts": [],
+      "resultKeys": [
+        "accounts",
+        "err",
+        "fee",
+        "innerInstructions",
+        "loadedAccountsDataSize",
+        "loadedAddresses",
+        "logs",
+        "postBalances",
+        "postTokenBalances",
+        "preBalances",
+        "preTokenBalances",
+        "replacementBlockhash",
+        "returnData",
+        "unitsConsumed"
+      ],
+      "rawFile": "sim_baseline_bundle_guess_then_sanitize_wrong_marker.json",
+      "elapsedMs": 486
+    },
+    {
+      "layer": "tee-simulate",
+      "label": "baseline bundle guess then sanitize first-byte-differs",
+      "sender": "playerD",
+      "err": {
+        "InstructionError": [
+          1,
+          {
+            "Custom": 6027
+          }
+        ]
+      },
+      "unitsConsumed": 0,
+      "logs": [],
+      "returnData": null,
+      "innerInstructions": null,
+      "accounts": [],
+      "resultKeys": [
+        "accounts",
+        "err",
+        "fee",
+        "innerInstructions",
+        "loadedAccountsDataSize",
+        "loadedAddresses",
+        "logs",
+        "postBalances",
+        "postTokenBalances",
+        "preBalances",
+        "preTokenBalances",
+        "replacementBlockhash",
+        "returnData",
+        "unitsConsumed"
+      ],
+      "rawFile": "sim_baseline_bundle_guess_then_sanitize_first_byte_differs.json",
+      "elapsedMs": 473
+    },
+    {
+      "layer": "tee-simulate",
+      "label": "baseline bundle guess then sanitize last-byte-differs",
+      "sender": "playerD",
+      "err": {
+        "InstructionError": [
+          1,
+          {
+            "Custom": 6027
+          }
+        ]
+      },
+      "unitsConsumed": 0,
+      "logs": [],
+      "returnData": null,
+      "innerInstructions": null,
+      "accounts": [],
+      "resultKeys": [
+        "accounts",
+        "err",
+        "fee",
+        "innerInstructions",
+        "loadedAccountsDataSize",
+        "loadedAddresses",
+        "logs",
+        "postBalances",
+        "postTokenBalances",
+        "preBalances",
+        "preTokenBalances",
+        "replacementBlockhash",
+        "returnData",
+        "unitsConsumed"
+      ],
+      "rawFile": "sim_baseline_bundle_guess_then_sanitize_last_byte_differs.json",
+      "elapsedMs": 467
+    },
+    {
+      "layer": "tee-simulate",
+      "label": "baseline bundle guess then sanitize every-byte-differs",
+      "sender": "playerD",
+      "err": {
+        "InstructionError": [
+          1,
+          {
+            "Custom": 6027
+          }
+        ]
+      },
+      "unitsConsumed": 0,
+      "logs": [],
+      "returnData": null,
+      "innerInstructions": null,
+      "accounts": [],
+      "resultKeys": [
+        "accounts",
+        "err",
+        "fee",
+        "innerInstructions",
+        "loadedAccountsDataSize",
+        "loadedAddresses",
+        "logs",
+        "postBalances",
+        "postTokenBalances",
+        "preBalances",
+        "preTokenBalances",
+        "replacementBlockhash",
+        "returnData",
+        "unitsConsumed"
+      ],
+      "rawFile": "sim_baseline_bundle_guess_then_sanitize_every_byte_differs.json",
+      "elapsedMs": 472
+    },
+    {
+      "layer": "tee-simulate",
+      "label": "baseline bundle guess then sanitize random",
+      "sender": "playerD",
+      "err": {
+        "InstructionError": [
+          1,
+          {
+            "Custom": 6027
+          }
+        ]
+      },
+      "unitsConsumed": 0,
+      "logs": [],
+      "returnData": null,
+      "innerInstructions": null,
+      "accounts": [],
+      "resultKeys": [
+        "accounts",
+        "err",
+        "fee",
+        "innerInstructions",
+        "loadedAccountsDataSize",
+        "loadedAddresses",
+        "logs",
+        "postBalances",
+        "postTokenBalances",
+        "preBalances",
+        "preTokenBalances",
+        "replacementBlockhash",
+        "returnData",
+        "unitsConsumed"
+      ],
+      "rawFile": "sim_baseline_bundle_guess_then_sanitize_random.json",
+      "elapsedMs": 479
+    },
+    {
+      "layer": "tee-simulate",
+      "label": "baseline sanitize then guess answer",
+      "sender": "playerD",
+      "err": {
+        "InstructionError": [
+          0,
+          {
+            "Custom": 6027
+          }
+        ]
+      },
+      "unitsConsumed": 0,
+      "logs": [],
+      "returnData": null,
+      "innerInstructions": null,
+      "accounts": [],
+      "resultKeys": [
+        "accounts",
+        "err",
+        "fee",
+        "innerInstructions",
+        "loadedAccountsDataSize",
+        "loadedAddresses",
+        "logs",
+        "postBalances",
+        "postTokenBalances",
+        "preBalances",
+        "preTokenBalances",
+        "replacementBlockhash",
+        "returnData",
+        "unitsConsumed"
+      ],
+      "rawFile": "sim_baseline_sanitize_then_guess_answer.json",
+      "elapsedMs": 470
+    },
+    {
+      "layer": "tee-simulate",
+      "label": "baseline sanitize then guess wrong-marker",
+      "sender": "playerD",
+      "err": {
+        "InstructionError": [
+          0,
+          {
+            "Custom": 6027
+          }
+        ]
+      },
+      "unitsConsumed": 0,
+      "logs": [],
+      "returnData": null,
+      "innerInstructions": null,
+      "accounts": [],
+      "resultKeys": [
+        "accounts",
+        "err",
+        "fee",
+        "innerInstructions",
+        "loadedAccountsDataSize",
+        "loadedAddresses",
+        "logs",
+        "postBalances",
+        "postTokenBalances",
+        "preBalances",
+        "preTokenBalances",
+        "replacementBlockhash",
+        "returnData",
+        "unitsConsumed"
+      ],
+      "rawFile": "sim_baseline_sanitize_then_guess_wrong_marker.json",
+      "elapsedMs": 476
+    },
+    {
+      "layer": "tee-simulate",
+      "label": "baseline sanitize then guess first-byte-differs",
+      "sender": "playerD",
+      "err": {
+        "InstructionError": [
+          0,
+          {
+            "Custom": 6027
+          }
+        ]
+      },
+      "unitsConsumed": 0,
+      "logs": [],
+      "returnData": null,
+      "innerInstructions": null,
+      "accounts": [],
+      "resultKeys": [
+        "accounts",
+        "err",
+        "fee",
+        "innerInstructions",
+        "loadedAccountsDataSize",
+        "loadedAddresses",
+        "logs",
+        "postBalances",
+        "postTokenBalances",
+        "preBalances",
+        "preTokenBalances",
+        "replacementBlockhash",
+        "returnData",
+        "unitsConsumed"
+      ],
+      "rawFile": "sim_baseline_sanitize_then_guess_first_byte_differs.json",
+      "elapsedMs": 476
+    },
+    {
+      "layer": "tee-simulate",
+      "label": "baseline sanitize then guess last-byte-differs",
+      "sender": "playerD",
+      "err": {
+        "InstructionError": [
+          0,
+          {
+            "Custom": 6027
+          }
+        ]
+      },
+      "unitsConsumed": 0,
+      "logs": [],
+      "returnData": null,
+      "innerInstructions": null,
+      "accounts": [],
+      "resultKeys": [
+        "accounts",
+        "err",
+        "fee",
+        "innerInstructions",
+        "loadedAccountsDataSize",
+        "loadedAddresses",
+        "logs",
+        "postBalances",
+        "postTokenBalances",
+        "preBalances",
+        "preTokenBalances",
+        "replacementBlockhash",
+        "returnData",
+        "unitsConsumed"
+      ],
+      "rawFile": "sim_baseline_sanitize_then_guess_last_byte_differs.json",
+      "elapsedMs": 481
+    },
+    {
+      "layer": "tee-simulate",
+      "label": "baseline sanitize then guess every-byte-differs",
+      "sender": "playerD",
+      "err": {
+        "InstructionError": [
+          0,
+          {
+            "Custom": 6027
+          }
+        ]
+      },
+      "unitsConsumed": 0,
+      "logs": [],
+      "returnData": null,
+      "innerInstructions": null,
+      "accounts": [],
+      "resultKeys": [
+        "accounts",
+        "err",
+        "fee",
+        "innerInstructions",
+        "loadedAccountsDataSize",
+        "loadedAddresses",
+        "logs",
+        "postBalances",
+        "postTokenBalances",
+        "preBalances",
+        "preTokenBalances",
+        "replacementBlockhash",
+        "returnData",
+        "unitsConsumed"
+      ],
+      "rawFile": "sim_baseline_sanitize_then_guess_every_byte_differs.json",
+      "elapsedMs": 475
+    },
+    {
+      "layer": "tee-simulate",
+      "label": "baseline sanitize then guess random",
+      "sender": "playerD",
+      "err": {
+        "InstructionError": [
+          0,
+          {
+            "Custom": 6027
+          }
+        ]
+      },
+      "unitsConsumed": 0,
+      "logs": [],
+      "returnData": null,
+      "innerInstructions": null,
+      "accounts": [],
+      "resultKeys": [
+        "accounts",
+        "err",
+        "fee",
+        "innerInstructions",
+        "loadedAccountsDataSize",
+        "loadedAddresses",
+        "logs",
+        "postBalances",
+        "postTokenBalances",
+        "preBalances",
+        "preTokenBalances",
+        "replacementBlockhash",
+        "returnData",
+        "unitsConsumed"
+      ],
+      "rawFile": "sim_baseline_sanitize_then_guess_random.json",
+      "elapsedMs": 470
+    },
+    {
+      "layer": "tee-simulate",
+      "label": "baseline two guesses answer",
+      "sender": "playerD",
+      "err": {
+        "InstructionError": [
+          1,
+          {
+            "Custom": 6026
+          }
+        ]
+      },
+      "unitsConsumed": 0,
+      "logs": [],
+      "returnData": null,
+      "innerInstructions": null,
+      "accounts": [],
+      "resultKeys": [
+        "accounts",
+        "err",
+        "fee",
+        "innerInstructions",
+        "loadedAccountsDataSize",
+        "loadedAddresses",
+        "logs",
+        "postBalances",
+        "postTokenBalances",
+        "preBalances",
+        "preTokenBalances",
+        "replacementBlockhash",
+        "returnData",
+        "unitsConsumed"
+      ],
+      "rawFile": "sim_baseline_two_guesses_answer.json",
+      "elapsedMs": 466
+    },
+    {
+      "layer": "tee-simulate",
+      "label": "baseline two guesses wrong-marker",
+      "sender": "playerD",
+      "err": {
+        "InstructionError": [
+          1,
+          {
+            "Custom": 6026
+          }
+        ]
+      },
+      "unitsConsumed": 0,
+      "logs": [],
+      "returnData": null,
+      "innerInstructions": null,
+      "accounts": [],
+      "resultKeys": [
+        "accounts",
+        "err",
+        "fee",
+        "innerInstructions",
+        "loadedAccountsDataSize",
+        "loadedAddresses",
+        "logs",
+        "postBalances",
+        "postTokenBalances",
+        "preBalances",
+        "preTokenBalances",
+        "replacementBlockhash",
+        "returnData",
+        "unitsConsumed"
+      ],
+      "rawFile": "sim_baseline_two_guesses_wrong_marker.json",
+      "elapsedMs": 467
+    },
+    {
+      "layer": "tee-simulate",
+      "label": "baseline two guesses first-byte-differs",
+      "sender": "playerD",
+      "err": {
+        "InstructionError": [
+          1,
+          {
+            "Custom": 6026
+          }
+        ]
+      },
+      "unitsConsumed": 0,
+      "logs": [],
+      "returnData": null,
+      "innerInstructions": null,
+      "accounts": [],
+      "resultKeys": [
+        "accounts",
+        "err",
+        "fee",
+        "innerInstructions",
+        "loadedAccountsDataSize",
+        "loadedAddresses",
+        "logs",
+        "postBalances",
+        "postTokenBalances",
+        "preBalances",
+        "preTokenBalances",
+        "replacementBlockhash",
+        "returnData",
+        "unitsConsumed"
+      ],
+      "rawFile": "sim_baseline_two_guesses_first_byte_differs.json",
+      "elapsedMs": 471
+    },
+    {
+      "layer": "tee-simulate",
+      "label": "baseline two guesses last-byte-differs",
+      "sender": "playerD",
+      "err": {
+        "InstructionError": [
+          1,
+          {
+            "Custom": 6026
+          }
+        ]
+      },
+      "unitsConsumed": 0,
+      "logs": [],
+      "returnData": null,
+      "innerInstructions": null,
+      "accounts": [],
+      "resultKeys": [
+        "accounts",
+        "err",
+        "fee",
+        "innerInstructions",
+        "loadedAccountsDataSize",
+        "loadedAddresses",
+        "logs",
+        "postBalances",
+        "postTokenBalances",
+        "preBalances",
+        "preTokenBalances",
+        "replacementBlockhash",
+        "returnData",
+        "unitsConsumed"
+      ],
+      "rawFile": "sim_baseline_two_guesses_last_byte_differs.json",
+      "elapsedMs": 474
+    },
+    {
+      "layer": "tee-simulate",
+      "label": "baseline two guesses every-byte-differs",
+      "sender": "playerD",
+      "err": {
+        "InstructionError": [
+          1,
+          {
+            "Custom": 6026
+          }
+        ]
+      },
+      "unitsConsumed": 0,
+      "logs": [],
+      "returnData": null,
+      "innerInstructions": null,
+      "accounts": [],
+      "resultKeys": [
+        "accounts",
+        "err",
+        "fee",
+        "innerInstructions",
+        "loadedAccountsDataSize",
+        "loadedAddresses",
+        "logs",
+        "postBalances",
+        "postTokenBalances",
+        "preBalances",
+        "preTokenBalances",
+        "replacementBlockhash",
+        "returnData",
+        "unitsConsumed"
+      ],
+      "rawFile": "sim_baseline_two_guesses_every_byte_differs.json",
+      "elapsedMs": 473
+    },
+    {
+      "layer": "tee-simulate",
+      "label": "baseline two guesses random",
+      "sender": "playerD",
+      "err": {
+        "InstructionError": [
+          1,
+          {
+            "Custom": 6026
+          }
+        ]
+      },
+      "unitsConsumed": 0,
+      "logs": [],
+      "returnData": null,
+      "innerInstructions": null,
+      "accounts": [],
+      "resultKeys": [
+        "accounts",
+        "err",
+        "fee",
+        "innerInstructions",
+        "loadedAccountsDataSize",
+        "loadedAddresses",
+        "logs",
+        "postBalances",
+        "postTokenBalances",
+        "preBalances",
+        "preTokenBalances",
+        "replacementBlockhash",
+        "returnData",
+        "unitsConsumed"
+      ],
+      "rawFile": "sim_baseline_two_guesses_random.json",
+      "elapsedMs": 471
+    },
+    {
+      "layer": "tee-simulate",
+      "label": "baseline lone guess answer",
+      "sender": "playerD",
+      "err": null,
+      "unitsConsumed": 0,
+      "logs": [],
+      "returnData": null,
+      "innerInstructions": null,
+      "accounts": [],
+      "resultKeys": [
+        "accounts",
+        "err",
+        "fee",
+        "innerInstructions",
+        "loadedAccountsDataSize",
+        "loadedAddresses",
+        "logs",
+        "postBalances",
+        "postTokenBalances",
+        "preBalances",
+        "preTokenBalances",
+        "replacementBlockhash",
+        "returnData",
+        "unitsConsumed"
+      ],
+      "rawFile": "sim_baseline_lone_guess_answer.json",
+      "elapsedMs": 473
+    },
+    {
+      "layer": "tee-simulate",
+      "label": "baseline lone guess wrong-marker",
+      "sender": "playerD",
+      "err": null,
+      "unitsConsumed": 0,
+      "logs": [],
+      "returnData": null,
+      "innerInstructions": null,
+      "accounts": [],
+      "resultKeys": [
+        "accounts",
+        "err",
+        "fee",
+        "innerInstructions",
+        "loadedAccountsDataSize",
+        "loadedAddresses",
+        "logs",
+        "postBalances",
+        "postTokenBalances",
+        "preBalances",
+        "preTokenBalances",
+        "replacementBlockhash",
+        "returnData",
+        "unitsConsumed"
+      ],
+      "rawFile": "sim_baseline_lone_guess_wrong_marker.json",
+      "elapsedMs": 469
+    },
+    {
+      "layer": "tee-simulate",
+      "label": "baseline lone guess first-byte-differs",
+      "sender": "playerD",
+      "err": null,
+      "unitsConsumed": 0,
+      "logs": [],
+      "returnData": null,
+      "innerInstructions": null,
+      "accounts": [],
+      "resultKeys": [
+        "accounts",
+        "err",
+        "fee",
+        "innerInstructions",
+        "loadedAccountsDataSize",
+        "loadedAddresses",
+        "logs",
+        "postBalances",
+        "postTokenBalances",
+        "preBalances",
+        "preTokenBalances",
+        "replacementBlockhash",
+        "returnData",
+        "unitsConsumed"
+      ],
+      "rawFile": "sim_baseline_lone_guess_first_byte_differs.json",
+      "elapsedMs": 472
+    },
+    {
+      "layer": "tee-simulate",
+      "label": "baseline lone guess last-byte-differs",
+      "sender": "playerD",
+      "err": null,
+      "unitsConsumed": 0,
+      "logs": [],
+      "returnData": null,
+      "innerInstructions": null,
+      "accounts": [],
+      "resultKeys": [
+        "accounts",
+        "err",
+        "fee",
+        "innerInstructions",
+        "loadedAccountsDataSize",
+        "loadedAddresses",
+        "logs",
+        "postBalances",
+        "postTokenBalances",
+        "preBalances",
+        "preTokenBalances",
+        "replacementBlockhash",
+        "returnData",
+        "unitsConsumed"
+      ],
+      "rawFile": "sim_baseline_lone_guess_last_byte_differs.json",
+      "elapsedMs": 468
+    },
+    {
+      "layer": "tee-simulate",
+      "label": "baseline lone guess every-byte-differs",
+      "sender": "playerD",
+      "err": null,
+      "unitsConsumed": 0,
+      "logs": [],
+      "returnData": null,
+      "innerInstructions": null,
+      "accounts": [],
+      "resultKeys": [
+        "accounts",
+        "err",
+        "fee",
+        "innerInstructions",
+        "loadedAccountsDataSize",
+        "loadedAddresses",
+        "logs",
+        "postBalances",
+        "postTokenBalances",
+        "preBalances",
+        "preTokenBalances",
+        "replacementBlockhash",
+        "returnData",
+        "unitsConsumed"
+      ],
+      "rawFile": "sim_baseline_lone_guess_every_byte_differs.json",
+      "elapsedMs": 470
+    },
+    {
+      "layer": "tee-simulate",
+      "label": "baseline lone guess random",
+      "sender": "playerD",
+      "err": null,
+      "unitsConsumed": 0,
+      "logs": [],
+      "returnData": null,
+      "innerInstructions": null,
+      "accounts": [],
+      "resultKeys": [
+        "accounts",
+        "err",
+        "fee",
+        "innerInstructions",
+        "loadedAccountsDataSize",
+        "loadedAddresses",
+        "logs",
+        "postBalances",
+        "postTokenBalances",
+        "preBalances",
+        "preTokenBalances",
+        "replacementBlockhash",
+        "returnData",
+        "unitsConsumed"
+      ],
+      "rawFile": "sim_baseline_lone_guess_random.json",
+      "elapsedMs": 464
+    },
+    {
+      "layer": "tee-simulate",
+      "label": "baseline CPI guess answer",
+      "sender": "playerD",
+      "rpcError": "\"Access denied\"",
+      "rawFile": "sim_baseline_cpi_guess_answer.json",
+      "elapsedMs": 529
+    },
+    {
+      "layer": "tee-simulate",
+      "label": "baseline CPI guess wrong-marker",
+      "sender": "playerD",
+      "rpcError": "\"Access denied\"",
+      "rawFile": "sim_baseline_cpi_guess_wrong_marker.json",
+      "elapsedMs": 467
+    },
+    {
+      "layer": "tee-simulate",
+      "label": "baseline CPI guess first-byte-differs",
+      "sender": "playerD",
+      "rpcError": "\"Access denied\"",
+      "rawFile": "sim_baseline_cpi_guess_first_byte_differs.json",
+      "elapsedMs": 467
+    },
+    {
+      "layer": "tee-simulate",
+      "label": "baseline CPI guess last-byte-differs",
+      "sender": "playerD",
+      "rpcError": "\"Access denied\"",
+      "rawFile": "sim_baseline_cpi_guess_last_byte_differs.json",
+      "elapsedMs": 470
+    },
+    {
+      "layer": "tee-simulate",
+      "label": "baseline CPI guess every-byte-differs",
+      "sender": "playerD",
+      "rpcError": "\"Access denied\"",
+      "rawFile": "sim_baseline_cpi_guess_every_byte_differs.json",
+      "elapsedMs": 476
+    },
+    {
+      "layer": "tee-simulate",
+      "label": "baseline CPI guess random",
+      "sender": "playerD",
+      "rpcError": "\"Access denied\"",
+      "rawFile": "sim_baseline_cpi_guess_random.json",
+      "elapsedMs": 472
+    },
+    {
+      "label": "baseline anon bundle answer",
+      "unsigned": true,
+      "token": false,
+      "err": null,
+      "unitsConsumed": 0,
+      "logs": [],
+      "returnData": null,
+      "innerInstructions": null,
+      "accounts": [],
+      "replacementBlockhash": true,
+      "resultKeys": [
+        "accounts",
+        "err",
+        "fee",
+        "innerInstructions",
+        "loadedAccountsDataSize",
+        "loadedAddresses",
+        "logs",
+        "postBalances",
+        "postTokenBalances",
+        "preBalances",
+        "preTokenBalances",
+        "replacementBlockhash",
+        "returnData",
+        "unitsConsumed"
+      ],
+      "elapsedMs": 270,
+      "rawFile": "anon_baseline_anon_bundle_answer.json"
+    },
+    {
+      "label": "baseline anon bundle wrong-marker",
+      "unsigned": true,
+      "token": false,
+      "err": {
+        "InstructionError": [
+          1,
+          {
+            "Custom": 6027
+          }
+        ]
+      },
+      "unitsConsumed": 0,
+      "logs": [],
+      "returnData": null,
+      "innerInstructions": null,
+      "accounts": [],
+      "replacementBlockhash": true,
+      "resultKeys": [
+        "accounts",
+        "err",
+        "fee",
+        "innerInstructions",
+        "loadedAccountsDataSize",
+        "loadedAddresses",
+        "logs",
+        "postBalances",
+        "postTokenBalances",
+        "preBalances",
+        "preTokenBalances",
+        "replacementBlockhash",
+        "returnData",
+        "unitsConsumed"
+      ],
+      "elapsedMs": 228,
+      "rawFile": "anon_baseline_anon_bundle_wrong_marker.json"
+    },
+    {
+      "label": "baseline anon bundle first-byte-differs",
+      "unsigned": true,
+      "token": false,
+      "err": {
+        "InstructionError": [
+          1,
+          {
+            "Custom": 6027
+          }
+        ]
+      },
+      "unitsConsumed": 0,
+      "logs": [],
+      "returnData": null,
+      "innerInstructions": null,
+      "accounts": [],
+      "replacementBlockhash": true,
+      "resultKeys": [
+        "accounts",
+        "err",
+        "fee",
+        "innerInstructions",
+        "loadedAccountsDataSize",
+        "loadedAddresses",
+        "logs",
+        "postBalances",
+        "postTokenBalances",
+        "preBalances",
+        "preTokenBalances",
+        "replacementBlockhash",
+        "returnData",
+        "unitsConsumed"
+      ],
+      "elapsedMs": 228,
+      "rawFile": "anon_baseline_anon_bundle_first_byte_differs.json"
+    },
+    {
+      "label": "baseline anon bundle last-byte-differs",
+      "unsigned": true,
+      "token": false,
+      "err": {
+        "InstructionError": [
+          1,
+          {
+            "Custom": 6027
+          }
+        ]
+      },
+      "unitsConsumed": 0,
+      "logs": [],
+      "returnData": null,
+      "innerInstructions": null,
+      "accounts": [],
+      "replacementBlockhash": true,
+      "resultKeys": [
+        "accounts",
+        "err",
+        "fee",
+        "innerInstructions",
+        "loadedAccountsDataSize",
+        "loadedAddresses",
+        "logs",
+        "postBalances",
+        "postTokenBalances",
+        "preBalances",
+        "preTokenBalances",
+        "replacementBlockhash",
+        "returnData",
+        "unitsConsumed"
+      ],
+      "elapsedMs": 227,
+      "rawFile": "anon_baseline_anon_bundle_last_byte_differs.json"
+    },
+    {
+      "label": "baseline anon bundle every-byte-differs",
+      "unsigned": true,
+      "token": false,
+      "err": {
+        "InstructionError": [
+          1,
+          {
+            "Custom": 6027
+          }
+        ]
+      },
+      "unitsConsumed": 0,
+      "logs": [],
+      "returnData": null,
+      "innerInstructions": null,
+      "accounts": [],
+      "replacementBlockhash": true,
+      "resultKeys": [
+        "accounts",
+        "err",
+        "fee",
+        "innerInstructions",
+        "loadedAccountsDataSize",
+        "loadedAddresses",
+        "logs",
+        "postBalances",
+        "postTokenBalances",
+        "preBalances",
+        "preTokenBalances",
+        "replacementBlockhash",
+        "returnData",
+        "unitsConsumed"
+      ],
+      "elapsedMs": 229,
+      "rawFile": "anon_baseline_anon_bundle_every_byte_differs.json"
+    },
+    {
+      "label": "baseline anon bundle random",
+      "unsigned": true,
+      "token": false,
+      "err": {
+        "InstructionError": [
+          1,
+          {
+            "Custom": 6027
+          }
+        ]
+      },
+      "unitsConsumed": 0,
+      "logs": [],
+      "returnData": null,
+      "innerInstructions": null,
+      "accounts": [],
+      "replacementBlockhash": true,
+      "resultKeys": [
+        "accounts",
+        "err",
+        "fee",
+        "innerInstructions",
+        "loadedAccountsDataSize",
+        "loadedAddresses",
+        "logs",
+        "postBalances",
+        "postTokenBalances",
+        "preBalances",
+        "preTokenBalances",
+        "replacementBlockhash",
+        "returnData",
+        "unitsConsumed"
+      ],
+      "elapsedMs": 229,
+      "rawFile": "anon_baseline_anon_bundle_random.json"
+    },
+    {
+      "layer": "tee-simulate",
+      "label": "unit limit 200000 wrong guess",
+      "sender": "playerD",
+      "err": null,
+      "unitsConsumed": 0,
+      "logs": [],
+      "returnData": null,
+      "innerInstructions": null,
+      "accounts": [],
+      "resultKeys": [
+        "accounts",
+        "err",
+        "fee",
+        "innerInstructions",
+        "loadedAccountsDataSize",
+        "loadedAddresses",
+        "logs",
+        "postBalances",
+        "postTokenBalances",
+        "preBalances",
+        "preTokenBalances",
+        "replacementBlockhash",
+        "returnData",
+        "unitsConsumed"
+      ],
+      "rawFile": "sim_unit_limit_200000_wrong_guess.json",
+      "elapsedMs": 471
+    },
+    {
+      "layer": "tee-simulate",
+      "label": "unit limit 100100 wrong guess",
+      "sender": "playerD",
+      "err": null,
+      "unitsConsumed": 0,
+      "logs": [],
+      "returnData": null,
+      "innerInstructions": null,
+      "accounts": [],
+      "resultKeys": [
+        "accounts",
+        "err",
+        "fee",
+        "innerInstructions",
+        "loadedAccountsDataSize",
+        "loadedAddresses",
+        "logs",
+        "postBalances",
+        "postTokenBalances",
+        "preBalances",
+        "preTokenBalances",
+        "replacementBlockhash",
+        "returnData",
+        "unitsConsumed"
+      ],
+      "rawFile": "sim_unit_limit_100100_wrong_guess.json",
+      "elapsedMs": 468
+    },
+    {
+      "layer": "tee-simulate",
+      "label": "unit limit 50150 wrong guess",
+      "sender": "playerD",
+      "err": null,
+      "unitsConsumed": 0,
+      "logs": [],
+      "returnData": null,
+      "innerInstructions": null,
+      "accounts": [],
+      "resultKeys": [
+        "accounts",
+        "err",
+        "fee",
+        "innerInstructions",
+        "loadedAccountsDataSize",
+        "loadedAddresses",
+        "logs",
+        "postBalances",
+        "postTokenBalances",
+        "preBalances",
+        "preTokenBalances",
+        "replacementBlockhash",
+        "returnData",
+        "unitsConsumed"
+      ],
+      "rawFile": "sim_unit_limit_50150_wrong_guess.json",
+      "elapsedMs": 494
+    },
+    {
+      "layer": "tee-simulate",
+      "label": "unit limit 25175 wrong guess",
+      "sender": "playerD",
+      "err": null,
+      "unitsConsumed": 0,
+      "logs": [],
+      "returnData": null,
+      "innerInstructions": null,
+      "accounts": [],
+      "resultKeys": [
+        "accounts",
+        "err",
+        "fee",
+        "innerInstructions",
+        "loadedAccountsDataSize",
+        "loadedAddresses",
+        "logs",
+        "postBalances",
+        "postTokenBalances",
+        "preBalances",
+        "preTokenBalances",
+        "replacementBlockhash",
+        "returnData",
+        "unitsConsumed"
+      ],
+      "rawFile": "sim_unit_limit_25175_wrong_guess.json",
+      "elapsedMs": 467
+    },
+    {
+      "layer": "tee-simulate",
+      "label": "unit limit 12687 wrong guess",
+      "sender": "playerD",
+      "err": null,
+      "unitsConsumed": 0,
+      "logs": [],
+      "returnData": null,
+      "innerInstructions": null,
+      "accounts": [],
+      "resultKeys": [
+        "accounts",
+        "err",
+        "fee",
+        "innerInstructions",
+        "loadedAccountsDataSize",
+        "loadedAddresses",
+        "logs",
+        "postBalances",
+        "postTokenBalances",
+        "preBalances",
+        "preTokenBalances",
+        "replacementBlockhash",
+        "returnData",
+        "unitsConsumed"
+      ],
+      "rawFile": "sim_unit_limit_12687_wrong_guess.json",
+      "elapsedMs": 474
+    },
+    {
+      "layer": "tee-simulate",
+      "label": "unit limit 6443 wrong guess",
+      "sender": "playerD",
+      "err": {
+        "InstructionError": [
+          1,
+          "ComputationalBudgetExceeded"
+        ]
+      },
+      "unitsConsumed": 0,
+      "logs": [],
+      "returnData": null,
+      "innerInstructions": null,
+      "accounts": [],
+      "resultKeys": [
+        "accounts",
+        "err",
+        "fee",
+        "innerInstructions",
+        "loadedAccountsDataSize",
+        "loadedAddresses",
+        "logs",
+        "postBalances",
+        "postTokenBalances",
+        "preBalances",
+        "preTokenBalances",
+        "replacementBlockhash",
+        "returnData",
+        "unitsConsumed"
+      ],
+      "rawFile": "sim_unit_limit_6443_wrong_guess.json",
+      "elapsedMs": 469
+    },
+    {
+      "layer": "tee-simulate",
+      "label": "unit limit 9565 wrong guess",
+      "sender": "playerD",
+      "err": {
+        "InstructionError": [
+          1,
+          "ProgramFailedToComplete"
+        ]
+      },
+      "unitsConsumed": 0,
+      "logs": [],
+      "returnData": null,
+      "innerInstructions": null,
+      "accounts": [],
+      "resultKeys": [
+        "accounts",
+        "err",
+        "fee",
+        "innerInstructions",
+        "loadedAccountsDataSize",
+        "loadedAddresses",
+        "logs",
+        "postBalances",
+        "postTokenBalances",
+        "preBalances",
+        "preTokenBalances",
+        "replacementBlockhash",
+        "returnData",
+        "unitsConsumed"
+      ],
+      "rawFile": "sim_unit_limit_9565_wrong_guess.json",
+      "elapsedMs": 470
+    },
+    {
+      "layer": "tee-simulate",
+      "label": "unit limit 11126 wrong guess",
+      "sender": "playerD",
+      "err": null,
+      "unitsConsumed": 0,
+      "logs": [],
+      "returnData": null,
+      "innerInstructions": null,
+      "accounts": [],
+      "resultKeys": [
+        "accounts",
+        "err",
+        "fee",
+        "innerInstructions",
+        "loadedAccountsDataSize",
+        "loadedAddresses",
+        "logs",
+        "postBalances",
+        "postTokenBalances",
+        "preBalances",
+        "preTokenBalances",
+        "replacementBlockhash",
+        "returnData",
+        "unitsConsumed"
+      ],
+      "rawFile": "sim_unit_limit_11126_wrong_guess.json",
+      "elapsedMs": 472
+    },
+    {
+      "layer": "tee-simulate",
+      "label": "unit limit 10346 wrong guess",
+      "sender": "playerD",
+      "err": {
+        "InstructionError": [
+          1,
+          "ProgramFailedToComplete"
+        ]
+      },
+      "unitsConsumed": 0,
+      "logs": [],
+      "returnData": null,
+      "innerInstructions": null,
+      "accounts": [],
+      "resultKeys": [
+        "accounts",
+        "err",
+        "fee",
+        "innerInstructions",
+        "loadedAccountsDataSize",
+        "loadedAddresses",
+        "logs",
+        "postBalances",
+        "postTokenBalances",
+        "preBalances",
+        "preTokenBalances",
+        "replacementBlockhash",
+        "returnData",
+        "unitsConsumed"
+      ],
+      "rawFile": "sim_unit_limit_10346_wrong_guess.json",
+      "elapsedMs": 473
+    },
+    {
+      "layer": "tee-simulate",
+      "label": "unit limit 10736 wrong guess",
+      "sender": "playerD",
+      "err": null,
+      "unitsConsumed": 0,
+      "logs": [],
+      "returnData": null,
+      "innerInstructions": null,
+      "accounts": [],
+      "resultKeys": [
+        "accounts",
+        "err",
+        "fee",
+        "innerInstructions",
+        "loadedAccountsDataSize",
+        "loadedAddresses",
+        "logs",
+        "postBalances",
+        "postTokenBalances",
+        "preBalances",
+        "preTokenBalances",
+        "replacementBlockhash",
+        "returnData",
+        "unitsConsumed"
+      ],
+      "rawFile": "sim_unit_limit_10736_wrong_guess.json",
+      "elapsedMs": 469
+    },
+    {
+      "layer": "tee-simulate",
+      "label": "unit limit 10541 wrong guess",
+      "sender": "playerD",
+      "err": null,
+      "unitsConsumed": 0,
+      "logs": [],
+      "returnData": null,
+      "innerInstructions": null,
+      "accounts": [],
+      "resultKeys": [
+        "accounts",
+        "err",
+        "fee",
+        "innerInstructions",
+        "loadedAccountsDataSize",
+        "loadedAddresses",
+        "logs",
+        "postBalances",
+        "postTokenBalances",
+        "preBalances",
+        "preTokenBalances",
+        "replacementBlockhash",
+        "returnData",
+        "unitsConsumed"
+      ],
+      "rawFile": "sim_unit_limit_10541_wrong_guess.json",
+      "elapsedMs": 498
+    },
+    {
+      "layer": "tee-simulate",
+      "label": "unit limit 10444 wrong guess",
+      "sender": "playerD",
+      "err": null,
+      "unitsConsumed": 0,
+      "logs": [],
+      "returnData": null,
+      "innerInstructions": null,
+      "accounts": [],
+      "resultKeys": [
+        "accounts",
+        "err",
+        "fee",
+        "innerInstructions",
+        "loadedAccountsDataSize",
+        "loadedAddresses",
+        "logs",
+        "postBalances",
+        "postTokenBalances",
+        "preBalances",
+        "preTokenBalances",
+        "replacementBlockhash",
+        "returnData",
+        "unitsConsumed"
+      ],
+      "rawFile": "sim_unit_limit_10444_wrong_guess.json",
+      "elapsedMs": 474
+    },
+    {
+      "layer": "tee-simulate",
+      "label": "unit limit 10395 wrong guess",
+      "sender": "playerD",
+      "err": {
+        "InstructionError": [
+          1,
+          "ProgramFailedToComplete"
+        ]
+      },
+      "unitsConsumed": 0,
+      "logs": [],
+      "returnData": null,
+      "innerInstructions": null,
+      "accounts": [],
+      "resultKeys": [
+        "accounts",
+        "err",
+        "fee",
+        "innerInstructions",
+        "loadedAccountsDataSize",
+        "loadedAddresses",
+        "logs",
+        "postBalances",
+        "postTokenBalances",
+        "preBalances",
+        "preTokenBalances",
+        "replacementBlockhash",
+        "returnData",
+        "unitsConsumed"
+      ],
+      "rawFile": "sim_unit_limit_10395_wrong_guess.json",
+      "elapsedMs": 484
+    },
+    {
+      "layer": "tee-simulate",
+      "label": "unit limit 10420 wrong guess",
+      "sender": "playerD",
+      "err": {
+        "InstructionError": [
+          1,
+          "ProgramFailedToComplete"
+        ]
+      },
+      "unitsConsumed": 0,
+      "logs": [],
+      "returnData": null,
+      "innerInstructions": null,
+      "accounts": [],
+      "resultKeys": [
+        "accounts",
+        "err",
+        "fee",
+        "innerInstructions",
+        "loadedAccountsDataSize",
+        "loadedAddresses",
+        "logs",
+        "postBalances",
+        "postTokenBalances",
+        "preBalances",
+        "preTokenBalances",
+        "replacementBlockhash",
+        "returnData",
+        "unitsConsumed"
+      ],
+      "rawFile": "sim_unit_limit_10420_wrong_guess.json",
+      "elapsedMs": 468
+    },
+    {
+      "layer": "tee-simulate",
+      "label": "unit limit 10432 wrong guess",
+      "sender": "playerD",
+      "err": null,
+      "unitsConsumed": 0,
+      "logs": [],
+      "returnData": null,
+      "innerInstructions": null,
+      "accounts": [],
+      "resultKeys": [
+        "accounts",
+        "err",
+        "fee",
+        "innerInstructions",
+        "loadedAccountsDataSize",
+        "loadedAddresses",
+        "logs",
+        "postBalances",
+        "postTokenBalances",
+        "preBalances",
+        "preTokenBalances",
+        "replacementBlockhash",
+        "returnData",
+        "unitsConsumed"
+      ],
+      "rawFile": "sim_unit_limit_10432_wrong_guess.json",
+      "elapsedMs": 467
+    },
+    {
+      "layer": "tee-simulate",
+      "label": "unit limit 10426 wrong guess",
+      "sender": "playerD",
+      "err": null,
+      "unitsConsumed": 0,
+      "logs": [],
+      "returnData": null,
+      "innerInstructions": null,
+      "accounts": [],
+      "resultKeys": [
+        "accounts",
+        "err",
+        "fee",
+        "innerInstructions",
+        "loadedAccountsDataSize",
+        "loadedAddresses",
+        "logs",
+        "postBalances",
+        "postTokenBalances",
+        "preBalances",
+        "preTokenBalances",
+        "replacementBlockhash",
+        "returnData",
+        "unitsConsumed"
+      ],
+      "rawFile": "sim_unit_limit_10426_wrong_guess.json",
+      "elapsedMs": 471
+    },
+    {
+      "layer": "tee-simulate",
+      "label": "unit limit 10423 wrong guess",
+      "sender": "playerD",
+      "err": {
+        "InstructionError": [
+          1,
+          "ProgramFailedToComplete"
+        ]
+      },
+      "unitsConsumed": 0,
+      "logs": [],
+      "returnData": null,
+      "innerInstructions": null,
+      "accounts": [],
+      "resultKeys": [
+        "accounts",
+        "err",
+        "fee",
+        "innerInstructions",
+        "loadedAccountsDataSize",
+        "loadedAddresses",
+        "logs",
+        "postBalances",
+        "postTokenBalances",
+        "preBalances",
+        "preTokenBalances",
+        "replacementBlockhash",
+        "returnData",
+        "unitsConsumed"
+      ],
+      "rawFile": "sim_unit_limit_10423_wrong_guess.json",
+      "elapsedMs": 469
+    },
+    {
+      "layer": "tee-simulate",
+      "label": "unit limit 10425 wrong guess",
+      "sender": "playerD",
+      "err": {
+        "InstructionError": [
+          1,
+          "ProgramFailedToComplete"
+        ]
+      },
+      "unitsConsumed": 0,
+      "logs": [],
+      "returnData": null,
+      "innerInstructions": null,
+      "accounts": [],
+      "resultKeys": [
+        "accounts",
+        "err",
+        "fee",
+        "innerInstructions",
+        "loadedAccountsDataSize",
+        "loadedAddresses",
+        "logs",
+        "postBalances",
+        "postTokenBalances",
+        "preBalances",
+        "preTokenBalances",
+        "replacementBlockhash",
+        "returnData",
+        "unitsConsumed"
+      ],
+      "rawFile": "sim_unit_limit_10425_wrong_guess.json",
+      "elapsedMs": 471
+    },
+    {
+      "layer": "tee-simulate",
+      "label": "baseline unit limit 10426 answer",
+      "sender": "playerD",
+      "err": {
+        "InstructionError": [
+          1,
+          "ProgramFailedToComplete"
+        ]
+      },
+      "unitsConsumed": 0,
+      "logs": [],
+      "returnData": null,
+      "innerInstructions": null,
+      "accounts": [],
+      "resultKeys": [
+        "accounts",
+        "err",
+        "fee",
+        "innerInstructions",
+        "loadedAccountsDataSize",
+        "loadedAddresses",
+        "logs",
+        "postBalances",
+        "postTokenBalances",
+        "preBalances",
+        "preTokenBalances",
+        "replacementBlockhash",
+        "returnData",
+        "unitsConsumed"
+      ],
+      "rawFile": "sim_baseline_unit_limit_10426_answer.json",
+      "elapsedMs": 471
+    },
+    {
+      "layer": "tee-simulate",
+      "label": "baseline unit limit 10426 wrong-marker",
+      "sender": "playerD",
+      "err": null,
+      "unitsConsumed": 0,
+      "logs": [],
+      "returnData": null,
+      "innerInstructions": null,
+      "accounts": [],
+      "resultKeys": [
+        "accounts",
+        "err",
+        "fee",
+        "innerInstructions",
+        "loadedAccountsDataSize",
+        "loadedAddresses",
+        "logs",
+        "postBalances",
+        "postTokenBalances",
+        "preBalances",
+        "preTokenBalances",
+        "replacementBlockhash",
+        "returnData",
+        "unitsConsumed"
+      ],
+      "rawFile": "sim_baseline_unit_limit_10426_wrong_marker.json",
+      "elapsedMs": 469
+    },
+    {
+      "layer": "tee-simulate",
+      "label": "baseline unit limit 10426 first-byte-differs",
+      "sender": "playerD",
+      "err": null,
+      "unitsConsumed": 0,
+      "logs": [],
+      "returnData": null,
+      "innerInstructions": null,
+      "accounts": [],
+      "resultKeys": [
+        "accounts",
+        "err",
+        "fee",
+        "innerInstructions",
+        "loadedAccountsDataSize",
+        "loadedAddresses",
+        "logs",
+        "postBalances",
+        "postTokenBalances",
+        "preBalances",
+        "preTokenBalances",
+        "replacementBlockhash",
+        "returnData",
+        "unitsConsumed"
+      ],
+      "rawFile": "sim_baseline_unit_limit_10426_first_byte_differs.json",
+      "elapsedMs": 476
+    },
+    {
+      "layer": "tee-simulate",
+      "label": "baseline unit limit 10426 last-byte-differs",
+      "sender": "playerD",
+      "err": null,
+      "unitsConsumed": 0,
+      "logs": [],
+      "returnData": null,
+      "innerInstructions": null,
+      "accounts": [],
+      "resultKeys": [
+        "accounts",
+        "err",
+        "fee",
+        "innerInstructions",
+        "loadedAccountsDataSize",
+        "loadedAddresses",
+        "logs",
+        "postBalances",
+        "postTokenBalances",
+        "preBalances",
+        "preTokenBalances",
+        "replacementBlockhash",
+        "returnData",
+        "unitsConsumed"
+      ],
+      "rawFile": "sim_baseline_unit_limit_10426_last_byte_differs.json",
+      "elapsedMs": 480
+    },
+    {
+      "layer": "tee-simulate",
+      "label": "baseline unit limit 10426 every-byte-differs",
+      "sender": "playerD",
+      "err": null,
+      "unitsConsumed": 0,
+      "logs": [],
+      "returnData": null,
+      "innerInstructions": null,
+      "accounts": [],
+      "resultKeys": [
+        "accounts",
+        "err",
+        "fee",
+        "innerInstructions",
+        "loadedAccountsDataSize",
+        "loadedAddresses",
+        "logs",
+        "postBalances",
+        "postTokenBalances",
+        "preBalances",
+        "preTokenBalances",
+        "replacementBlockhash",
+        "returnData",
+        "unitsConsumed"
+      ],
+      "rawFile": "sim_baseline_unit_limit_10426_every_byte_differs.json",
+      "elapsedMs": 469
+    },
+    {
+      "layer": "tee-simulate",
+      "label": "baseline unit limit 10426 random",
+      "sender": "playerD",
+      "err": null,
+      "unitsConsumed": 0,
+      "logs": [],
+      "returnData": null,
+      "innerInstructions": null,
+      "accounts": [],
+      "resultKeys": [
+        "accounts",
+        "err",
+        "fee",
+        "innerInstructions",
+        "loadedAccountsDataSize",
+        "loadedAddresses",
+        "logs",
+        "postBalances",
+        "postTokenBalances",
+        "preBalances",
+        "preTokenBalances",
+        "replacementBlockhash",
+        "returnData",
+        "unitsConsumed"
+      ],
+      "rawFile": "sim_baseline_unit_limit_10426_random.json",
+      "elapsedMs": 473
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "blockTime": 1797910192,
+  "meta": {
+    "computeUnitsConsumed": 6928,
+    "costUnits": 8341,
+    "err": {
+      "InstructionError": [
+        1,
+        {
+          "Custom": 3007
+        }
+      ]
+    },
+    "fee": 5000,
+    "innerInstructions": [],
+    "loadedAddresses": {
+      "readonly": [],
+      "writable": []
+    },
+    "logMessages": [
+      "Program ComputeBudget111111111111111111111111111111 invoke [1]",
+      "Program ComputeBudget111111111111111111111111111111 success",
+      "Program Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2 invoke [1]",
+      "Program log: Instruction: Finalize",
+      "Program log: AnchorError caused by account: session. Error Code: AccountOwnedByWrongProgram. Error Number: 3007. Error Message: The given account is owned by a different program than expected.",
+      "Program log: Left:",
+      "Program log: DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh",
+      "Program log: Right:",
+      "Program log: Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2",
+      "Program Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2 consumed 6778 of 1399850 compute units",
+      "Program Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2 failed: custom program error: 0xbbf"
+    ],
+    "postBalances": [
+      5995000,
+      955325,
+      1,
+      422300,
+      1948221
+    ],
+    "postTokenBalances": [],
+    "preBalances": [
+      6000000,
+      955325,
+      1,
+      422300,
+      1948221
+    ],
+    "preTokenBalances": [],
+    "rewards": [],
+    "status": {
+      "Err": {
+        "InstructionError": [
+          1,
+          {
+            "Custom": 3007
+          }
+        ]
+      }
+    }
+  },
+  "slot": 535728605,
+  "transaction": {
+    "message": {
+      "accountKeys": [
+        "9Jxbz2cEyD33zQvCgsB46TNN2qBxieUBTYqqDfk9Hbxp",
+        "6XqZzwJg7DjZ1N3CGJXE8JdzJM1R5EvsZ48FxfUYECsp",
+        "ComputeBudget111111111111111111111111111111",
+        "Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2",
+        "GdTCJptK2YiDo3th2rxRLRp6STL1fdUiDwDCMXjUHYNM"
+      ],
+      "header": {
+        "numReadonlySignedAccounts": 0,
+        "numReadonlyUnsignedAccounts": 3,
+        "numRequiredSignatures": 1
+      },
+      "instructions": [
+        {
+          "accounts": [],
+          "data": "K1FDJ7",
+          "programIdIndex": 2,
+          "stackHeight": 1
+        },
+        {
+          "accounts": [
+            0,
+            1,
+            4
+          ],
+          "data": "N9SwvhQTmPS1fQwR8AZmJ7",
+          "programIdIndex": 3,
+          "stackHeight": 1
+        }
+      ],
+      "recentBlockhash": "vhjUjuzgEMSPsHMc78qu7b6zzooKoJdUNRQ1Go1Dzpy"
+    },
+    "signatures": [
+      "CDrEuLnPKxjVCddthXLUhHptJuwtFMDgbJ3JZfaq1tJbDUCFAa4hFVUbcSNoDRdgxzWFAvJRRPTgQw4AuEeTwLV"
+    ]
+  },
+  "transactionIndex": 4,
+  "version": "legacy"
+}

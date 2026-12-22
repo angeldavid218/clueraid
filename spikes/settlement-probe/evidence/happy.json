@@ -1,0 +1,202 @@
+{
+  "startedAt": "2026-12-19T03:30:00.137Z",
+  "steps": [
+    {
+      "label": "init 7",
+      "ok": true,
+      "signature": "nwm5Yo6KH2AbPSvrTudKoZB9ugGGtVhcfE554NABiUX2i9RRgqYC8Ce3kCKKMzzXY5ZTSWvmRYxGPohEmTghXsC"
+    },
+    {
+      "label": "delegate 7",
+      "ok": true,
+      "signature": "4EpaXmxcMvmk5KM8ZXpkV2cX2usW4pT5dZcKRnUagJK6Bc6d8yZm8fT3T92sAH7UxG7sW7PrpkkfRvPRQM3wSXHe"
+    },
+    {
+      "label": "permission 7",
+      "ok": true,
+      "signature": "5ms1jRLowUJN274sjUvtkwPGzDdDsuwrDCtCMhV3bfg8zgTz8ihVmqqbK5MothnNJF9GeCqHTfrAi81w5jBdvzpL"
+    },
+    {
+      "label": "seal 7",
+      "ok": true,
+      "signature": "2yDfYcKq3vXztBnmn5E6ipu7XwQvqppYuH5DDwdgjDJmwu3LX3cRDvD9dYkwjkqzu9wZRmaic6of4YbSsmyHHF82"
+    },
+    {
+      "label": "wrong 7",
+      "ok": true,
+      "signature": "67LN8fqkhkTX514wHD7sLkcejKCK9xykBCTCpJJkvMqvKsGHoG1u9JTeCrqisptwBF2sE7Fgt6pK5nBnLF7sQZmL"
+    },
+    {
+      "label": "right 7",
+      "ok": true,
+      "signature": "4RPxR14WmJw429WmwNoLEMJYu93eiCxojW7CjM8cLYPLu2xDS5Cs45vwTPnVKx9YGRevpB75TMEUg31joAAzCV57"
+    },
+    {
+      "label": "sanitize 7",
+      "ok": true,
+      "signature": "3AABo4VrhCKxPha48CxzHffFGUBq3Dd5RBBhfKdRPKtVjqqRL4msSYhM4cpPT2P7Z4y3VjQqppCVLX6PbBfpDP9G"
+    },
+    {
+      "label": "undelegate 7",
+      "ok": true,
+      "signature": "5HTb79TkzoUo8gEJUPghrweE87NWaNDZrfjPDN399NHF586uu9WssjuQqmryW7pXNUxwXegt7F38FLzcPzyicdWe"
+    },
+    {
+      "label": "forged winner",
+      "ok": false,
+      "message": "Simulation failed. \nMessage: Transaction simulation failed: Error processing Instruction 1: custom program error: 0x1779. \nLogs: \n[\n  \"Program ComputeBudget111111111111111111111111111111 invoke [1]\",\n  \"Program ComputeBudget111111111111111111111111111111 success\",\n  \"Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC invoke [1]\",\n  \"Program log: Instruction: Claim\",\n  \"Program log: AnchorError thrown in programs/settlement-probe/src/lib.rs:226. Error Code: BadWinner. Error Number: 6009. Error Message: bad winner.\",\n  \"Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC consumed 14551 of 799850 compute units\",\n  \"Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC failed: custom program e"
+    },
+    {
+      "label": "refund settled",
+      "ok": false,
+      "message": "Simulation failed. \nMessage: Transaction simulation failed: Error processing Instruction 1: custom program error: 0x177a. \nLogs: \n[\n  \"Program ComputeBudget111111111111111111111111111111 invoke [1]\",\n  \"Program ComputeBudget111111111111111111111111111111 success\",\n  \"Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC invoke [1]\",\n  \"Program log: Instruction: Refund\",\n  \"Program log: AnchorError thrown in programs/settlement-probe/src/lib.rs:250. Error Code: NotRefundable. Error Number: 6010. Error Message: not refundable.\",\n  \"Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC consumed 14537 of 799850 compute units\",\n  \"Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC failed: custom "
+    },
+    {
+      "label": "claim and refund same tx",
+      "ok": false,
+      "message": "Simulation failed. \nMessage: Transaction simulation failed: Error processing Instruction 2: custom program error: 0x177a. \nLogs: \n[\n  \"Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]\",\n  \"Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 76 of 785727 compute units\",\n  \"Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success\",\n  \"Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC consumed 15565 of 799850 compute units\",\n  \"Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC success\",\n  \"Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC invoke [1]\",\n  \"Program log: Instruction: Refund\",\n  \"Program log: AnchorError thrown in programs/settlement-probe/src/lib."
+    },
+    {
+      "label": "valid claim",
+      "ok": true,
+      "signature": "Mp9sj9C7C7RMRU1vhZV4MffXv86qS93NVwAGSeXWQrfynUyJYRzpDcWjprBtSFoR2MbDSEnYCzFcupEFunJCtku"
+    },
+    {
+      "label": "claim twice",
+      "ok": false,
+      "message": "Simulation failed. \nMessage: Transaction simulation failed: Error processing Instruction 1: custom program error: 0x1778. \nLogs: \n[\n  \"Program ComputeBudget111111111111111111111111111111 invoke [1]\",\n  \"Program ComputeBudget111111111111111111111111111111 success\",\n  \"Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC invoke [1]\",\n  \"Program log: Instruction: Claim\",\n  \"Program log: AnchorError thrown in programs/settlement-probe/src/lib.rs:225. Error Code: NotSettled. Error Number: 6008. Error Message: not settled.\",\n  \"Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC consumed 14551 of 799850 compute units\",\n  \"Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC failed: custom program"
+    },
+    {
+      "label": "refund after claim",
+      "ok": false,
+      "message": "Simulation failed. \nMessage: Transaction simulation failed: Error processing Instruction 1: custom program error: 0x177a. \nLogs: \n[\n  \"Program ComputeBudget111111111111111111111111111111 invoke [1]\",\n  \"Program ComputeBudget111111111111111111111111111111 success\",\n  \"Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC invoke [1]\",\n  \"Program log: Instruction: Refund\",\n  \"Program log: AnchorError thrown in programs/settlement-probe/src/lib.rs:250. Error Code: NotRefundable. Error Number: 6010. Error Message: not refundable.\",\n  \"Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC consumed 14537 of 799850 compute units\",\n  \"Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC failed: custom "
+    }
+  ],
+  "account": {
+    "owner": "5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC",
+    "status": 1,
+    "winner": "EJUB1wQQJLF9bL1mGRrTFc4EvVNdDNGLSDsXFTy89Fr",
+    "answer": false,
+    "wrong": false
+  },
+  "sigs": [
+    {
+      "signature": "5hSzeQ9mFvrBKKzZUaHAje5JEEXmEvj9DXrsx4pWMTU2RfJWojYtDHg9DwesvhzTtW6jmnhbGRCSRoEvNxGyp9Qw",
+      "l1err": null,
+      "found": true,
+      "err": null,
+      "hits": [],
+      "version": 1,
+      "logs": [
+        "Program DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh invoke [1]",
+        "Program DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh consumed 1349 of 241000 compute units",
+        "Program DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh success",
+        "Program DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh invoke [1]",
+        "Program 11111111111111111111111111111111 invoke [2]",
+        "Program 11111111111111111111111111111111 success",
+        "Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC invoke [2]",
+        "Program log: Instruction: ProcessUndelegation",
+        "Program 11111111111111111111111111111111 invoke [3]",
+        "Program 11111111111111111111111111111111 success",
+        "Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC consumed 9643 of 216213 compute units",
+        "Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC success",
+        "Program 11111111111111111111111111111111 invoke [2]",
+        "Program 11111111111111111111111111111111 success",
+        "Program DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh consumed 35278 of 239651 compute units",
+        "Program DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh success",
+        "Program noopb9bkMVfRPU8AsbpTUg8AQkHtKwMYZiFUjNRtMmV invoke [1]",
+        "Program noopb9bkMVfRPU8AsbpTUg8AQkHtKwMYZiFUjNRtMmV consumed 97 of 204373 compute units",
+        "Program noopb9bkMVfRPU8AsbpTUg8AQkHtKwMYZiFUjNRtMmV success"
+      ]
+    },
+    {
+      "signature": "4EpaXmxcMvmk5KM8ZXpkV2cX2usW4pT5dZcKRnUagJK6Bc6d8yZm8fT3T92sAH7UxG7sW7PrpkkfRvPRQM3wSXHe",
+      "l1err": null,
+      "found": true,
+      "err": null,
+      "hits": [],
+      "version": "legacy",
+      "logs": [
+        "Program ComputeBudget111111111111111111111111111111 invoke [1]",
+        "Program ComputeBudget111111111111111111111111111111 success",
+        "Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC invoke [1]",
+        "Program log: Instruction: Delegate",
+        "Program 11111111111111111111111111111111 invoke [2]",
+        "Program 11111111111111111111111111111111 success",
+        "Program 11111111111111111111111111111111 invoke [2]",
+        "Program 11111111111111111111111111111111 success",
+        "Program DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh invoke [2]",
+        "Program 11111111111111111111111111111111 invoke [3]",
+        "Program 11111111111111111111111111111111 success",
+        "Program 11111111111111111111111111111111 invoke [3]",
+        "Program 11111111111111111111111111111111 success",
+        "Program DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh consumed 13044 of 780046 compute units",
+        "Program DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh success",
+        "Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC consumed 33485 of 799850 compute units",
+        "Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC success"
+      ]
+    },
+    {
+      "signature": "nwm5Yo6KH2AbPSvrTudKoZB9ugGGtVhcfE554NABiUX2i9RRgqYC8Ce3kCKKMzzXY5ZTSWvmRYxGPohEmTghXsC",
+      "l1err": null,
+      "found": true,
+      "err": null,
+      "hits": [],
+      "version": "legacy",
+      "logs": [
+        "Program ComputeBudget111111111111111111111111111111 invoke [1]",
+        "Program ComputeBudget111111111111111111111111111111 success",
+        "Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC invoke [1]",
+        "Program log: Instruction: Initialize",
+        "Program 11111111111111111111111111111111 invoke [2]",
+        "Program 11111111111111111111111111111111 success",
+        "Program 11111111111111111111111111111111 invoke [2]",
+        "Program 11111111111111111111111111111111 success",
+        "Program 11111111111111111111111111111111 invoke [2]",
+        "Program 11111111111111111111111111111111 success",
+        "Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC consumed 16480 of 799850 compute units",
+        "Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC success"
+      ]
+    }
+  ],
+  "guessOnDevnet": {
+    "wrong": false,
+    "right": false
+  },
+  "attacks": {
+    "forged": {
+      "label": "forged winner",
+      "ok": false,
+      "message": "Simulation failed. \nMessage: Transaction simulation failed: Error processing Instruction 1: custom program error: 0x1779. \nLogs: \n[\n  \"Program ComputeBudget111111111111111111111111111111 invoke [1]\",\n  \"Program ComputeBudget111111111111111111111111111111 success\",\n  \"Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC invoke [1]\",\n  \"Program log: Instruction: Claim\",\n  \"Program log: AnchorError thrown in programs/settlement-probe/src/lib.rs:226. Error Code: BadWinner. Error Number: 6009. Error Message: bad winner.\",\n  \"Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC consumed 14551 of 799850 compute units\",\n  \"Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC failed: custom program e"
+    },
+    "earlyRefund": {
+      "label": "refund settled",
+      "ok": false,
+      "message": "Simulation failed. \nMessage: Transaction simulation failed: Error processing Instruction 1: custom program error: 0x177a. \nLogs: \n[\n  \"Program ComputeBudget111111111111111111111111111111 invoke [1]\",\n  \"Program ComputeBudget111111111111111111111111111111 success\",\n  \"Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC invoke [1]\",\n  \"Program log: Instruction: Refund\",\n  \"Program log: AnchorError thrown in programs/settlement-probe/src/lib.rs:250. Error Code: NotRefundable. Error Number: 6010. Error Message: not refundable.\",\n  \"Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC consumed 14537 of 799850 compute units\",\n  \"Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC failed: custom "
+    },
+    "both": {
+      "label": "claim and refund same tx",
+      "ok": false,
+      "message": "Simulation failed. \nMessage: Transaction simulation failed: Error processing Instruction 2: custom program error: 0x177a. \nLogs: \n[\n  \"Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]\",\n  \"Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 76 of 785727 compute units\",\n  \"Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success\",\n  \"Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC consumed 15565 of 799850 compute units\",\n  \"Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC success\",\n  \"Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC invoke [1]\",\n  \"Program log: Instruction: Refund\",\n  \"Program log: AnchorError thrown in programs/settlement-probe/src/lib."
+    },
+    "claim": {
+      "ok": true,
+      "signature": "Mp9sj9C7C7RMRU1vhZV4MffXv86qS93NVwAGSeXWQrfynUyJYRzpDcWjprBtSFoR2MbDSEnYCzFcupEFunJCtku"
+    },
+    "twice": {
+      "label": "claim twice",
+      "ok": false,
+      "message": "Simulation failed. \nMessage: Transaction simulation failed: Error processing Instruction 1: custom program error: 0x1778. \nLogs: \n[\n  \"Program ComputeBudget111111111111111111111111111111 invoke [1]\",\n  \"Program ComputeBudget111111111111111111111111111111 success\",\n  \"Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC invoke [1]\",\n  \"Program log: Instruction: Claim\",\n  \"Program log: AnchorError thrown in programs/settlement-probe/src/lib.rs:225. Error Code: NotSettled. Error Number: 6008. Error Message: not settled.\",\n  \"Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC consumed 14551 of 799850 compute units\",\n  \"Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC failed: custom program"
+    },
+    "refundAfter": {
+      "label": "refund after claim",
+      "ok": false,
+      "message": "Simulation failed. \nMessage: Transaction simulation failed: Error processing Instruction 1: custom program error: 0x177a. \nLogs: \n[\n  \"Program ComputeBudget111111111111111111111111111111 invoke [1]\",\n  \"Program ComputeBudget111111111111111111111111111111 success\",\n  \"Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC invoke [1]\",\n  \"Program log: Instruction: Refund\",\n  \"Program log: AnchorError thrown in programs/settlement-probe/src/lib.rs:250. Error Code: NotRefundable. Error Number: 6010. Error Message: not refundable.\",\n  \"Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC consumed 14537 of 799850 compute units\",\n  \"Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC failed: custom "
+    }
+  },
+  "balances": {
+    "vault": "0",
+    "winner": "1000"
+  },
+  "vaultOwner": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
+}

@@ -1,0 +1,23 @@
+[package]
+name = "settlement-probe"
+version = "0.1.0"
+description = "Isolated sanitized-commit and L1 settlement probe. Not the ClueRaid program."
+edition = "2021"
+
+[lib]
+crate-type = ["cdylib", "lib"]
+name = "settlement_probe"
+
+[features]
+default = []
+cpi = ["no-entrypoint"]
+no-entrypoint = []
+no-idl = []
+no-log-ix-name = []
+idl-build = ["anchor-lang/idl-build", "anchor-spl/idl-build"]
+anchor-debug = []
+
+[dependencies]
+anchor-lang = "1.2.2"
+anchor-spl = "1.2.2"
+ephemeral-rollups-sdk = { version = "=0.20.1", features = ["anchor", "access-control"] }

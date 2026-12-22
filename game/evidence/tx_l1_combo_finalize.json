@@ -1,0 +1,83 @@
+{
+  "blockTime": 1797910647,
+  "meta": {
+    "computeUnitsConsumed": 12754,
+    "costUnits": 14167,
+    "err": null,
+    "fee": 5000,
+    "innerInstructions": [],
+    "loadedAddresses": {
+      "readonly": [],
+      "writable": []
+    },
+    "logMessages": [
+      "Program ComputeBudget111111111111111111111111111111 invoke [1]",
+      "Program ComputeBudget111111111111111111111111111111 success",
+      "Program Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2 invoke [1]",
+      "Program log: Instruction: Finalize",
+      "Program Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2 consumed 12604 of 1399850 compute units",
+      "Program Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2 success"
+    ],
+    "postBalances": [
+      5940000,
+      947600,
+      1,
+      422300,
+      1944125
+    ],
+    "postTokenBalances": [],
+    "preBalances": [
+      5945000,
+      947600,
+      1,
+      422300,
+      1944125
+    ],
+    "preTokenBalances": [],
+    "rewards": [],
+    "status": {
+      "Ok": null
+    }
+  },
+  "slot": 535730504,
+  "transaction": {
+    "message": {
+      "accountKeys": [
+        "9Jxbz2cEyD33zQvCgsB46TNN2qBxieUBTYqqDfk9Hbxp",
+        "DH99aS2KVagsvzdW8ABo5rz8vP9DxWUhGLRebRM97V45",
+        "ComputeBudget111111111111111111111111111111",
+        "Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2",
+        "H8iTdUSyZKjoiagWaLoR6ZWkYtbM9bXVM4eu3uS2hbmT"
+      ],
+      "header": {
+        "numReadonlySignedAccounts": 0,
+        "numReadonlyUnsignedAccounts": 3,
+        "numRequiredSignatures": 1
+      },
+      "instructions": [
+        {
+          "accounts": [],
+          "data": "K1FDJ7",
+          "programIdIndex": 2,
+          "stackHeight": 1
+        },
+        {
+          "accounts": [
+            0,
+            1,
+            4
+          ],
+          "data": "N9SwvhQTmPS7ep2jmKZXvf",
+          "programIdIndex": 3,
+          "stackHeight": 1
+        }
+      ],
+      "recentBlockhash": "5z7VhQdGyM5mPucYaxS5evWSNpfEJCEBnhVhfMTVA7EX"
+    },
+    "signatures": [
+      "5UGvnWqW8k79gqsnEavJQ4wALQqc2AHaEEK16EbUXudx2M1B1Bfy5CMMQpsNewMJSTudXehEHdHHXZrCfyqodqk7"
+    ]
+  },
+  "transactionIndex": 10,
+  "version": "legacy"
+}

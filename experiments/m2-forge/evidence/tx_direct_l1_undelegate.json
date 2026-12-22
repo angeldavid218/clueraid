@@ -1,0 +1,131 @@
+{
+  "blockTime": 1797888124,
+  "meta": {
+    "computeUnitsConsumed": 16817,
+    "costUnits": 19800,
+    "err": {
+      "InstructionError": [
+        1,
+        "InvalidAccountOwner"
+      ]
+    },
+    "fee": 5000,
+    "innerInstructions": [],
+    "loadedAddresses": {
+      "readonly": [],
+      "writable": []
+    },
+    "logMessages": [
+      "Program ComputeBudget111111111111111111111111111111 invoke [1]",
+      "Program ComputeBudget111111111111111111111111111111 success",
+      "Program DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh invoke [1]",
+      "Program log: Invalid account owner for validator fees vault:",
+      "Program log: 7eG7iyWBirQmLqkEC6gSRgvpX1BkJxpEto1YK2tGTmJo",
+      "Program log: 11111111111111111111111111111111",
+      "Program log: DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh",
+      "Program log: fast_process_instruction: Error: InvalidAccountOwner",
+      "Program DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh consumed 16667 of 1399850 compute units",
+      "Program DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh failed: Invalid account owner"
+    ],
+    "postBalances": [
+      923542148,
+      1419840,
+      1944125,
+      0,
+      67424905443,
+      0,
+      1559040,
+      1,
+      1,
+      0,
+      0,
+      1141440,
+      422300
+    ],
+    "postTokenBalances": [],
+    "preBalances": [
+      923547148,
+      1419840,
+      1944125,
+      0,
+      67424905443,
+      0,
+      1559040,
+      1,
+      1,
+      0,
+      0,
+      1141440,
+      422300
+    ],
+    "preTokenBalances": [],
+    "rewards": [],
+    "status": {
+      "Err": {
+        "InstructionError": [
+          1,
+          "InvalidAccountOwner"
+        ]
+      }
+    }
+  },
+  "slot": 535636427,
+  "transaction": {
+    "message": {
+      "header": {
+        "numReadonlySignedAccounts": 0,
+        "numReadonlyUnsignedAccounts": 6,
+        "numRequiredSignatures": 1
+      },
+      "accountKeys": [
+        "FrD3NjeseBMDGET5UsKFMmL3MpSvrxJfwpqDxg5NzNdv",
+        "5v831oabTfwhqx8L6VsnBxcHZf9197kDP8ud84zAVm4B",
+        "5Yot7JqtZSg832n4zrPVsjRQ3pkY8mk6LJDzZJLH9Sbv",
+        "7eG7iyWBirQmLqkEC6gSRgvpX1BkJxpEto1YK2tGTmJo",
+        "7JrkjmZPprHwtuvtuGTXp9hwfGYFAQLnLeFM52kqAgXg",
+        "FYe7CGP2dS6GvbNMzfdQB6Ln7ka9ZbpMQDMb8AStYt99",
+        "Hkoth8ZBPfBhhmLsHRwPfBmpV76SZBP1V5xCHSVdorqp",
+        "11111111111111111111111111111111",
+        "ComputeBudget111111111111111111111111111111",
+        "D2enjZkUpwbWQhnbAFwhV5ATTNnaBfecpu4nT9aaG4to",
+        "Db7bfYwBxyXEpKGXf5L4hcEMTUmNzkwaUrecSn8Df1LX",
+        "DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh",
+        "GQkqkJcNqLsLBBDSUXVwTpzHQPxMhtmUNNBRuP9tCbUT"
+      ],
+      "recentBlockhash": "GuYsAUKRbJe1Bkt9XySojikXVpn8kgubh9UHCaEPxXmP",
+      "instructions": [
+        {
+          "accounts": [],
+          "data": "K1FDJ7",
+          "programIdIndex": 8,
+          "stackHeight": 1
+        },
+        {
+          "accounts": [
+            0,
+            2,
+            12,
+            5,
+            9,
+            10,
+            6,
+            1,
+            0,
+            4,
+            3,
+            7
+          ],
+          "data": "W723RTUpoZ",
+          "programIdIndex": 11,
+          "stackHeight": 1
+        }
+      ],
+      "indexToProgramIds": {}
+    },
+    "signatures": [
+      "5wugN8obKQMJb5JwgXC1akDHgB6Gy8DHKJyT8pbjkzfWLUFfWykvK4iPcgK3bDNraKFNyMuxJNpwr6VBMVcnWAjF"
+    ]
+  },
+  "transactionIndex": 4,
+  "version": "legacy"
+}

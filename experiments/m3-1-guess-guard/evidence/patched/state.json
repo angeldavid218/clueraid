@@ -1,0 +1,30 @@
+{
+  "markers": {
+    "answer": "385f32aed1660423c81070a6c1a2b572564ec531cb19eeaad2fbefca1e231ad5",
+    "wrong": "e1cdce5c63563d9d8e36ea88fb5bc0afefa6902d8b406bc5e6d0d536fae370c2",
+    "decoy": "0c838551b6ff90384d32eb88042c5dbdd54bfcf28fa86d857af5e845de6a4b94"
+  },
+  "minted": true,
+  "challengeId": "1797905658681",
+  "expiresAt": "1797909258",
+  "sessionBump": 254,
+  "addresses": {
+    "mint": "4757kFgxDzdGeErZfNnU3zsGe51FtUkumf9uM5hoKBnV",
+    "creatorAta": "GVEuC5DQBD4SJ3BiDSDHb9Fxf5KyfmR23d4Aj5LKnHWg",
+    "challenge": "39PdK3YfazyU7Sers3FZLmYGX76GDQdCbHAXCg7peYsM",
+    "session": "78qb5UEibxi67afg2knBCh4hCMTNoQd4qwpNpbQg3DEi",
+    "vaultAuthority": "8Cx48HCAhfhCXuVBUFZ58628cmP6edep4v3Pjox83ueW",
+    "vault": "9dNtte48UWZtNrHPvjmjCjV6cC3XFffcYKREwnsdAERs",
+    "permission": "DLvg5EhSFEvCRNwTUx7hHEt6W5Z3R69TesF5BSRoo2sa"
+  },
+  "signatures": {
+    "init": "23D25gQ4tMtyjnTRJ3u8PQTqMA64SWJjPC7UagSuaKkx3jQA3Eso6DhNEWwgXFMhVDBhEtmMQoVtST2VWCxGUe16",
+    "seal": "3zCGMUETNWqzxPgMjEpXT6BDdaQfFBzgJsjFDZDCQp84LDvcXheuGajikaC47DfTyhEZ8CvCFQ4eJBztu2ZLvo4h",
+    "wrongGuess": "YvnhUMnVqa9jeambqmemH4RcEuZvSNYEoYykGUsKt1vn16o4NKqSU1sJQdPR4ggWpdmZs3D9Cue2SG6gpVFr8bF",
+    "rightGuess": "2WpdEpBfx1zZs6Y2c2Hmzqty7nLLC1XXZpS4d7JbKyCsj9p5i2iQJ4m5QvjSCxzyvE96M9gSAPZidAhvWxBo5a2m",
+    "lateGuess": "4L5PaLHS2YF3RozTJwvtguZNL2NHRbEt15BEc5bcBx4ezGjtpdgfygK2nGB5TfWVnaLiEWJwGQCVrjzz5sGDxZne",
+    "sanitize": "3EMi7D8QiRfyGiMs1PQoUHhcrDtNw6YM3dHmpBxDbFHbRJtGMQYUgEaPYkXGekA2QdoTm1LLSWSSyDytBXBrMkmH",
+    "undelegateNeverSent": "3GnsQTT1c6WZkALFtoUdY5thcfmNhfC8WMReiP4MEQ6W3Hews2RMBMAVzmCxm99KCCcLKkyTRpMgfVBedsgY4qTc",
+    "undelegate": "Hn2vUrsHT2EeTwuC2DahbJpWWgm5WiEDj1sdiQP2D9DkRk12gcDoJbnRorZqLHZWzvqxFu1mj48bPfWPfwdrQjX"
+  }
+}

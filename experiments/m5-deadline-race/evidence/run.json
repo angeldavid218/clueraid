@@ -1,0 +1,2076 @@
+{
+  "fixture": "L1 state-machine validation only. Sessions were never delegated and never held by a TEE.",
+  "programId": "HFDCAw9X4o8tGP4BMffXTwzW4fjP9Xvv6hCJBGwyTtP1",
+  "phases": {
+    "done": {
+      "finishedAt": "2026-12-22T02:37:23.522Z"
+    }
+  },
+  "steps": [
+    {
+      "label": "fund winner",
+      "signature": "3xnuRgBTs3TFJc8wqhEtyURAeW8Ljq6bjSr2SpCe52sj8yjFoRygjvCDejcwUscSxWzyaaKhBcEEY9TRbTMEfK8q",
+      "slot": 535714070,
+      "ok": true,
+      "err": null,
+      "errorCode": null,
+      "errorNumber": null,
+      "file": "tx_fund_winner.json"
+    },
+    {
+      "label": "fund stranger",
+      "signature": "2ZmgGCzPwLQiKLbUFCd8T2rrUhCyKPhyhJJb1zS2myB7Gva75h2CJS2hJighYW6MwvugeYBoxQwe8sNMaY3cEvXP",
+      "slot": 535714075,
+      "ok": true,
+      "err": null,
+      "errorCode": null,
+      "errorNumber": null,
+      "file": "tx_fund_stranger.json"
+    },
+    {
+      "label": "prepare A",
+      "signature": "3PYUEtmqPpPfEhS59xYmUQLMg6wULuRdKTkbFSTc8Vkuk8ajtL13osCH6YHWCv9NzKbFWmnnz7ZV1f7TpCJuMhAe",
+      "slot": 535714096,
+      "ok": true,
+      "err": null,
+      "errorCode": null,
+      "errorNumber": null,
+      "file": "tx_prepare_a.json"
+    },
+    {
+      "label": "prepare B",
+      "signature": "2dcfiMCz4crVHr6RXcAcBHfx15Ap9E82BoMZ8pNh89t4wH6xqrzh39Wz5otfB1HVxXAK8o2rDcfiF6W8QBpbM8Zd",
+      "slot": 535714117,
+      "ok": true,
+      "err": null,
+      "errorCode": null,
+      "errorNumber": null,
+      "file": "tx_prepare_b.json"
+    },
+    {
+      "label": "prepare C1",
+      "signature": "4FhbpoavonVQHBnPHJkR4TrBdnewhywyUzfPC3kYjkzGXuT5hx5F1CxHVCpaYZMkrTX3Vfh7Nty7iiDE3bZPGkN4",
+      "slot": 535714122,
+      "ok": true,
+      "err": null,
+      "errorCode": null,
+      "errorNumber": null,
+      "file": "tx_prepare_c1.json"
+    },
+    {
+      "label": "prepare C2",
+      "signature": "2qNCfiRXTiivjTrXVQZoiFF9bkYTPCZ7pVVAyRyStG4NxG1DZScnEWgsqV8w3VFFwkjjpoSqjNTKVNBQKoTobpR5",
+      "slot": 535714126,
+      "ok": true,
+      "err": null,
+      "errorCode": null,
+      "errorNumber": null,
+      "file": "tx_prepare_c2.json"
+    },
+    {
+      "label": "prepare C3",
+      "signature": "514jd1pi3xiYRJhtSb2ooZ9XmxFxK1ZztxjeYLe8L65SzQsoEvVmyrgQfBnBodEicCayicXNnTeefiTMtsmkb1Vq",
+      "slot": 535714130,
+      "ok": true,
+      "err": null,
+      "errorCode": null,
+      "errorNumber": null,
+      "file": "tx_prepare_c3.json"
+    },
+    {
+      "label": "prepare C4",
+      "signature": "2FP2gZuYvBUnXF4jaGAW4Fpv5hxqonRfd2wXuDKqaqmwJuXva1kDTRkpUHU4xFGVQiL5PDaN4kKTunf9NexDLkhE",
+      "slot": 535714135,
+      "ok": true,
+      "err": null,
+      "errorCode": null,
+      "errorNumber": null,
+      "file": "tx_prepare_c4.json"
+    },
+    {
+      "label": "prepare D",
+      "signature": "FbqyzfgKBnq7pDa2X4Hey8LnBSTJRH5c4wQs7kVMfeioBwmu8xFTiMVhRV9nAKuQjfyjR2hDFM7J14MhmzAe4tM",
+      "slot": 535714145,
+      "ok": true,
+      "err": null,
+      "errorCode": null,
+      "errorNumber": null,
+      "file": "tx_prepare_d.json"
+    },
+    {
+      "label": "prepare E",
+      "signature": "5BMXAmidPrKwq8abShm5sdr8UnsEtsvHmEHFhK77zJam4scVn52uFnLnnuRVavD4XU52rP1qaeJ6eTcCAZdyvEVR",
+      "slot": 535714149,
+      "ok": true,
+      "err": null,
+      "errorCode": null,
+      "errorNumber": null,
+      "file": "tx_prepare_e.json"
+    },
+    {
+      "label": "prepare F",
+      "signature": "i91sqZjf2p6VM9VMhZYZooASygkHGZugzKyrQK5dMpqTU5XaWKbz3z8DTL5mWGvgzTwxoDHLmrKwJsadiKadPMz",
+      "slot": 535714156,
+      "ok": true,
+      "err": null,
+      "errorCode": null,
+      "errorNumber": null,
+      "file": "tx_prepare_f.json"
+    },
+    {
+      "label": "install returned session A",
+      "signature": "4gJPDTJ4dHCseK9NsJyW3Mqy7weA92vm4EL1Db8cnCr8m3r5jwsLFnhPRTsoys88EhGowN2M4xsUmQkQeUhDXzBN",
+      "slot": 535714164,
+      "ok": true,
+      "err": null,
+      "errorCode": null,
+      "errorNumber": null,
+      "file": "tx_install_returned_session_a.json"
+    },
+    {
+      "label": "install returned session B",
+      "signature": "7ij1rL3b7LYBFpbyCHznDZLoDP3pSxPdgwi4GeXpGMacUcUAPDh4FEx8t55NKz4gyB8wZKp15z2EERPHb8sK9YJ",
+      "slot": 535714175,
+      "ok": true,
+      "err": null,
+      "errorCode": null,
+      "errorNumber": null,
+      "file": "tx_install_returned_session_b.json"
+    },
+    {
+      "label": "install returned session C1",
+      "signature": "3pYtLRXJEi1H9sQPiDDtYLnhYNyDV3nhuqFPxSx7padSYzPiNvpknFpBVsSuosEMWpmqC9A7jd7nZMgCcrbHqQFd",
+      "slot": 535714182,
+      "ok": true,
+      "err": null,
+      "errorCode": null,
+      "errorNumber": null,
+      "file": "tx_install_returned_session_c1.json"
+    },
+    {
+      "label": "install returned session C2",
+      "signature": "2q9PxGdfwPaMf1srhbYxXFJ8ENa4ffKqP7Cei8hmEteCD2enEvN4LnJrhuVc7rgNH34KtL8reYduSWLfJHd6wYU",
+      "slot": 535714192,
+      "ok": true,
+      "err": null,
+      "errorCode": null,
+      "errorNumber": null,
+      "file": "tx_install_returned_session_c2.json"
+    },
+    {
+      "label": "install returned session C3",
+      "signature": "5PTH8YT1hKHXtgVyDEsJkiydyb5S5sGVnCfy8FLP5XmWuwm2SFsowPMoUjxtAMj7uw5mRtWqQ8T9SrSDzi6wm8uf",
+      "slot": 535714200,
+      "ok": true,
+      "err": null,
+      "errorCode": null,
+      "errorNumber": null,
+      "file": "tx_install_returned_session_c3.json"
+    },
+    {
+      "label": "install returned session C4",
+      "signature": "5KVTZbudP22VY55oMd3Lr8osjhShFLg5mwK7dKAWKYhiCDUsjbnxb2vFszkdYogXnVrpX9w2KhF33jyxnB3tmWGy",
+      "slot": 535714212,
+      "ok": true,
+      "err": null,
+      "errorCode": null,
+      "errorNumber": null,
+      "file": "tx_install_returned_session_c4.json"
+    },
+    {
+      "label": "install returned session D",
+      "signature": "36GJcpaMAah25fi6FdK9KgMWxWrHHnHE6y4LuWLpYVWJtmRsdVi9QUZFEEuWb76jfkmoqQpDYu6qjNnwUQpTAP2F",
+      "slot": 535714223,
+      "ok": true,
+      "err": null,
+      "errorCode": null,
+      "errorNumber": null,
+      "file": "tx_install_returned_session_d.json"
+    },
+    {
+      "label": "install returned session F",
+      "signature": "2hvjCnkwo8PKPFgKaZ7SRoP3qHQXqmNA2CoDzBLYLSBfwvmi7bR95BRhz6pt6aw9251HLjob7Nr1hctFrUY2wCQi",
+      "slot": 535714227,
+      "ok": true,
+      "err": null,
+      "errorCode": null,
+      "errorNumber": null,
+      "file": "tx_install_returned_session_f.json",
+      "note": "Landed before the client recorded it. The client then hit HTTP 429 and exited. Recorded on resume from getSignaturesForAddress."
+    },
+    {
+      "label": "refund A before deadline",
+      "signature": "FmfPrEsLyCRUdyNYsGQ1j3ZeZrwGutmy3AYaPppjwcLx6bwdBCNNXEWNKBDoKDKXseanxbYqV5xedV98b7vuTrJ",
+      "slot": 535714448,
+      "ok": false,
+      "err": {
+        "InstructionError": [
+          1,
+          {
+            "Custom": 6006
+          }
+        ]
+      },
+      "errorCode": "Program log: AnchorError thrown in programs/m5-deadline-race/src/lib.rs:159. Error Code: NotExpired. Error Number: 6006. Error Message: deadline has not passed.",
+      "errorNumber": 6006,
+      "file": "tx_refund_a_before_deadline.json"
+    },
+    {
+      "label": "A finalize",
+      "signature": "gJ8WTU7R5wMSGrSCnoBPc6dnZtWwuaikf2Zz3AKWFcS7TFCrrNLkgQtTizTpoWQ2XzQvyim1e1YtQyy8H5Nf4V4",
+      "slot": 535714491,
+      "ok": true,
+      "err": null,
+      "errorCode": null,
+      "errorNumber": null,
+      "file": "tx_a_finalize.json"
+    },
+    {
+      "label": "A refund after finalize",
+      "signature": "2CESBKXo6cd96iMfbK1omDu7jzeUFRyTYUaXec1VZjjGarJPvgcggZR9x5sY28B6B73jycGgtomZfAgC2jfeaCnQ",
+      "slot": 535714531,
+      "ok": false,
+      "err": {
+        "InstructionError": [
+          1,
+          {
+            "Custom": 6004
+          }
+        ]
+      },
+      "errorCode": "Program log: AnchorError thrown in programs/m5-deadline-race/src/lib.rs:157. Error Code: NotActive. Error Number: 6004. Error Message: challenge is not active.",
+      "errorNumber": 6004,
+      "file": "tx_a_refund_after_finalize.json"
+    },
+    {
+      "label": "A creator tries to claim",
+      "signature": "NNN2QK8PKsrGaTyL6Mv3fZJFiMD7W8G2jca8CWkaP8d8sZx1qM7DaDHehgY7LW72GvCjT3CHZfNqL9w2oKmAtBr",
+      "slot": 535714535,
+      "ok": false,
+      "err": {
+        "InstructionError": [
+          1,
+          {
+            "Custom": 6009
+          }
+        ]
+      },
+      "errorCode": "Program log: AnchorError caused by account: destination. Error Code: BadDestination. Error Number: 6009. Error Message: destination token account is not allowed.",
+      "errorNumber": 6009,
+      "file": "tx_a_creator_tries_to_claim.json"
+    },
+    {
+      "label": "A winner claims",
+      "signature": "2XXMWyGJWa8eg9Kq5YPEffaU7iCzGTKYkeCNSCftGsiyfS3dp2Mdbe6tX9vJZuRc7RmhKnUzb5x68EQkeML14yQL",
+      "slot": 535714543,
+      "ok": true,
+      "err": null,
+      "errorCode": null,
+      "errorNumber": null,
+      "file": "tx_a_winner_claims.json"
+    },
+    {
+      "label": "A winner claims again",
+      "signature": "4s5Esm6SKKENJhEoJc5DnnR61XxUERg55q5Yiv8XUxbFaX6eaS2TCBofHF1TKYn6PPoPKxVYZ6nhF5YCr4TbFiVY",
+      "slot": 535714584,
+      "ok": false,
+      "err": {
+        "InstructionError": [
+          1,
+          {
+            "Custom": 6005
+          }
+        ]
+      },
+      "errorCode": "Program log: AnchorError thrown in programs/m5-deadline-race/src/lib.rs:131. Error Code: NotSettled. Error Number: 6005. Error Message: challenge is not settled.",
+      "errorNumber": 6005,
+      "file": "tx_a_winner_claims_again.json"
+    },
+    {
+      "label": "A refund after claim",
+      "signature": "5WqdqULvfChGS416e1HutK8iu4TtcT7iVKC2zsXBokoWpHuWZNaVRdGhxgijGvBDdUjQKQmmRrJPUnLkAh2YnpFh",
+      "slot": 535714592,
+      "ok": false,
+      "err": {
+        "InstructionError": [
+          1,
+          {
+            "Custom": 6004
+          }
+        ]
+      },
+      "errorCode": "Program log: AnchorError thrown in programs/m5-deadline-race/src/lib.rs:157. Error Code: NotActive. Error Number: 6004. Error Message: challenge is not active.",
+      "errorNumber": 6004,
+      "file": "tx_a_refund_after_claim.json"
+    },
+    {
+      "label": "B refund",
+      "signature": "3PaMWo74Q2J8P2KiBpKkaCBmXHgw36X6ifm3XpUpCtVMDdc8UFzUoMjbtWH56EEKRPq5d5Pt1ELZc3JQmLHvSGc2",
+      "slot": 535714617,
+      "ok": true,
+      "err": null,
+      "errorCode": null,
+      "errorNumber": null,
+      "file": "tx_b_refund.json"
+    },
+    {
+      "label": "B finalize after refund",
+      "signature": "2VxKbapCzEWYYFvYVxNnRwJwFxtP5u4Fd7pdg1hVPo1eZHMfpJvL6XcQZhFscFTWUQgVjQUYp7ozHqMKeEdtkSs1",
+      "slot": 535714646,
+      "ok": false,
+      "err": {
+        "InstructionError": [
+          1,
+          {
+            "Custom": 6004
+          }
+        ]
+      },
+      "errorCode": "Program log: AnchorError thrown in programs/m5-deadline-race/src/lib.rs:107. Error Code: NotActive. Error Number: 6004. Error Message: challenge is not active.",
+      "errorNumber": 6004,
+      "file": "tx_b_finalize_after_refund.json"
+    },
+    {
+      "label": "B claim after refund",
+      "signature": "4yL82ewPehN2M9saEAM8WZPXKqXW8c5cRE5CyywW6okALkCk3SZt4NfVM1jewG3HKNG8pD9ApWv8hHPDMZLrB5ut",
+      "slot": 535714656,
+      "ok": false,
+      "err": {
+        "InstructionError": [
+          1,
+          {
+            "Custom": 6009
+          }
+        ]
+      },
+      "errorCode": "Program log: AnchorError caused by account: destination. Error Code: BadDestination. Error Number: 6009. Error Message: destination token account is not allowed.",
+      "errorNumber": 6009,
+      "file": "tx_b_claim_after_refund.json"
+    },
+    {
+      "label": "B refund again",
+      "signature": "RxMVUV86xbobXh3dmkM1jNgZuZFuviqZddm6A4TRvk3bMHZur7H2boEpkuEZqhu3LBXTWAuprzYojGbGZRcnpHT",
+      "slot": 535714664,
+      "ok": false,
+      "err": {
+        "InstructionError": [
+          1,
+          {
+            "Custom": 6004
+          }
+        ]
+      },
+      "errorCode": "Program log: AnchorError thrown in programs/m5-deadline-race/src/lib.rs:157. Error Code: NotActive. Error Number: 6004. Error Message: challenge is not active.",
+      "errorNumber": 6004,
+      "file": "tx_b_refund_again.json"
+    },
+    {
+      "label": "C1",
+      "race": true,
+      "signatures": [
+        "4bDziWXo2kmm1DUb7p9uqaRDZLxPyViHSKNhwWLfrCG1MLVb3v5DJHKBAXfmrUez7uH2ABaf7sqR5iRvA4GWMKNi",
+        "5W8d7JUnWNaV3N48KEEtE1RK569NVEGE5J1iNwf7Hp6QsWBSgZZ3wfKk3bi3798DPkVokxnnDDrXR1ScvyHUrc29"
+      ]
+    },
+    {
+      "label": "C2",
+      "race": true,
+      "signatures": [
+        "5YwhXPsXBqdh5MWp5uLBrk2ZPb3TxFVNrnNKx4k41w85WjbHnkK4rWGon42gLirz6RGL97nTCFJy5DXZB1SHxNyo",
+        "2MduaiX5qJF3FvY3r3dDg5HECkjyQbKkmhFtvU7kt6cmPq79TEWWzDkDL9y6PWTTfGiqgke5o58oE8ydwXDDS9rd"
+      ]
+    },
+    {
+      "label": "C3",
+      "race": true,
+      "signatures": [
+        "4rv9LVXepMwT45SgtpGvTrckp3REWNz6Ahk6DdGtprfZWPzvHbEatgwZct5ZM6BbnoFMrDnngQSuwYkipqUSbQRa",
+        "5zEFaq8duPhiSRduxXFYSPTZP4dQoXY3xgnwXCETXn2J7wnRvFR6hDHiPErB3SVcA7NdcsCoU8Cj3TiJFzFzXbv6"
+      ]
+    },
+    {
+      "label": "C4",
+      "race": true,
+      "signatures": [
+        "43Nnr9gJqskZjogUfCQ3nBCbqE8UM4SNqHzPHiVgeosuCHkJbYqRnSS9Xz2hBjFLxiQPgmDDGTGjqM5HKD5w9RaH",
+        "2TqQjd2ip8cRQQjJbDP8KQxveqKHGq2tysPjVJibQjtYjzUTV4MZUPiAmwbevaVN8nrsAbq57WvGZtqyqywB6Xxo"
+      ]
+    },
+    {
+      "label": "C1 claim after finalize won the race",
+      "signature": "3MsyNUMaTZUpuhZhbDe79YCcLMgZKsV354tyoPrZ6UbTdXQb54q1EMtn9Nir5Eb4iCT5vMxD9UnTVfUz7q7xW21t",
+      "slot": 535714888,
+      "ok": true,
+      "err": null,
+      "errorCode": null,
+      "errorNumber": null,
+      "file": "tx_c1_claim_after_finalize_won_the_race.json"
+    },
+    {
+      "label": "C3 claim after finalize won the race",
+      "signature": "4JTz1xKSBpgU2RopXyePKFG8ZDp9YwXwVL32BhGwnAQapgqL7ixHvTe4L5GCkvvMemj3AwPEae398TJWVFYZrLSm",
+      "slot": 535714894,
+      "ok": true,
+      "err": null,
+      "errorCode": null,
+      "errorNumber": null,
+      "file": "tx_c3_claim_after_finalize_won_the_race.json"
+    },
+    {
+      "label": "D finalize",
+      "signature": "3kpKXJGsT1uWNpwNz4XBcz725VGtVrSynsmTPg4hJEzocTcjeAzqeDaGPUGsF865PefhFSvnVkkwEsJ7J36ZfoLo",
+      "slot": 535714908,
+      "ok": true,
+      "err": null,
+      "errorCode": null,
+      "errorNumber": null,
+      "file": "tx_d_finalize.json"
+    },
+    {
+      "label": "D claim then refund in one transaction",
+      "signature": "4oAVBJeCDYnFr4KJpGFBXT9HdtATeVCME8uyVwmRKA9BFDJqYzhQTaKCq8ZNXe4WiyQjds81YrmMoHxoWgRJXcPd",
+      "slot": 535715220,
+      "ok": false,
+      "err": {
+        "InstructionError": [
+          2,
+          {
+            "Custom": 6004
+          }
+        ]
+      },
+      "errorCode": "Program log: AnchorError thrown in programs/m5-deadline-race/src/lib.rs:157. Error Code: NotActive. Error Number: 6004. Error Message: challenge is not active.",
+      "errorNumber": 6004,
+      "file": "tx_d_claim_then_refund_in_one_transaction.json"
+    },
+    {
+      "label": "D claim alone",
+      "signature": "45uogTsikWDShi2sZZUwhoQkRYhiEQy24Fx7DPxMbwKeNPTY3EzKALq45EWaf1NGGKex85ytGf6CPH4jiZ1mcp4C",
+      "slot": 535715224,
+      "ok": true,
+      "err": null,
+      "errorCode": null,
+      "errorNumber": null,
+      "file": "tx_d_claim_alone.json"
+    },
+    {
+      "label": "E refund before the session image is installed",
+      "signature": "iMpnZMLr6n9yotTGxaxQkAcoYCDPD92nFM9EvFQy9m9tAbBPTnq5bEpq13kguEL7sYLGiecDwoBhn6Uvk2M4aWx",
+      "slot": 535715287,
+      "ok": true,
+      "err": null,
+      "errorCode": null,
+      "errorNumber": null,
+      "file": "tx_e_refund_before_the_session_image_is_installed.json"
+    },
+    {
+      "label": "E install returned session after refund",
+      "signature": "y1pBythASckeZv31yMcLbpNpKSQMJ2U2mDddXEGP8NBg9pKJM2Nqs5YsocYubWLhjcWwywXMYjH5Ge8u23xDydj",
+      "slot": 535715300,
+      "ok": true,
+      "err": null,
+      "errorCode": null,
+      "errorNumber": null,
+      "file": "tx_e_install_returned_session_after_refund.json"
+    },
+    {
+      "label": "E finalize after late session return",
+      "signature": "jErHq9tpoGCGWDv2jNGJz1SCGeREFBRWburAwJBXVdEofUW52KkebvzdZVPNJSRGg3XNsXfvwabTH7ofjodzJKi",
+      "slot": 535715324,
+      "ok": false,
+      "err": {
+        "InstructionError": [
+          1,
+          {
+            "Custom": 6004
+          }
+        ]
+      },
+      "errorCode": "Program log: AnchorError thrown in programs/m5-deadline-race/src/lib.rs:107. Error Code: NotActive. Error Number: 6004. Error Message: challenge is not active.",
+      "errorNumber": 6004,
+      "file": "tx_e_finalize_after_late_session_return.json"
+    },
+    {
+      "label": "E claim after late session return",
+      "signature": "5DrpKR8yK6vf6FrNPbZ1PHsCpqX5c2tSpAxYpnAfTsQrsHzzxXzVU8xLk47VEABPGwHbq1RkysTTo3RmY1KgWkB3",
+      "slot": 535715334,
+      "ok": false,
+      "err": {
+        "InstructionError": [
+          1,
+          {
+            "Custom": 6009
+          }
+        ]
+      },
+      "errorCode": "Program log: AnchorError caused by account: destination. Error Code: BadDestination. Error Number: 6009. Error Message: destination token account is not allowed.",
+      "errorNumber": 6009,
+      "file": "tx_e_claim_after_late_session_return.json"
+    },
+    {
+      "label": "F finalize with challenge B session",
+      "signature": "2eJgfvNVMm1m1tSM6JpctdudvTPXopMSNT5hdd9oArMmdCHKnD2rgfW6B9uTvzCYp9aMXUE38GSE7tgXMJGFD4ri",
+      "slot": 535715396,
+      "ok": false,
+      "err": {
+        "InstructionError": [
+          1,
+          {
+            "Custom": 2006
+          }
+        ]
+      },
+      "errorCode": "Program log: AnchorError caused by account: session. Error Code: ConstraintSeeds. Error Number: 2006. Error Message: A seeds constraint was violated.",
+      "errorNumber": 2006,
+      "file": "tx_f_finalize_with_challenge_b_session.json"
+    },
+    {
+      "label": "F finalize",
+      "signature": "4BCNfoYySEkCt5oqGCKBymJwmDktZ4ztnXdqoxqz2PfdSzFF93Zg6hSHqkGF3GRQVsMoWx4CBUzaJqwn2TnFSANV",
+      "slot": 535715401,
+      "ok": true,
+      "err": null,
+      "errorCode": null,
+      "errorNumber": null,
+      "file": "tx_f_finalize.json"
+    },
+    {
+      "label": "F claim with challenge A vault",
+      "signature": "kxq9JNneMNa6h12Nx8ifTif32wrHPzRimgJBfEhBkwV1gkxx4mQTo5hxhdBieMGVud3a9fpHLzZ7mzT8ES9GPb8",
+      "slot": 535715405,
+      "ok": false,
+      "err": {
+        "InstructionError": [
+          1,
+          {
+            "Custom": 6008
+          }
+        ]
+      },
+      "errorCode": "Program log: AnchorError caused by account: vault. Error Code: VaultMismatch. Error Number: 6008. Error Message: vault does not belong to this challenge.",
+      "errorNumber": 6008,
+      "file": "tx_f_claim_with_challenge_a_vault.json"
+    },
+    {
+      "label": "F stranger claims",
+      "signature": "2RBjopbgwbniExBouJDBX86czr5LAPQ1vh1x6wxSHj2bK9KJEbu3zT8rCfKSn9vaKEfYrUEYFun5SjPhLGR6HVPA",
+      "slot": 535715408,
+      "ok": false,
+      "err": {
+        "InstructionError": [
+          1,
+          {
+            "Custom": 6007
+          }
+        ]
+      },
+      "errorCode": "Program log: AnchorError thrown in programs/m5-deadline-race/src/lib.rs:132. Error Code: BadWinner. Error Number: 6007. Error Message: signer is not the stored winner.",
+      "errorNumber": 6007,
+      "file": "tx_f_stranger_claims.json"
+    },
+    {
+      "label": "F finalize again",
+      "signature": "eS88HMCxqZJV231qPTtEwLHRWjdYE5Sb4SvY3rWk9dbcNxQiEhFpALG34uVmG74zosGWmjATdYqTuh5hHcFdwqv",
+      "slot": 535715412,
+      "ok": false,
+      "err": {
+        "InstructionError": [
+          1,
+          {
+            "Custom": 6004
+          }
+        ]
+      },
+      "errorCode": "Program log: AnchorError thrown in programs/m5-deadline-race/src/lib.rs:107. Error Code: NotActive. Error Number: 6004. Error Message: challenge is not active.",
+      "errorNumber": 6004,
+      "file": "tx_f_finalize_again.json"
+    },
+    {
+      "label": "F winner claims",
+      "signature": "5esW2pZsGRZXMoD269FYWW9N7ayx4hwiDiX5CZUNPXdwe8rJsrAbk83KLc7KWbSohrJDBH977vSv8GejUq2e5eN6",
+      "slot": 535715425,
+      "ok": true,
+      "err": null,
+      "errorCode": null,
+      "errorNumber": null,
+      "file": "tx_f_winner_claims.json"
+    }
+  ],
+  "tests": {
+    "deadline_before_expiry": {
+      "expected": "refund fails NotExpired and moves nothing",
+      "clock": "1797906797",
+      "signature": "FmfPrEsLyCRUdyNYsGQ1j3ZeZrwGutmy3AYaPppjwcLx6bwdBCNNXEWNKBDoKDKXseanxbYqV5xedV98b7vuTrJ",
+      "errorNumber": 6006,
+      "expectedError": 6006,
+      "unchanged": true,
+      "pass": true
+    },
+    "A_finalize_wins": {
+      "before": {
+        "challenge": {
+          "challengeId": "1797906716905",
+          "creator": "FrD3NjeseBMDGET5UsKFMmL3MpSvrxJfwpqDxg5NzNdv",
+          "mint": "21pyNyGhQeiDLrjNrA3yQ96p5zD9DbGoq2eY4jBA6zdt",
+          "vault": "4tzp8SC9YWEvQ5LW1WiJjDuFkqx68ohWEmBgtB8rmtTP",
+          "expiresAt": "1797906806",
+          "prizeAmount": "1000",
+          "status": 1,
+          "statusName": "Active",
+          "winner": "11111111111111111111111111111111",
+          "session": "EyFuePSbqnpJ1SHvmzZFWyCUB4EpPdpSSfNBC5rbsWJw"
+        },
+        "session": {
+          "challengeId": "1797906716905",
+          "status": 1,
+          "winner": "3xgQgGvuDszBB8XSX21X8XF7SFVU94aRCA28ejFMx89K",
+          "answerIsZero": true
+        },
+        "sessionOwner": "HFDCAw9X4o8tGP4BMffXTwzW4fjP9Xvv6hCJBGwyTtP1",
+        "vault": "1000",
+        "creatorTokens": "0",
+        "winnerTokens": "0"
+      },
+      "afterFinalize": {
+        "challenge": {
+          "challengeId": "1797906716905",
+          "creator": "FrD3NjeseBMDGET5UsKFMmL3MpSvrxJfwpqDxg5NzNdv",
+          "mint": "21pyNyGhQeiDLrjNrA3yQ96p5zD9DbGoq2eY4jBA6zdt",
+          "vault": "4tzp8SC9YWEvQ5LW1WiJjDuFkqx68ohWEmBgtB8rmtTP",
+          "expiresAt": "1797906806",
+          "prizeAmount": "1000",
+          "status": 2,
+          "statusName": "Settled",
+          "winner": "3xgQgGvuDszBB8XSX21X8XF7SFVU94aRCA28ejFMx89K",
+          "session": "EyFuePSbqnpJ1SHvmzZFWyCUB4EpPdpSSfNBC5rbsWJw"
+        },
+        "session": {
+          "challengeId": "1797906716905",
+          "status": 1,
+          "winner": "3xgQgGvuDszBB8XSX21X8XF7SFVU94aRCA28ejFMx89K",
+          "answerIsZero": true
+        },
+        "sessionOwner": "HFDCAw9X4o8tGP4BMffXTwzW4fjP9Xvv6hCJBGwyTtP1",
+        "vault": "1000",
+        "creatorTokens": "0",
+        "winnerTokens": "0"
+      },
+      "afterRejectedRefundAndCreatorClaim": {
+        "challenge": {
+          "challengeId": "1797906716905",
+          "creator": "FrD3NjeseBMDGET5UsKFMmL3MpSvrxJfwpqDxg5NzNdv",
+          "mint": "21pyNyGhQeiDLrjNrA3yQ96p5zD9DbGoq2eY4jBA6zdt",
+          "vault": "4tzp8SC9YWEvQ5LW1WiJjDuFkqx68ohWEmBgtB8rmtTP",
+          "expiresAt": "1797906806",
+          "prizeAmount": "1000",
+          "status": 2,
+          "statusName": "Settled",
+          "winner": "3xgQgGvuDszBB8XSX21X8XF7SFVU94aRCA28ejFMx89K",
+          "session": "EyFuePSbqnpJ1SHvmzZFWyCUB4EpPdpSSfNBC5rbsWJw"
+        },
+        "session": {
+          "challengeId": "1797906716905",
+          "status": 1,
+          "winner": "3xgQgGvuDszBB8XSX21X8XF7SFVU94aRCA28ejFMx89K",
+          "answerIsZero": true
+        },
+        "sessionOwner": "HFDCAw9X4o8tGP4BMffXTwzW4fjP9Xvv6hCJBGwyTtP1",
+        "vault": "1000",
+        "creatorTokens": "0",
+        "winnerTokens": "0"
+      },
+      "afterClaim": {
+        "challenge": {
+          "challengeId": "1797906716905",
+          "creator": "FrD3NjeseBMDGET5UsKFMmL3MpSvrxJfwpqDxg5NzNdv",
+          "mint": "21pyNyGhQeiDLrjNrA3yQ96p5zD9DbGoq2eY4jBA6zdt",
+          "vault": "4tzp8SC9YWEvQ5LW1WiJjDuFkqx68ohWEmBgtB8rmtTP",
+          "expiresAt": "1797906806",
+          "prizeAmount": "1000",
+          "status": 3,
+          "statusName": "Claimed",
+          "winner": "3xgQgGvuDszBB8XSX21X8XF7SFVU94aRCA28ejFMx89K",
+          "session": "EyFuePSbqnpJ1SHvmzZFWyCUB4EpPdpSSfNBC5rbsWJw"
+        },
+        "session": {
+          "challengeId": "1797906716905",
+          "status": 1,
+          "winner": "3xgQgGvuDszBB8XSX21X8XF7SFVU94aRCA28ejFMx89K",
+          "answerIsZero": true
+        },
+        "sessionOwner": "HFDCAw9X4o8tGP4BMffXTwzW4fjP9Xvv6hCJBGwyTtP1",
+        "vault": "0",
+        "creatorTokens": "0",
+        "winnerTokens": "1000"
+      },
+      "afterDuplicates": {
+        "challenge": {
+          "challengeId": "1797906716905",
+          "creator": "FrD3NjeseBMDGET5UsKFMmL3MpSvrxJfwpqDxg5NzNdv",
+          "mint": "21pyNyGhQeiDLrjNrA3yQ96p5zD9DbGoq2eY4jBA6zdt",
+          "vault": "4tzp8SC9YWEvQ5LW1WiJjDuFkqx68ohWEmBgtB8rmtTP",
+          "expiresAt": "1797906806",
+          "prizeAmount": "1000",
+          "status": 3,
+          "statusName": "Claimed",
+          "winner": "3xgQgGvuDszBB8XSX21X8XF7SFVU94aRCA28ejFMx89K",
+          "session": "EyFuePSbqnpJ1SHvmzZFWyCUB4EpPdpSSfNBC5rbsWJw"
+        },
+        "session": {
+          "challengeId": "1797906716905",
+          "status": 1,
+          "winner": "3xgQgGvuDszBB8XSX21X8XF7SFVU94aRCA28ejFMx89K",
+          "answerIsZero": true
+        },
+        "sessionOwner": "HFDCAw9X4o8tGP4BMffXTwzW4fjP9Xvv6hCJBGwyTtP1",
+        "vault": "0",
+        "creatorTokens": "0",
+        "winnerTokens": "1000"
+      },
+      "signatures": {
+        "finalize": "gJ8WTU7R5wMSGrSCnoBPc6dnZtWwuaikf2Zz3AKWFcS7TFCrrNLkgQtTizTpoWQ2XzQvyim1e1YtQyy8H5Nf4V4",
+        "refund": "2CESBKXo6cd96iMfbK1omDu7jzeUFRyTYUaXec1VZjjGarJPvgcggZR9x5sY28B6B73jycGgtomZfAgC2jfeaCnQ",
+        "creatorClaim": "NNN2QK8PKsrGaTyL6Mv3fZJFiMD7W8G2jca8CWkaP8d8sZx1qM7DaDHehgY7LW72GvCjT3CHZfNqL9w2oKmAtBr",
+        "claim": "2XXMWyGJWa8eg9Kq5YPEffaU7iCzGTKYkeCNSCftGsiyfS3dp2Mdbe6tX9vJZuRc7RmhKnUzb5x68EQkeML14yQL",
+        "claimAgain": "4s5Esm6SKKENJhEoJc5DnnR61XxUERg55q5Yiv8XUxbFaX6eaS2TCBofHF1TKYn6PPoPKxVYZ6nhF5YCr4TbFiVY",
+        "refundAfterClaim": "5WqdqULvfChGS416e1HutK8iu4TtcT7iVKC2zsXBokoWpHuWZNaVRdGhxgijGvBDdUjQKQmmRrJPUnLkAh2YnpFh"
+      },
+      "errors": {
+        "refundAfterFinalize": 6004,
+        "creatorClaim": 6009,
+        "claimAgain": 6005,
+        "refundAfterClaim": 6004
+      },
+      "pass": true
+    },
+    "B_refund_wins": {
+      "before": {
+        "challenge": {
+          "challengeId": "1797906716906",
+          "creator": "FrD3NjeseBMDGET5UsKFMmL3MpSvrxJfwpqDxg5NzNdv",
+          "mint": "21pyNyGhQeiDLrjNrA3yQ96p5zD9DbGoq2eY4jBA6zdt",
+          "vault": "6KUb4xYpdLmbLJfTGxDw6pvh59zqASD1Xq5hCqcFZpC7",
+          "expiresAt": "1797906806",
+          "prizeAmount": "1000",
+          "status": 1,
+          "statusName": "Active",
+          "winner": "11111111111111111111111111111111",
+          "session": "FgcqnXSeWMDSSGjMzVW33dm7RP2PgMXBsPEGtZ3sfdFo"
+        },
+        "session": {
+          "challengeId": "1797906716906",
+          "status": 1,
+          "winner": "3xgQgGvuDszBB8XSX21X8XF7SFVU94aRCA28ejFMx89K",
+          "answerIsZero": true
+        },
+        "sessionOwner": "HFDCAw9X4o8tGP4BMffXTwzW4fjP9Xvv6hCJBGwyTtP1",
+        "vault": "1000",
+        "creatorTokens": "0",
+        "winnerTokens": "1000"
+      },
+      "afterRefund": {
+        "challenge": {
+          "challengeId": "1797906716906",
+          "creator": "FrD3NjeseBMDGET5UsKFMmL3MpSvrxJfwpqDxg5NzNdv",
+          "mint": "21pyNyGhQeiDLrjNrA3yQ96p5zD9DbGoq2eY4jBA6zdt",
+          "vault": "6KUb4xYpdLmbLJfTGxDw6pvh59zqASD1Xq5hCqcFZpC7",
+          "expiresAt": "1797906806",
+          "prizeAmount": "1000",
+          "status": 4,
+          "statusName": "Refunded",
+          "winner": "11111111111111111111111111111111",
+          "session": "FgcqnXSeWMDSSGjMzVW33dm7RP2PgMXBsPEGtZ3sfdFo"
+        },
+        "session": {
+          "challengeId": "1797906716906",
+          "status": 1,
+          "winner": "3xgQgGvuDszBB8XSX21X8XF7SFVU94aRCA28ejFMx89K",
+          "answerIsZero": true
+        },
+        "sessionOwner": "HFDCAw9X4o8tGP4BMffXTwzW4fjP9Xvv6hCJBGwyTtP1",
+        "vault": "0",
+        "creatorTokens": "1000",
+        "winnerTokens": "1000"
+      },
+      "afterRejected": {
+        "challenge": {
+          "challengeId": "1797906716906",
+          "creator": "FrD3NjeseBMDGET5UsKFMmL3MpSvrxJfwpqDxg5NzNdv",
+          "mint": "21pyNyGhQeiDLrjNrA3yQ96p5zD9DbGoq2eY4jBA6zdt",
+          "vault": "6KUb4xYpdLmbLJfTGxDw6pvh59zqASD1Xq5hCqcFZpC7",
+          "expiresAt": "1797906806",
+          "prizeAmount": "1000",
+          "status": 4,
+          "statusName": "Refunded",
+          "winner": "11111111111111111111111111111111",
+          "session": "FgcqnXSeWMDSSGjMzVW33dm7RP2PgMXBsPEGtZ3sfdFo"
+        },
+        "session": {
+          "challengeId": "1797906716906",
+          "status": 1,
+          "winner": "3xgQgGvuDszBB8XSX21X8XF7SFVU94aRCA28ejFMx89K",
+          "answerIsZero": true
+        },
+        "sessionOwner": "HFDCAw9X4o8tGP4BMffXTwzW4fjP9Xvv6hCJBGwyTtP1",
+        "vault": "0",
+        "creatorTokens": "1000",
+        "winnerTokens": "1000"
+      },
+      "signatures": {
+        "refund": "3PaMWo74Q2J8P2KiBpKkaCBmXHgw36X6ifm3XpUpCtVMDdc8UFzUoMjbtWH56EEKRPq5d5Pt1ELZc3JQmLHvSGc2",
+        "finalize": "2VxKbapCzEWYYFvYVxNnRwJwFxtP5u4Fd7pdg1hVPo1eZHMfpJvL6XcQZhFscFTWUQgVjQUYp7ozHqMKeEdtkSs1",
+        "claim": "4yL82ewPehN2M9saEAM8WZPXKqXW8c5cRE5CyywW6okALkCk3SZt4NfVM1jewG3HKNG8pD9ApWv8hHPDMZLrB5ut",
+        "refundAgain": "RxMVUV86xbobXh3dmkM1jNgZuZFuviqZddm6A4TRvk3bMHZur7H2boEpkuEZqhu3LBXTWAuprzYojGbGZRcnpHT"
+      },
+      "errors": {
+        "finalize": 6004,
+        "claim": 6009,
+        "refundAgain": 6004
+      },
+      "pass": true,
+      "claimRejectionNote": "Observed claim error is BadDestination (6009). The destination constraint runs before NotSettled. Winner tokens did not increase and the vault stayed empty."
+    },
+    "C_concurrent": {
+      "races": [
+        {
+          "name": "C1",
+          "requestedSubmissionOrder": "finalize-then-refund",
+          "race": {
+            "label": "C1",
+            "submissionStartOrder": [
+              {
+                "name": "finalize",
+                "startedMs": 0,
+                "index": 0
+              },
+              {
+                "name": "refund",
+                "startedMs": 4,
+                "index": 1
+              }
+            ],
+            "rows": [
+              {
+                "name": "finalize",
+                "signature": "4bDziWXo2kmm1DUb7p9uqaRDZLxPyViHSKNhwWLfrCG1MLVb3v5DJHKBAXfmrUez7uH2ABaf7sqR5iRvA4GWMKNi",
+                "submittedMs": 76,
+                "slot": 535714707,
+                "ok": true,
+                "err": null,
+                "errorCode": null,
+                "errorNumber": null,
+                "found": true,
+                "file": "tx_C1_finalize.json",
+                "blockIndex": 2
+              },
+              {
+                "name": "refund",
+                "signature": "5W8d7JUnWNaV3N48KEEtE1RK569NVEGE5J1iNwf7Hp6QsWBSgZZ3wfKk3bi3798DPkVokxnnDDrXR1ScvyHUrc29",
+                "submittedMs": 243,
+                "slot": 535714707,
+                "ok": false,
+                "err": {
+                  "InstructionError": [
+                    1,
+                    {
+                      "Custom": 6004
+                    }
+                  ]
+                },
+                "errorCode": "Program log: AnchorError thrown in programs/m5-deadline-race/src/lib.rs:157. Error Code: NotActive. Error Number: 6004. Error Message: challenge is not active.",
+                "errorNumber": 6004,
+                "found": true,
+                "file": "tx_C1_refund.json",
+                "blockIndex": 27
+              }
+            ],
+            "confirmedOrder": [
+              {
+                "name": "finalize",
+                "slot": 535714707,
+                "blockIndex": 2,
+                "ok": true,
+                "errorNumber": null
+              },
+              {
+                "name": "refund",
+                "slot": 535714707,
+                "blockIndex": 27,
+                "ok": false,
+                "errorNumber": 6004
+              }
+            ],
+            "blocks": [
+              {
+                "slot": 535714707,
+                "signaturesInBlock": 28
+              }
+            ]
+          },
+          "before": {
+            "challenge": {
+              "challengeId": "1797906716907",
+              "creator": "FrD3NjeseBMDGET5UsKFMmL3MpSvrxJfwpqDxg5NzNdv",
+              "mint": "21pyNyGhQeiDLrjNrA3yQ96p5zD9DbGoq2eY4jBA6zdt",
+              "vault": "HEeEEwjKDPibqYGRsJr797VTPeXapojVCqs7XJDGzg8g",
+              "expiresAt": "1797906806",
+              "prizeAmount": "1000",
+              "status": 1,
+              "statusName": "Active",
+              "winner": "11111111111111111111111111111111",
+              "session": "5eiSQ1H5wjfsp6fxQa6yZsq9PqYDqkWHbEACvdqXSz1z"
+            },
+            "session": {
+              "challengeId": "1797906716907",
+              "status": 1,
+              "winner": "3xgQgGvuDszBB8XSX21X8XF7SFVU94aRCA28ejFMx89K",
+              "answerIsZero": true
+            },
+            "sessionOwner": "HFDCAw9X4o8tGP4BMffXTwzW4fjP9Xvv6hCJBGwyTtP1",
+            "vault": "1000",
+            "creatorTokens": "1000",
+            "winnerTokens": "1000"
+          },
+          "after": {
+            "challenge": {
+              "challengeId": "1797906716907",
+              "creator": "FrD3NjeseBMDGET5UsKFMmL3MpSvrxJfwpqDxg5NzNdv",
+              "mint": "21pyNyGhQeiDLrjNrA3yQ96p5zD9DbGoq2eY4jBA6zdt",
+              "vault": "HEeEEwjKDPibqYGRsJr797VTPeXapojVCqs7XJDGzg8g",
+              "expiresAt": "1797906806",
+              "prizeAmount": "1000",
+              "status": 2,
+              "statusName": "Settled",
+              "winner": "3xgQgGvuDszBB8XSX21X8XF7SFVU94aRCA28ejFMx89K",
+              "session": "5eiSQ1H5wjfsp6fxQa6yZsq9PqYDqkWHbEACvdqXSz1z"
+            },
+            "session": {
+              "challengeId": "1797906716907",
+              "status": 1,
+              "winner": "3xgQgGvuDszBB8XSX21X8XF7SFVU94aRCA28ejFMx89K",
+              "answerIsZero": true
+            },
+            "sessionOwner": "HFDCAw9X4o8tGP4BMffXTwzW4fjP9Xvv6hCJBGwyTtP1",
+            "vault": "1000",
+            "creatorTokens": "1000",
+            "winnerTokens": "1000"
+          },
+          "successes": 1,
+          "creatorGain": "0",
+          "winnerGain": "0",
+          "exclusive": true,
+          "claimAfterFinalize": {
+            "signature": "3MsyNUMaTZUpuhZhbDe79YCcLMgZKsV354tyoPrZ6UbTdXQb54q1EMtn9Nir5Eb4iCT5vMxD9UnTVfUz7q7xW21t",
+            "after": {
+              "challenge": {
+                "challengeId": "1797906716907",
+                "creator": "FrD3NjeseBMDGET5UsKFMmL3MpSvrxJfwpqDxg5NzNdv",
+                "mint": "21pyNyGhQeiDLrjNrA3yQ96p5zD9DbGoq2eY4jBA6zdt",
+                "vault": "HEeEEwjKDPibqYGRsJr797VTPeXapojVCqs7XJDGzg8g",
+                "expiresAt": "1797906806",
+                "prizeAmount": "1000",
+                "status": 3,
+                "statusName": "Claimed",
+                "winner": "3xgQgGvuDszBB8XSX21X8XF7SFVU94aRCA28ejFMx89K",
+                "session": "5eiSQ1H5wjfsp6fxQa6yZsq9PqYDqkWHbEACvdqXSz1z"
+              },
+              "session": {
+                "challengeId": "1797906716907",
+                "status": 1,
+                "winner": "3xgQgGvuDszBB8XSX21X8XF7SFVU94aRCA28ejFMx89K",
+                "answerIsZero": true
+              },
+              "sessionOwner": "HFDCAw9X4o8tGP4BMffXTwzW4fjP9Xvv6hCJBGwyTtP1",
+              "vault": "0",
+              "creatorTokens": "3000",
+              "winnerTokens": "2000"
+            },
+            "paidWinnerOnce": true
+          }
+        },
+        {
+          "name": "C2",
+          "requestedSubmissionOrder": "refund-then-finalize",
+          "race": {
+            "label": "C2",
+            "submissionStartOrder": [
+              {
+                "name": "refund",
+                "startedMs": 0,
+                "index": 0
+              },
+              {
+                "name": "finalize",
+                "startedMs": 19,
+                "index": 1
+              }
+            ],
+            "rows": [
+              {
+                "name": "refund",
+                "signature": "5YwhXPsXBqdh5MWp5uLBrk2ZPb3TxFVNrnNKx4k41w85WjbHnkK4rWGon42gLirz6RGL97nTCFJy5DXZB1SHxNyo",
+                "submittedMs": 93,
+                "slot": 535714748,
+                "ok": true,
+                "err": null,
+                "errorCode": null,
+                "errorNumber": null,
+                "found": true,
+                "file": "tx_C2_refund.json",
+                "blockIndex": 11
+              },
+              {
+                "name": "finalize",
+                "signature": "2MduaiX5qJF3FvY3r3dDg5HECkjyQbKkmhFtvU7kt6cmPq79TEWWzDkDL9y6PWTTfGiqgke5o58oE8ydwXDDS9rd",
+                "submittedMs": 93,
+                "slot": 535714748,
+                "ok": false,
+                "err": {
+                  "InstructionError": [
+                    1,
+                    {
+                      "Custom": 6004
+                    }
+                  ]
+                },
+                "errorCode": "Program log: AnchorError thrown in programs/m5-deadline-race/src/lib.rs:107. Error Code: NotActive. Error Number: 6004. Error Message: challenge is not active.",
+                "errorNumber": 6004,
+                "found": true,
+                "file": "tx_C2_finalize.json",
+                "blockIndex": 12
+              }
+            ],
+            "confirmedOrder": [
+              {
+                "name": "refund",
+                "slot": 535714748,
+                "blockIndex": 11,
+                "ok": true,
+                "errorNumber": null
+              },
+              {
+                "name": "finalize",
+                "slot": 535714748,
+                "blockIndex": 12,
+                "ok": false,
+                "errorNumber": 6004
+              }
+            ],
+            "blocks": [
+              {
+                "slot": 535714748,
+                "signaturesInBlock": 13
+              }
+            ]
+          },
+          "before": {
+            "challenge": {
+              "challengeId": "1797906716908",
+              "creator": "FrD3NjeseBMDGET5UsKFMmL3MpSvrxJfwpqDxg5NzNdv",
+              "mint": "21pyNyGhQeiDLrjNrA3yQ96p5zD9DbGoq2eY4jBA6zdt",
+              "vault": "6ZGFHj56idZNt7dGZMSoxxaXAtcFg58q38miCRyEKTLV",
+              "expiresAt": "1797906806",
+              "prizeAmount": "1000",
+              "status": 1,
+              "statusName": "Active",
+              "winner": "11111111111111111111111111111111",
+              "session": "HJRt4m3gzn5kK2Dq7XDeYXHPM1vMsaypeQmBgFvHmeZo"
+            },
+            "session": {
+              "challengeId": "1797906716908",
+              "status": 1,
+              "winner": "3xgQgGvuDszBB8XSX21X8XF7SFVU94aRCA28ejFMx89K",
+              "answerIsZero": true
+            },
+            "sessionOwner": "HFDCAw9X4o8tGP4BMffXTwzW4fjP9Xvv6hCJBGwyTtP1",
+            "vault": "1000",
+            "creatorTokens": "1000",
+            "winnerTokens": "1000"
+          },
+          "after": {
+            "challenge": {
+              "challengeId": "1797906716908",
+              "creator": "FrD3NjeseBMDGET5UsKFMmL3MpSvrxJfwpqDxg5NzNdv",
+              "mint": "21pyNyGhQeiDLrjNrA3yQ96p5zD9DbGoq2eY4jBA6zdt",
+              "vault": "6ZGFHj56idZNt7dGZMSoxxaXAtcFg58q38miCRyEKTLV",
+              "expiresAt": "1797906806",
+              "prizeAmount": "1000",
+              "status": 4,
+              "statusName": "Refunded",
+              "winner": "11111111111111111111111111111111",
+              "session": "HJRt4m3gzn5kK2Dq7XDeYXHPM1vMsaypeQmBgFvHmeZo"
+            },
+            "session": {
+              "challengeId": "1797906716908",
+              "status": 1,
+              "winner": "3xgQgGvuDszBB8XSX21X8XF7SFVU94aRCA28ejFMx89K",
+              "answerIsZero": true
+            },
+            "sessionOwner": "HFDCAw9X4o8tGP4BMffXTwzW4fjP9Xvv6hCJBGwyTtP1",
+            "vault": "0",
+            "creatorTokens": "2000",
+            "winnerTokens": "1000"
+          },
+          "successes": 1,
+          "creatorGain": "1000",
+          "winnerGain": "0",
+          "exclusive": true
+        },
+        {
+          "name": "C3",
+          "requestedSubmissionOrder": "simultaneous",
+          "race": {
+            "label": "C3",
+            "submissionStartOrder": [
+              {
+                "name": "finalize",
+                "startedMs": 0,
+                "index": 0
+              },
+              {
+                "name": "refund",
+                "startedMs": 4,
+                "index": 1
+              }
+            ],
+            "rows": [
+              {
+                "name": "finalize",
+                "signature": "4rv9LVXepMwT45SgtpGvTrckp3REWNz6Ahk6DdGtprfZWPzvHbEatgwZct5ZM6BbnoFMrDnngQSuwYkipqUSbQRa",
+                "submittedMs": 83,
+                "slot": 535714791,
+                "ok": true,
+                "err": null,
+                "errorCode": null,
+                "errorNumber": null,
+                "found": true,
+                "file": "tx_C3_finalize.json",
+                "blockIndex": 5
+              },
+              {
+                "name": "refund",
+                "signature": "5zEFaq8duPhiSRduxXFYSPTZP4dQoXY3xgnwXCETXn2J7wnRvFR6hDHiPErB3SVcA7NdcsCoU8Cj3TiJFzFzXbv6",
+                "submittedMs": 84,
+                "slot": 535714791,
+                "ok": false,
+                "err": {
+                  "InstructionError": [
+                    1,
+                    {
+                      "Custom": 6004
+                    }
+                  ]
+                },
+                "errorCode": "Program log: AnchorError thrown in programs/m5-deadline-race/src/lib.rs:157. Error Code: NotActive. Error Number: 6004. Error Message: challenge is not active.",
+                "errorNumber": 6004,
+                "found": true,
+                "file": "tx_C3_refund.json",
+                "blockIndex": 6
+              }
+            ],
+            "confirmedOrder": [
+              {
+                "name": "finalize",
+                "slot": 535714791,
+                "blockIndex": 5,
+                "ok": true,
+                "errorNumber": null
+              },
+              {
+                "name": "refund",
+                "slot": 535714791,
+                "blockIndex": 6,
+                "ok": false,
+                "errorNumber": 6004
+              }
+            ],
+            "blocks": [
+              {
+                "slot": 535714791,
+                "signaturesInBlock": 17
+              }
+            ]
+          },
+          "before": {
+            "challenge": {
+              "challengeId": "1797906716909",
+              "creator": "FrD3NjeseBMDGET5UsKFMmL3MpSvrxJfwpqDxg5NzNdv",
+              "mint": "21pyNyGhQeiDLrjNrA3yQ96p5zD9DbGoq2eY4jBA6zdt",
+              "vault": "2rB7dx89DWDLiRUQF9HjapE4SxkSzrZAcEWgBpoNWXPN",
+              "expiresAt": "1797906806",
+              "prizeAmount": "1000",
+              "status": 1,
+              "statusName": "Active",
+              "winner": "11111111111111111111111111111111",
+              "session": "H562WX3tExRipdn2E28U8NsPJayRj9pWNKreAMLevHfR"
+            },
+            "session": {
+              "challengeId": "1797906716909",
+              "status": 1,
+              "winner": "3xgQgGvuDszBB8XSX21X8XF7SFVU94aRCA28ejFMx89K",
+              "answerIsZero": true
+            },
+            "sessionOwner": "HFDCAw9X4o8tGP4BMffXTwzW4fjP9Xvv6hCJBGwyTtP1",
+            "vault": "1000",
+            "creatorTokens": "2000",
+            "winnerTokens": "1000"
+          },
+          "after": {
+            "challenge": {
+              "challengeId": "1797906716909",
+              "creator": "FrD3NjeseBMDGET5UsKFMmL3MpSvrxJfwpqDxg5NzNdv",
+              "mint": "21pyNyGhQeiDLrjNrA3yQ96p5zD9DbGoq2eY4jBA6zdt",
+              "vault": "2rB7dx89DWDLiRUQF9HjapE4SxkSzrZAcEWgBpoNWXPN",
+              "expiresAt": "1797906806",
+              "prizeAmount": "1000",
+              "status": 2,
+              "statusName": "Settled",
+              "winner": "3xgQgGvuDszBB8XSX21X8XF7SFVU94aRCA28ejFMx89K",
+              "session": "H562WX3tExRipdn2E28U8NsPJayRj9pWNKreAMLevHfR"
+            },
+            "session": {
+              "challengeId": "1797906716909",
+              "status": 1,
+              "winner": "3xgQgGvuDszBB8XSX21X8XF7SFVU94aRCA28ejFMx89K",
+              "answerIsZero": true
+            },
+            "sessionOwner": "HFDCAw9X4o8tGP4BMffXTwzW4fjP9Xvv6hCJBGwyTtP1",
+            "vault": "1000",
+            "creatorTokens": "2000",
+            "winnerTokens": "1000"
+          },
+          "successes": 1,
+          "creatorGain": "0",
+          "winnerGain": "0",
+          "exclusive": true,
+          "claimAfterFinalize": {
+            "signature": "4JTz1xKSBpgU2RopXyePKFG8ZDp9YwXwVL32BhGwnAQapgqL7ixHvTe4L5GCkvvMemj3AwPEae398TJWVFYZrLSm",
+            "after": {
+              "challenge": {
+                "challengeId": "1797906716909",
+                "creator": "FrD3NjeseBMDGET5UsKFMmL3MpSvrxJfwpqDxg5NzNdv",
+                "mint": "21pyNyGhQeiDLrjNrA3yQ96p5zD9DbGoq2eY4jBA6zdt",
+                "vault": "2rB7dx89DWDLiRUQF9HjapE4SxkSzrZAcEWgBpoNWXPN",
+                "expiresAt": "1797906806",
+                "prizeAmount": "1000",
+                "status": 3,
+                "statusName": "Claimed",
+                "winner": "3xgQgGvuDszBB8XSX21X8XF7SFVU94aRCA28ejFMx89K",
+                "session": "H562WX3tExRipdn2E28U8NsPJayRj9pWNKreAMLevHfR"
+              },
+              "session": {
+                "challengeId": "1797906716909",
+                "status": 1,
+                "winner": "3xgQgGvuDszBB8XSX21X8XF7SFVU94aRCA28ejFMx89K",
+                "answerIsZero": true
+              },
+              "sessionOwner": "HFDCAw9X4o8tGP4BMffXTwzW4fjP9Xvv6hCJBGwyTtP1",
+              "vault": "0",
+              "creatorTokens": "3000",
+              "winnerTokens": "3000"
+            },
+            "paidWinnerOnce": true
+          }
+        },
+        {
+          "name": "C4",
+          "requestedSubmissionOrder": "simultaneous",
+          "race": {
+            "label": "C4",
+            "submissionStartOrder": [
+              {
+                "name": "finalize",
+                "startedMs": 0,
+                "index": 0
+              },
+              {
+                "name": "refund",
+                "startedMs": 3,
+                "index": 1
+              }
+            ],
+            "rows": [
+              {
+                "name": "finalize",
+                "signature": "43Nnr9gJqskZjogUfCQ3nBCbqE8UM4SNqHzPHiVgeosuCHkJbYqRnSS9Xz2hBjFLxiQPgmDDGTGjqM5HKD5w9RaH",
+                "submittedMs": 81,
+                "slot": 535714833,
+                "ok": false,
+                "err": {
+                  "InstructionError": [
+                    1,
+                    {
+                      "Custom": 6004
+                    }
+                  ]
+                },
+                "errorCode": "Program log: AnchorError thrown in programs/m5-deadline-race/src/lib.rs:107. Error Code: NotActive. Error Number: 6004. Error Message: challenge is not active.",
+                "errorNumber": 6004,
+                "found": true,
+                "file": "tx_C4_finalize.json",
+                "blockIndex": 2
+              },
+              {
+                "name": "refund",
+                "signature": "2TqQjd2ip8cRQQjJbDP8KQxveqKHGq2tysPjVJibQjtYjzUTV4MZUPiAmwbevaVN8nrsAbq57WvGZtqyqywB6Xxo",
+                "submittedMs": 80,
+                "slot": 535714833,
+                "ok": true,
+                "err": null,
+                "errorCode": null,
+                "errorNumber": null,
+                "found": true,
+                "file": "tx_C4_refund.json",
+                "blockIndex": 1
+              }
+            ],
+            "confirmedOrder": [
+              {
+                "name": "refund",
+                "slot": 535714833,
+                "blockIndex": 1,
+                "ok": true,
+                "errorNumber": null
+              },
+              {
+                "name": "finalize",
+                "slot": 535714833,
+                "blockIndex": 2,
+                "ok": false,
+                "errorNumber": 6004
+              }
+            ],
+            "blocks": [
+              {
+                "slot": 535714833,
+                "signaturesInBlock": 13
+              }
+            ]
+          },
+          "before": {
+            "challenge": {
+              "challengeId": "1797906716910",
+              "creator": "FrD3NjeseBMDGET5UsKFMmL3MpSvrxJfwpqDxg5NzNdv",
+              "mint": "21pyNyGhQeiDLrjNrA3yQ96p5zD9DbGoq2eY4jBA6zdt",
+              "vault": "SZaD57WnJBt35qSgypryu6vBbjty1hheCsJmvGxJV4x",
+              "expiresAt": "1797906806",
+              "prizeAmount": "1000",
+              "status": 1,
+              "statusName": "Active",
+              "winner": "11111111111111111111111111111111",
+              "session": "9pJTo2LQJpEGMmpDrGbH8z6B3xeaxneWhYjFqT9J2SiR"
+            },
+            "session": {
+              "challengeId": "1797906716910",
+              "status": 1,
+              "winner": "3xgQgGvuDszBB8XSX21X8XF7SFVU94aRCA28ejFMx89K",
+              "answerIsZero": true
+            },
+            "sessionOwner": "HFDCAw9X4o8tGP4BMffXTwzW4fjP9Xvv6hCJBGwyTtP1",
+            "vault": "1000",
+            "creatorTokens": "2000",
+            "winnerTokens": "1000"
+          },
+          "after": {
+            "challenge": {
+              "challengeId": "1797906716910",
+              "creator": "FrD3NjeseBMDGET5UsKFMmL3MpSvrxJfwpqDxg5NzNdv",
+              "mint": "21pyNyGhQeiDLrjNrA3yQ96p5zD9DbGoq2eY4jBA6zdt",
+              "vault": "SZaD57WnJBt35qSgypryu6vBbjty1hheCsJmvGxJV4x",
+              "expiresAt": "1797906806",
+              "prizeAmount": "1000",
+              "status": 4,
+              "statusName": "Refunded",
+              "winner": "11111111111111111111111111111111",
+              "session": "9pJTo2LQJpEGMmpDrGbH8z6B3xeaxneWhYjFqT9J2SiR"
+            },
+            "session": {
+              "challengeId": "1797906716910",
+              "status": 1,
+              "winner": "3xgQgGvuDszBB8XSX21X8XF7SFVU94aRCA28ejFMx89K",
+              "answerIsZero": true
+            },
+            "sessionOwner": "HFDCAw9X4o8tGP4BMffXTwzW4fjP9Xvv6hCJBGwyTtP1",
+            "vault": "0",
+            "creatorTokens": "3000",
+            "winnerTokens": "1000"
+          },
+          "successes": 1,
+          "creatorGain": "1000",
+          "winnerGain": "0",
+          "exclusive": true
+        }
+      ],
+      "pass": true
+    },
+    "D_atomic_reversion": {
+      "before": {
+        "challenge": {
+          "challengeId": "1797906716911",
+          "creator": "FrD3NjeseBMDGET5UsKFMmL3MpSvrxJfwpqDxg5NzNdv",
+          "mint": "21pyNyGhQeiDLrjNrA3yQ96p5zD9DbGoq2eY4jBA6zdt",
+          "vault": "DPL4yN7UJFFYCVYvkuCDc1XYnsWXXkdS972prGx55ivY",
+          "expiresAt": "1797906806",
+          "prizeAmount": "1000",
+          "status": 2,
+          "statusName": "Settled",
+          "winner": "3xgQgGvuDszBB8XSX21X8XF7SFVU94aRCA28ejFMx89K",
+          "session": "84hEG6aTPy8D6H4sbYEfuePkTikeg9sBaJ8sj6SvxfF3"
+        },
+        "session": {
+          "challengeId": "1797906716911",
+          "status": 1,
+          "winner": "3xgQgGvuDszBB8XSX21X8XF7SFVU94aRCA28ejFMx89K",
+          "answerIsZero": true
+        },
+        "sessionOwner": "HFDCAw9X4o8tGP4BMffXTwzW4fjP9Xvv6hCJBGwyTtP1",
+        "vault": "1000",
+        "creatorTokens": "3000",
+        "winnerTokens": "3000"
+      },
+      "afterFinalize": {
+        "challenge": {
+          "challengeId": "1797906716911",
+          "creator": "FrD3NjeseBMDGET5UsKFMmL3MpSvrxJfwpqDxg5NzNdv",
+          "mint": "21pyNyGhQeiDLrjNrA3yQ96p5zD9DbGoq2eY4jBA6zdt",
+          "vault": "DPL4yN7UJFFYCVYvkuCDc1XYnsWXXkdS972prGx55ivY",
+          "expiresAt": "1797906806",
+          "prizeAmount": "1000",
+          "status": 2,
+          "statusName": "Settled",
+          "winner": "3xgQgGvuDszBB8XSX21X8XF7SFVU94aRCA28ejFMx89K",
+          "session": "84hEG6aTPy8D6H4sbYEfuePkTikeg9sBaJ8sj6SvxfF3"
+        },
+        "session": {
+          "challengeId": "1797906716911",
+          "status": 1,
+          "winner": "3xgQgGvuDszBB8XSX21X8XF7SFVU94aRCA28ejFMx89K",
+          "answerIsZero": true
+        },
+        "sessionOwner": "HFDCAw9X4o8tGP4BMffXTwzW4fjP9Xvv6hCJBGwyTtP1",
+        "vault": "1000",
+        "creatorTokens": "3000",
+        "winnerTokens": "3000"
+      },
+      "afterRevertedPair": {
+        "challenge": {
+          "challengeId": "1797906716911",
+          "creator": "FrD3NjeseBMDGET5UsKFMmL3MpSvrxJfwpqDxg5NzNdv",
+          "mint": "21pyNyGhQeiDLrjNrA3yQ96p5zD9DbGoq2eY4jBA6zdt",
+          "vault": "DPL4yN7UJFFYCVYvkuCDc1XYnsWXXkdS972prGx55ivY",
+          "expiresAt": "1797906806",
+          "prizeAmount": "1000",
+          "status": 2,
+          "statusName": "Settled",
+          "winner": "3xgQgGvuDszBB8XSX21X8XF7SFVU94aRCA28ejFMx89K",
+          "session": "84hEG6aTPy8D6H4sbYEfuePkTikeg9sBaJ8sj6SvxfF3"
+        },
+        "session": {
+          "challengeId": "1797906716911",
+          "status": 1,
+          "winner": "3xgQgGvuDszBB8XSX21X8XF7SFVU94aRCA28ejFMx89K",
+          "answerIsZero": true
+        },
+        "sessionOwner": "HFDCAw9X4o8tGP4BMffXTwzW4fjP9Xvv6hCJBGwyTtP1",
+        "vault": "1000",
+        "creatorTokens": "3000",
+        "winnerTokens": "3000"
+      },
+      "afterClaim": {
+        "challenge": {
+          "challengeId": "1797906716911",
+          "creator": "FrD3NjeseBMDGET5UsKFMmL3MpSvrxJfwpqDxg5NzNdv",
+          "mint": "21pyNyGhQeiDLrjNrA3yQ96p5zD9DbGoq2eY4jBA6zdt",
+          "vault": "DPL4yN7UJFFYCVYvkuCDc1XYnsWXXkdS972prGx55ivY",
+          "expiresAt": "1797906806",
+          "prizeAmount": "1000",
+          "status": 3,
+          "statusName": "Claimed",
+          "winner": "3xgQgGvuDszBB8XSX21X8XF7SFVU94aRCA28ejFMx89K",
+          "session": "84hEG6aTPy8D6H4sbYEfuePkTikeg9sBaJ8sj6SvxfF3"
+        },
+        "session": {
+          "challengeId": "1797906716911",
+          "status": 1,
+          "winner": "3xgQgGvuDszBB8XSX21X8XF7SFVU94aRCA28ejFMx89K",
+          "answerIsZero": true
+        },
+        "sessionOwner": "HFDCAw9X4o8tGP4BMffXTwzW4fjP9Xvv6hCJBGwyTtP1",
+        "vault": "0",
+        "creatorTokens": "3000",
+        "winnerTokens": "4000"
+      },
+      "signatures": {
+        "finalize": "3kpKXJGsT1uWNpwNz4XBcz725VGtVrSynsmTPg4hJEzocTcjeAzqeDaGPUGsF865PefhFSvnVkkwEsJ7J36ZfoLo",
+        "combined": "4oAVBJeCDYnFr4KJpGFBXT9HdtATeVCME8uyVwmRKA9BFDJqYzhQTaKCq8ZNXe4WiyQjds81YrmMoHxoWgRJXcPd",
+        "claim": "45uogTsikWDShi2sZZUwhoQkRYhiEQy24Fx7DPxMbwKeNPTY3EzKALq45EWaf1NGGKex85ytGf6CPH4jiZ1mcp4C"
+      },
+      "combinedError": 6004,
+      "combinedFailedInstruction": 2,
+      "pass": true
+    },
+    "E_late_session": {
+      "note": "L1 state-machine validation only. The session was written by install_returned_session after the refund. This is not a MagicBlock undelegation.",
+      "before": {
+        "challenge": {
+          "challengeId": "1797906716912",
+          "creator": "FrD3NjeseBMDGET5UsKFMmL3MpSvrxJfwpqDxg5NzNdv",
+          "mint": "21pyNyGhQeiDLrjNrA3yQ96p5zD9DbGoq2eY4jBA6zdt",
+          "vault": "juy9nzGxsPpawjdwHW5xfV2KpVB1jrz512fxbDFiaXM",
+          "expiresAt": "1797906806",
+          "prizeAmount": "1000",
+          "status": 1,
+          "statusName": "Active",
+          "winner": "11111111111111111111111111111111",
+          "session": "7ehUw2G7r9wPmeJ7r4bFhvNNw9ujeoQrfJ9wDgJcBzQY"
+        },
+        "session": {
+          "challengeId": "1797906716912",
+          "status": 0,
+          "winner": "11111111111111111111111111111111",
+          "answerIsZero": true
+        },
+        "sessionOwner": "HFDCAw9X4o8tGP4BMffXTwzW4fjP9Xvv6hCJBGwyTtP1",
+        "vault": "1000",
+        "creatorTokens": "3000",
+        "winnerTokens": "4000"
+      },
+      "afterRefund": {
+        "challenge": {
+          "challengeId": "1797906716912",
+          "creator": "FrD3NjeseBMDGET5UsKFMmL3MpSvrxJfwpqDxg5NzNdv",
+          "mint": "21pyNyGhQeiDLrjNrA3yQ96p5zD9DbGoq2eY4jBA6zdt",
+          "vault": "juy9nzGxsPpawjdwHW5xfV2KpVB1jrz512fxbDFiaXM",
+          "expiresAt": "1797906806",
+          "prizeAmount": "1000",
+          "status": 4,
+          "statusName": "Refunded",
+          "winner": "11111111111111111111111111111111",
+          "session": "7ehUw2G7r9wPmeJ7r4bFhvNNw9ujeoQrfJ9wDgJcBzQY"
+        },
+        "session": {
+          "challengeId": "1797906716912",
+          "status": 0,
+          "winner": "11111111111111111111111111111111",
+          "answerIsZero": true
+        },
+        "sessionOwner": "HFDCAw9X4o8tGP4BMffXTwzW4fjP9Xvv6hCJBGwyTtP1",
+        "vault": "0",
+        "creatorTokens": "4000",
+        "winnerTokens": "4000"
+      },
+      "afterLateInstall": {
+        "challenge": {
+          "challengeId": "1797906716912",
+          "creator": "FrD3NjeseBMDGET5UsKFMmL3MpSvrxJfwpqDxg5NzNdv",
+          "mint": "21pyNyGhQeiDLrjNrA3yQ96p5zD9DbGoq2eY4jBA6zdt",
+          "vault": "juy9nzGxsPpawjdwHW5xfV2KpVB1jrz512fxbDFiaXM",
+          "expiresAt": "1797906806",
+          "prizeAmount": "1000",
+          "status": 4,
+          "statusName": "Refunded",
+          "winner": "11111111111111111111111111111111",
+          "session": "7ehUw2G7r9wPmeJ7r4bFhvNNw9ujeoQrfJ9wDgJcBzQY"
+        },
+        "session": {
+          "challengeId": "1797906716912",
+          "status": 1,
+          "winner": "3xgQgGvuDszBB8XSX21X8XF7SFVU94aRCA28ejFMx89K",
+          "answerIsZero": true
+        },
+        "sessionOwner": "HFDCAw9X4o8tGP4BMffXTwzW4fjP9Xvv6hCJBGwyTtP1",
+        "vault": "0",
+        "creatorTokens": "4000",
+        "winnerTokens": "4000"
+      },
+      "afterRejectedSettlement": {
+        "challenge": {
+          "challengeId": "1797906716912",
+          "creator": "FrD3NjeseBMDGET5UsKFMmL3MpSvrxJfwpqDxg5NzNdv",
+          "mint": "21pyNyGhQeiDLrjNrA3yQ96p5zD9DbGoq2eY4jBA6zdt",
+          "vault": "juy9nzGxsPpawjdwHW5xfV2KpVB1jrz512fxbDFiaXM",
+          "expiresAt": "1797906806",
+          "prizeAmount": "1000",
+          "status": 4,
+          "statusName": "Refunded",
+          "winner": "11111111111111111111111111111111",
+          "session": "7ehUw2G7r9wPmeJ7r4bFhvNNw9ujeoQrfJ9wDgJcBzQY"
+        },
+        "session": {
+          "challengeId": "1797906716912",
+          "status": 1,
+          "winner": "3xgQgGvuDszBB8XSX21X8XF7SFVU94aRCA28ejFMx89K",
+          "answerIsZero": true
+        },
+        "sessionOwner": "HFDCAw9X4o8tGP4BMffXTwzW4fjP9Xvv6hCJBGwyTtP1",
+        "vault": "0",
+        "creatorTokens": "4000",
+        "winnerTokens": "4000"
+      },
+      "signatures": {
+        "refund": "iMpnZMLr6n9yotTGxaxQkAcoYCDPD92nFM9EvFQy9m9tAbBPTnq5bEpq13kguEL7sYLGiecDwoBhn6Uvk2M4aWx",
+        "install": "y1pBythASckeZv31yMcLbpNpKSQMJ2U2mDddXEGP8NBg9pKJM2Nqs5YsocYubWLhjcWwywXMYjH5Ge8u23xDydj",
+        "finalize": "jErHq9tpoGCGWDv2jNGJz1SCGeREFBRWburAwJBXVdEofUW52KkebvzdZVPNJSRGg3XNsXfvwabTH7ofjodzJKi",
+        "claim": "5DrpKR8yK6vf6FrNPbZ1PHsCpqX5c2tSpAxYpnAfTsQrsHzzxXzVU8xLk47VEABPGwHbq1RkysTTo3RmY1KgWkB3"
+      },
+      "errors": {
+        "finalize": 6004,
+        "claim": 6009
+      },
+      "pass": true
+    },
+    "F_duplicate_and_replay": {
+      "note": "Duplicate finalize, claim, and refund are also recorded on challenges A and B.",
+      "before": {
+        "challenge": {
+          "challengeId": "1797906716913",
+          "creator": "FrD3NjeseBMDGET5UsKFMmL3MpSvrxJfwpqDxg5NzNdv",
+          "mint": "21pyNyGhQeiDLrjNrA3yQ96p5zD9DbGoq2eY4jBA6zdt",
+          "vault": "BMciHeQTCRfWoHRTKhci5rNiK1LjRUkU8LpCNAwpUU5M",
+          "expiresAt": "1797906806",
+          "prizeAmount": "1000",
+          "status": 1,
+          "statusName": "Active",
+          "winner": "11111111111111111111111111111111",
+          "session": "Ebm14z8unq18YEhyAg7DjShcD2Huie4mipCV4MDFCFVv"
+        },
+        "session": {
+          "challengeId": "1797906716913",
+          "status": 1,
+          "winner": "3xgQgGvuDszBB8XSX21X8XF7SFVU94aRCA28ejFMx89K",
+          "answerIsZero": true
+        },
+        "sessionOwner": "HFDCAw9X4o8tGP4BMffXTwzW4fjP9Xvv6hCJBGwyTtP1",
+        "vault": "1000",
+        "creatorTokens": "4000",
+        "winnerTokens": "4000"
+      },
+      "afterForeignSession": {
+        "challenge": {
+          "challengeId": "1797906716913",
+          "creator": "FrD3NjeseBMDGET5UsKFMmL3MpSvrxJfwpqDxg5NzNdv",
+          "mint": "21pyNyGhQeiDLrjNrA3yQ96p5zD9DbGoq2eY4jBA6zdt",
+          "vault": "BMciHeQTCRfWoHRTKhci5rNiK1LjRUkU8LpCNAwpUU5M",
+          "expiresAt": "1797906806",
+          "prizeAmount": "1000",
+          "status": 1,
+          "statusName": "Active",
+          "winner": "11111111111111111111111111111111",
+          "session": "Ebm14z8unq18YEhyAg7DjShcD2Huie4mipCV4MDFCFVv"
+        },
+        "session": {
+          "challengeId": "1797906716913",
+          "status": 1,
+          "winner": "3xgQgGvuDszBB8XSX21X8XF7SFVU94aRCA28ejFMx89K",
+          "answerIsZero": true
+        },
+        "sessionOwner": "HFDCAw9X4o8tGP4BMffXTwzW4fjP9Xvv6hCJBGwyTtP1",
+        "vault": "1000",
+        "creatorTokens": "4000",
+        "winnerTokens": "4000"
+      },
+      "afterSubstitutionAttempts": {
+        "challenge": {
+          "challengeId": "1797906716913",
+          "creator": "FrD3NjeseBMDGET5UsKFMmL3MpSvrxJfwpqDxg5NzNdv",
+          "mint": "21pyNyGhQeiDLrjNrA3yQ96p5zD9DbGoq2eY4jBA6zdt",
+          "vault": "BMciHeQTCRfWoHRTKhci5rNiK1LjRUkU8LpCNAwpUU5M",
+          "expiresAt": "1797906806",
+          "prizeAmount": "1000",
+          "status": 2,
+          "statusName": "Settled",
+          "winner": "3xgQgGvuDszBB8XSX21X8XF7SFVU94aRCA28ejFMx89K",
+          "session": "Ebm14z8unq18YEhyAg7DjShcD2Huie4mipCV4MDFCFVv"
+        },
+        "session": {
+          "challengeId": "1797906716913",
+          "status": 1,
+          "winner": "3xgQgGvuDszBB8XSX21X8XF7SFVU94aRCA28ejFMx89K",
+          "answerIsZero": true
+        },
+        "sessionOwner": "HFDCAw9X4o8tGP4BMffXTwzW4fjP9Xvv6hCJBGwyTtP1",
+        "vault": "1000",
+        "creatorTokens": "4000",
+        "winnerTokens": "4000"
+      },
+      "afterClaim": {
+        "challenge": {
+          "challengeId": "1797906716913",
+          "creator": "FrD3NjeseBMDGET5UsKFMmL3MpSvrxJfwpqDxg5NzNdv",
+          "mint": "21pyNyGhQeiDLrjNrA3yQ96p5zD9DbGoq2eY4jBA6zdt",
+          "vault": "BMciHeQTCRfWoHRTKhci5rNiK1LjRUkU8LpCNAwpUU5M",
+          "expiresAt": "1797906806",
+          "prizeAmount": "1000",
+          "status": 3,
+          "statusName": "Claimed",
+          "winner": "3xgQgGvuDszBB8XSX21X8XF7SFVU94aRCA28ejFMx89K",
+          "session": "Ebm14z8unq18YEhyAg7DjShcD2Huie4mipCV4MDFCFVv"
+        },
+        "session": {
+          "challengeId": "1797906716913",
+          "status": 1,
+          "winner": "3xgQgGvuDszBB8XSX21X8XF7SFVU94aRCA28ejFMx89K",
+          "answerIsZero": true
+        },
+        "sessionOwner": "HFDCAw9X4o8tGP4BMffXTwzW4fjP9Xvv6hCJBGwyTtP1",
+        "vault": "0",
+        "creatorTokens": "4000",
+        "winnerTokens": "5000"
+      },
+      "signatures": {
+        "foreignSession": "2eJgfvNVMm1m1tSM6JpctdudvTPXopMSNT5hdd9oArMmdCHKnD2rgfW6B9uTvzCYp9aMXUE38GSE7tgXMJGFD4ri",
+        "finalize": "4BCNfoYySEkCt5oqGCKBymJwmDktZ4ztnXdqoxqz2PfdSzFF93Zg6hSHqkGF3GRQVsMoWx4CBUzaJqwn2TnFSANV",
+        "foreignVault": "kxq9JNneMNa6h12Nx8ifTif32wrHPzRimgJBfEhBkwV1gkxx4mQTo5hxhdBieMGVud3a9fpHLzZ7mzT8ES9GPb8",
+        "strangerClaim": "2RBjopbgwbniExBouJDBX86czr5LAPQ1vh1x6wxSHj2bK9KJEbu3zT8rCfKSn9vaKEfYrUEYFun5SjPhLGR6HVPA",
+        "duplicateFinalize": "eS88HMCxqZJV231qPTtEwLHRWjdYE5Sb4SvY3rWk9dbcNxQiEhFpALG34uVmG74zosGWmjATdYqTuh5hHcFdwqv",
+        "claim": "5esW2pZsGRZXMoD269FYWW9N7ayx4hwiDiX5CZUNPXdwe8rJsrAbk83KLc7KWbSohrJDBH977vSv8GejUq2e5eN6",
+        "duplicateFinalizeA": "4s5Esm6SKKENJhEoJc5DnnR61XxUERg55q5Yiv8XUxbFaX6eaS2TCBofHF1TKYn6PPoPKxVYZ6nhF5YCr4TbFiVY"
+      },
+      "errors": {
+        "foreignSession": 2006,
+        "foreignSessionLogs": "Program log: AnchorError caused by account: session. Error Code: ConstraintSeeds. Error Number: 2006. Error Message: A seeds constraint was violated.",
+        "foreignVault": 6008,
+        "strangerClaim": 6007,
+        "duplicateFinalize": 6004,
+        "duplicateClaimA": 6005,
+        "duplicateRefundB": 6004
+      },
+      "pass": true
+    }
+  },
+  "versions": {
+    "solana": "solana-cli 4.4.1 (src:5bb30402; feat:9fd5a0b5, client:Agave)",
+    "rustc": "rustc 1.100.0 (0ef1bc386 2026-11-09)",
+    "node": "v24.21.0",
+    "anchorCliDuringRun": "anchor-cli 0.31.1",
+    "web3": "1.98.4",
+    "splToken": "0.4.14"
+  },
+  "deployer": "FrD3NjeseBMDGET5UsKFMmL3MpSvrxJfwpqDxg5NzNdv",
+  "balanceBefore": 1128048171,
+  "winner": "3xgQgGvuDszBB8XSX21X8XF7SFVU94aRCA28ejFMx89K",
+  "stranger": "GNzYGnMDpcBRZRceHGZWvR9zgioy92dMXjcaJGiKjMz",
+  "mint": "21pyNyGhQeiDLrjNrA3yQ96p5zD9DbGoq2eY4jBA6zdt",
+  "creatorAta": "A7fASyseWAEyNwqcELSh5QM6kNxnB4YZ6hKwL1115UUc",
+  "winnerAta": "FAsfuAgQmp8T3naby3M22P4bTxjNiV2v3L4hRomti6Pk",
+  "challenges": {
+    "A": {
+      "challengeId": "1797906716905",
+      "challenge": "7fm5iwYr9FQpyaoy8iRybV6pF9X2hvvWfr2DEJkRVhBh",
+      "session": "EyFuePSbqnpJ1SHvmzZFWyCUB4EpPdpSSfNBC5rbsWJw",
+      "vault": "4tzp8SC9YWEvQ5LW1WiJjDuFkqx68ohWEmBgtB8rmtTP",
+      "vaultAuthority": "AEWV1zQ4LCHNNusuy19HrYoZQ8Liir6JCNDcK8gxf36g"
+    },
+    "B": {
+      "challengeId": "1797906716906",
+      "challenge": "FNZRbyyQkRb6XYkotu5wvE3UmuaqwXnWzj8pSfrkY6Bs",
+      "session": "FgcqnXSeWMDSSGjMzVW33dm7RP2PgMXBsPEGtZ3sfdFo",
+      "vault": "6KUb4xYpdLmbLJfTGxDw6pvh59zqASD1Xq5hCqcFZpC7",
+      "vaultAuthority": "WYnPfpmg3UUdXtzH3vDmssr1JzbdYcjgWKqH65TMVTB"
+    },
+    "C1": {
+      "challengeId": "1797906716907",
+      "challenge": "626uwSzHPYyEyvM9rB8N3iS1XftjRUw7rXPCDRfLB8nj",
+      "session": "5eiSQ1H5wjfsp6fxQa6yZsq9PqYDqkWHbEACvdqXSz1z",
+      "vault": "HEeEEwjKDPibqYGRsJr797VTPeXapojVCqs7XJDGzg8g",
+      "vaultAuthority": "HnnHmxte1X8QxBLNJCwm6nUWTWuW1c4rfm5fULDTGBCz"
+    },
+    "C2": {
+      "challengeId": "1797906716908",
+      "challenge": "4FBHJHvYmjeFS99MhvFCbwpFVNyKf1ewCHcusjYFnKFD",
+      "session": "HJRt4m3gzn5kK2Dq7XDeYXHPM1vMsaypeQmBgFvHmeZo",
+      "vault": "6ZGFHj56idZNt7dGZMSoxxaXAtcFg58q38miCRyEKTLV",
+      "vaultAuthority": "26PvwuJ51YvM6Ba8pP5TnhY37fTuksnAHasxm7AJrL7D"
+    },
+    "C3": {
+      "challengeId": "1797906716909",
+      "challenge": "3HfJr4uQNJe5SeM8n8wajq7SWcf3FX1JMYVdpj5ThRba",
+      "session": "H562WX3tExRipdn2E28U8NsPJayRj9pWNKreAMLevHfR",
+      "vault": "2rB7dx89DWDLiRUQF9HjapE4SxkSzrZAcEWgBpoNWXPN",
+      "vaultAuthority": "4q9NfSkzgDjiPwP9CvPNoAahf7hhvbgDtSYkW5gwJbjk"
+    },
+    "C4": {
+      "challengeId": "1797906716910",
+      "challenge": "4GnkjsPyXxrgno5sWUnxUAc2JA3jUwoCiFgL1Y9ajnCR",
+      "session": "9pJTo2LQJpEGMmpDrGbH8z6B3xeaxneWhYjFqT9J2SiR",
+      "vault": "SZaD57WnJBt35qSgypryu6vBbjty1hheCsJmvGxJV4x",
+      "vaultAuthority": "DdFkTwqpNv7AM3UX4K6f842tz4qFpEcFs5uAoLu8TyFE"
+    },
+    "D": {
+      "challengeId": "1797906716911",
+      "challenge": "8fFuGdp5NTnEXGdjcztL1LMkQxGcs6NDettht7hSSC5G",
+      "session": "84hEG6aTPy8D6H4sbYEfuePkTikeg9sBaJ8sj6SvxfF3",
+      "vault": "DPL4yN7UJFFYCVYvkuCDc1XYnsWXXkdS972prGx55ivY",
+      "vaultAuthority": "EMG3dgAj1dfVivpfAnxMKQuQUjXkyAs8QNsezX8N3d2n"
+    },
+    "E": {
+      "challengeId": "1797906716912",
+      "challenge": "6i3CxPp5Leoc1o1hyCFiLCBYf9TfXxKYNdF5N16kmjNm",
+      "session": "7ehUw2G7r9wPmeJ7r4bFhvNNw9ujeoQrfJ9wDgJcBzQY",
+      "vault": "juy9nzGxsPpawjdwHW5xfV2KpVB1jrz512fxbDFiaXM",
+      "vaultAuthority": "9Y89LEWBo31TMVc4pXW6TQvDA725obcpxNdFUVKAUsZY"
+    },
+    "F": {
+      "challengeId": "1797906716913",
+      "challenge": "5n7Z24LnxS585n5y1NJM5fqE4qogw2Z7v2yZ7AJogVRF",
+      "session": "Ebm14z8unq18YEhyAg7DjShcD2Huie4mipCV4MDFCFVv",
+      "vault": "BMciHeQTCRfWoHRTKhci5rNiK1LjRUkU8LpCNAwpUU5M",
+      "vaultAuthority": "7QozRFpWw4CvP7U19SW6VHDQtePAdA74PV5pV6ZiJLkn"
+    }
+  },
+  "expiresAt": "1797906806",
+  "clockAtPrepare": "1797906716",
+  "resumeNote": "First process exited on HTTP 429 after install F landed and before that step was written. Resume continues from the recorded challenges.",
+  "prepared": {
+    "A": {
+      "challenge": {
+        "challengeId": "1797906716905",
+        "creator": "FrD3NjeseBMDGET5UsKFMmL3MpSvrxJfwpqDxg5NzNdv",
+        "mint": "21pyNyGhQeiDLrjNrA3yQ96p5zD9DbGoq2eY4jBA6zdt",
+        "vault": "4tzp8SC9YWEvQ5LW1WiJjDuFkqx68ohWEmBgtB8rmtTP",
+        "expiresAt": "1797906806",
+        "prizeAmount": "1000",
+        "status": 1,
+        "statusName": "Active",
+        "winner": "11111111111111111111111111111111",
+        "session": "EyFuePSbqnpJ1SHvmzZFWyCUB4EpPdpSSfNBC5rbsWJw"
+      },
+      "session": {
+        "challengeId": "1797906716905",
+        "status": 1,
+        "winner": "3xgQgGvuDszBB8XSX21X8XF7SFVU94aRCA28ejFMx89K",
+        "answerIsZero": true
+      },
+      "sessionOwner": "HFDCAw9X4o8tGP4BMffXTwzW4fjP9Xvv6hCJBGwyTtP1",
+      "vault": "1000",
+      "creatorTokens": "0",
+      "winnerTokens": "0"
+    },
+    "B": {
+      "challenge": {
+        "challengeId": "1797906716906",
+        "creator": "FrD3NjeseBMDGET5UsKFMmL3MpSvrxJfwpqDxg5NzNdv",
+        "mint": "21pyNyGhQeiDLrjNrA3yQ96p5zD9DbGoq2eY4jBA6zdt",
+        "vault": "6KUb4xYpdLmbLJfTGxDw6pvh59zqASD1Xq5hCqcFZpC7",
+        "expiresAt": "1797906806",
+        "prizeAmount": "1000",
+        "status": 1,
+        "statusName": "Active",
+        "winner": "11111111111111111111111111111111",
+        "session": "FgcqnXSeWMDSSGjMzVW33dm7RP2PgMXBsPEGtZ3sfdFo"
+      },
+      "session": {
+        "challengeId": "1797906716906",
+        "status": 1,
+        "winner": "3xgQgGvuDszBB8XSX21X8XF7SFVU94aRCA28ejFMx89K",
+        "answerIsZero": true
+      },
+      "sessionOwner": "HFDCAw9X4o8tGP4BMffXTwzW4fjP9Xvv6hCJBGwyTtP1",
+      "vault": "1000",
+      "creatorTokens": "0",
+      "winnerTokens": "0"
+    },
+    "C1": {
+      "challenge": {
+        "challengeId": "1797906716907",
+        "creator": "FrD3NjeseBMDGET5UsKFMmL3MpSvrxJfwpqDxg5NzNdv",
+        "mint": "21pyNyGhQeiDLrjNrA3yQ96p5zD9DbGoq2eY4jBA6zdt",
+        "vault": "HEeEEwjKDPibqYGRsJr797VTPeXapojVCqs7XJDGzg8g",
+        "expiresAt": "1797906806",
+        "prizeAmount": "1000",
+        "status": 1,
+        "statusName": "Active",
+        "winner": "11111111111111111111111111111111",
+        "session": "5eiSQ1H5wjfsp6fxQa6yZsq9PqYDqkWHbEACvdqXSz1z"
+      },
+      "session": {
+        "challengeId": "1797906716907",
+        "status": 1,
+        "winner": "3xgQgGvuDszBB8XSX21X8XF7SFVU94aRCA28ejFMx89K",
+        "answerIsZero": true
+      },
+      "sessionOwner": "HFDCAw9X4o8tGP4BMffXTwzW4fjP9Xvv6hCJBGwyTtP1",
+      "vault": "1000",
+      "creatorTokens": "0",
+      "winnerTokens": "0"
+    },
+    "C2": {
+      "challenge": {
+        "challengeId": "1797906716908",
+        "creator": "FrD3NjeseBMDGET5UsKFMmL3MpSvrxJfwpqDxg5NzNdv",
+        "mint": "21pyNyGhQeiDLrjNrA3yQ96p5zD9DbGoq2eY4jBA6zdt",
+        "vault": "6ZGFHj56idZNt7dGZMSoxxaXAtcFg58q38miCRyEKTLV",
+        "expiresAt": "1797906806",
+        "prizeAmount": "1000",
+        "status": 1,
+        "statusName": "Active",
+        "winner": "11111111111111111111111111111111",
+        "session": "HJRt4m3gzn5kK2Dq7XDeYXHPM1vMsaypeQmBgFvHmeZo"
+      },
+      "session": {
+        "challengeId": "1797906716908",
+        "status": 1,
+        "winner": "3xgQgGvuDszBB8XSX21X8XF7SFVU94aRCA28ejFMx89K",
+        "answerIsZero": true
+      },
+      "sessionOwner": "HFDCAw9X4o8tGP4BMffXTwzW4fjP9Xvv6hCJBGwyTtP1",
+      "vault": "1000",
+      "creatorTokens": "0",
+      "winnerTokens": "0"
+    },
+    "C3": {
+      "challenge": {
+        "challengeId": "1797906716909",
+        "creator": "FrD3NjeseBMDGET5UsKFMmL3MpSvrxJfwpqDxg5NzNdv",
+        "mint": "21pyNyGhQeiDLrjNrA3yQ96p5zD9DbGoq2eY4jBA6zdt",
+        "vault": "2rB7dx89DWDLiRUQF9HjapE4SxkSzrZAcEWgBpoNWXPN",
+        "expiresAt": "1797906806",
+        "prizeAmount": "1000",
+        "status": 1,
+        "statusName": "Active",
+        "winner": "11111111111111111111111111111111",
+        "session": "H562WX3tExRipdn2E28U8NsPJayRj9pWNKreAMLevHfR"
+      },
+      "session": {
+        "challengeId": "1797906716909",
+        "status": 1,
+        "winner": "3xgQgGvuDszBB8XSX21X8XF7SFVU94aRCA28ejFMx89K",
+        "answerIsZero": true
+      },
+      "sessionOwner": "HFDCAw9X4o8tGP4BMffXTwzW4fjP9Xvv6hCJBGwyTtP1",
+      "vault": "1000",
+      "creatorTokens": "0",
+      "winnerTokens": "0"
+    },
+    "C4": {
+      "challenge": {
+        "challengeId": "1797906716910",
+        "creator": "FrD3NjeseBMDGET5UsKFMmL3MpSvrxJfwpqDxg5NzNdv",
+        "mint": "21pyNyGhQeiDLrjNrA3yQ96p5zD9DbGoq2eY4jBA6zdt",
+        "vault": "SZaD57WnJBt35qSgypryu6vBbjty1hheCsJmvGxJV4x",
+        "expiresAt": "1797906806",
+        "prizeAmount": "1000",
+        "status": 1,
+        "statusName": "Active",
+        "winner": "11111111111111111111111111111111",
+        "session": "9pJTo2LQJpEGMmpDrGbH8z6B3xeaxneWhYjFqT9J2SiR"
+      },
+      "session": {
+        "challengeId": "1797906716910",
+        "status": 1,
+        "winner": "3xgQgGvuDszBB8XSX21X8XF7SFVU94aRCA28ejFMx89K",
+        "answerIsZero": true
+      },
+      "sessionOwner": "HFDCAw9X4o8tGP4BMffXTwzW4fjP9Xvv6hCJBGwyTtP1",
+      "vault": "1000",
+      "creatorTokens": "0",
+      "winnerTokens": "0"
+    },
+    "D": {
+      "challenge": {
+        "challengeId": "1797906716911",
+        "creator": "FrD3NjeseBMDGET5UsKFMmL3MpSvrxJfwpqDxg5NzNdv",
+        "mint": "21pyNyGhQeiDLrjNrA3yQ96p5zD9DbGoq2eY4jBA6zdt",
+        "vault": "DPL4yN7UJFFYCVYvkuCDc1XYnsWXXkdS972prGx55ivY",
+        "expiresAt": "1797906806",
+        "prizeAmount": "1000",
+        "status": 1,
+        "statusName": "Active",
+        "winner": "11111111111111111111111111111111",
+        "session": "84hEG6aTPy8D6H4sbYEfuePkTikeg9sBaJ8sj6SvxfF3"
+      },
+      "session": {
+        "challengeId": "1797906716911",
+        "status": 1,
+        "winner": "3xgQgGvuDszBB8XSX21X8XF7SFVU94aRCA28ejFMx89K",
+        "answerIsZero": true
+      },
+      "sessionOwner": "HFDCAw9X4o8tGP4BMffXTwzW4fjP9Xvv6hCJBGwyTtP1",
+      "vault": "1000",
+      "creatorTokens": "0",
+      "winnerTokens": "0"
+    },
+    "E": {
+      "challenge": {
+        "challengeId": "1797906716912",
+        "creator": "FrD3NjeseBMDGET5UsKFMmL3MpSvrxJfwpqDxg5NzNdv",
+        "mint": "21pyNyGhQeiDLrjNrA3yQ96p5zD9DbGoq2eY4jBA6zdt",
+        "vault": "juy9nzGxsPpawjdwHW5xfV2KpVB1jrz512fxbDFiaXM",
+        "expiresAt": "1797906806",
+        "prizeAmount": "1000",
+        "status": 1,
+        "statusName": "Active",
+        "winner": "11111111111111111111111111111111",
+        "session": "7ehUw2G7r9wPmeJ7r4bFhvNNw9ujeoQrfJ9wDgJcBzQY"
+      },
+      "session": {
+        "challengeId": "1797906716912",
+        "status": 0,
+        "winner": "11111111111111111111111111111111",
+        "answerIsZero": true
+      },
+      "sessionOwner": "HFDCAw9X4o8tGP4BMffXTwzW4fjP9Xvv6hCJBGwyTtP1",
+      "vault": "1000",
+      "creatorTokens": "0",
+      "winnerTokens": "0"
+    },
+    "F": {
+      "challenge": {
+        "challengeId": "1797906716913",
+        "creator": "FrD3NjeseBMDGET5UsKFMmL3MpSvrxJfwpqDxg5NzNdv",
+        "mint": "21pyNyGhQeiDLrjNrA3yQ96p5zD9DbGoq2eY4jBA6zdt",
+        "vault": "BMciHeQTCRfWoHRTKhci5rNiK1LjRUkU8LpCNAwpUU5M",
+        "expiresAt": "1797906806",
+        "prizeAmount": "1000",
+        "status": 1,
+        "statusName": "Active",
+        "winner": "11111111111111111111111111111111",
+        "session": "Ebm14z8unq18YEhyAg7DjShcD2Huie4mipCV4MDFCFVv"
+      },
+      "session": {
+        "challengeId": "1797906716913",
+        "status": 1,
+        "winner": "3xgQgGvuDszBB8XSX21X8XF7SFVU94aRCA28ejFMx89K",
+        "answerIsZero": true
+      },
+      "sessionOwner": "HFDCAw9X4o8tGP4BMffXTwzW4fjP9Xvv6hCJBGwyTtP1",
+      "vault": "1000",
+      "creatorTokens": "0",
+      "winnerTokens": "0"
+    }
+  },
+  "clockAfterWait": "1797906985",
+  "results": [
+    {
+      "name": "deadline_before_expiry",
+      "pass": true
+    },
+    {
+      "name": "A_finalize_wins",
+      "pass": true
+    },
+    {
+      "name": "B_refund_wins",
+      "pass": true
+    },
+    {
+      "name": "C_concurrent",
+      "pass": true
+    },
+    {
+      "name": "D_atomic_reversion",
+      "pass": true
+    },
+    {
+      "name": "E_late_session",
+      "pass": true
+    },
+    {
+      "name": "F_duplicate_and_replay",
+      "pass": true
+    }
+  ],
+  "l1Verdict": "PASS",
+  "integratedTeeVerdict": "NOT TESTED",
+  "balanceAfter": 1128018171
+}

@@ -1,0 +1,58 @@
+{
+  "label": "CPI submit_guess while session is public, before seal",
+  "result": {
+    "context": {
+      "slot": 1114759232
+    },
+    "value": {
+      "accounts": null,
+      "err": {
+        "InstructionError": [
+          0,
+          {
+            "Custom": 6033
+          }
+        ]
+      },
+      "fee": null,
+      "innerInstructions": [
+        {
+          "index": 0,
+          "instructions": [
+            {
+              "accounts": [
+                "AtyJ5c41yFgx8VoksRdaFwVciGGMLHyS4CyzEuivY7xF",
+                "78qb5UEibxi67afg2knBCh4hCMTNoQd4qwpNpbQg3DEi",
+                "MagicContext1111111111111111111111111111111",
+                "Magic11111111111111111111111111111111111111",
+                "Sysvar1nstructions1111111111111111111111111"
+              ],
+              "data": "44C7mfm9YnhwEKfJASvxR9XzCPvVvyw89gUZVtCfnrmVRhe1Cu7yRpo",
+              "programId": "BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp",
+              "stackHeight": 2
+            }
+          ]
+        }
+      ],
+      "loadedAccountsDataSize": null,
+      "loadedAddresses": null,
+      "logs": [
+        "Program E4bKvhdGPML9ThT8ypCbhjWVmsPgius57sZYsLyokwem invoke [1]",
+        "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp invoke [2]",
+        "Program log: Instruction: SubmitGuess",
+        "Program log: AnchorError thrown in programs/m3-1-guess-guard/src/lib.rs:446. Error Code: NestedInvocation. Error Number: 6033. Error Message: instruction must be called at transaction level, not by another program.",
+        "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp consumed 10940 of 174406 compute units",
+        "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp failed: custom program error: 0x1791",
+        "Program E4bKvhdGPML9ThT8ypCbhjWVmsPgius57sZYsLyokwem consumed 36534 of 200000 compute units",
+        "Program E4bKvhdGPML9ThT8ypCbhjWVmsPgius57sZYsLyokwem failed: custom program error: 0x1791"
+      ],
+      "postBalances": null,
+      "postTokenBalances": null,
+      "preBalances": null,
+      "preTokenBalances": null,
+      "replacementBlockhash": null,
+      "returnData": null,
+      "unitsConsumed": 36534
+    }
+  }
+}

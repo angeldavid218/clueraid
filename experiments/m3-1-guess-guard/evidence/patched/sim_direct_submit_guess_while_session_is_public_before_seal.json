@@ -1,0 +1,29 @@
+{
+  "label": "direct submit_guess while session is public, before seal",
+  "result": {
+    "context": {
+      "slot": 1114759280
+    },
+    "value": {
+      "accounts": null,
+      "err": null,
+      "fee": null,
+      "innerInstructions": [],
+      "loadedAccountsDataSize": null,
+      "loadedAddresses": null,
+      "logs": [
+        "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp invoke [1]",
+        "Program log: Instruction: SubmitGuess",
+        "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp consumed 12970 of 200000 compute units",
+        "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp success"
+      ],
+      "postBalances": null,
+      "postTokenBalances": null,
+      "preBalances": null,
+      "preTokenBalances": null,
+      "replacementBlockhash": null,
+      "returnData": null,
+      "unitsConsumed": 12970
+    }
+  }
+}

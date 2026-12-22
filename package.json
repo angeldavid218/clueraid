@@ -1,0 +1,13 @@
+{
+  "name": "clueraid",
+  "private": true,
+  "description": "ClueRaid — Crack the Clues. Claim the Prize.",
+  "scripts": {
+    "dev": "npm --prefix apps/web run dev",
+    "build": "npm --prefix apps/web run build",
+    "start": "npm --prefix apps/web run start",
+    "lint": "npm --prefix apps/web run lint",
+    "typecheck": "npm --prefix apps/web run typecheck",
+    "test": "npm --prefix apps/web test"
+  }
+}

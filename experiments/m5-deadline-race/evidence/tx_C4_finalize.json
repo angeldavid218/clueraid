@@ -1,0 +1,98 @@
+{
+  "blockTime": 1797906894,
+  "meta": {
+    "computeUnitsConsumed": 10352,
+    "costUnits": 11725,
+    "err": {
+      "InstructionError": [
+        1,
+        {
+          "Custom": 6004
+        }
+      ]
+    },
+    "fee": 5000,
+    "innerInstructions": [],
+    "loadedAddresses": {
+      "readonly": [],
+      "writable": []
+    },
+    "logMessages": [
+      "Program ComputeBudget111111111111111111111111111111 invoke [1]",
+      "Program ComputeBudget111111111111111111111111111111 success",
+      "Program HFDCAw9X4o8tGP4BMffXTwzW4fjP9Xvv6hCJBGwyTtP1 invoke [1]",
+      "Program log: Instruction: Finalize",
+      "Program log: AnchorError thrown in programs/m5-deadline-race/src/lib.rs:107. Error Code: NotActive. Error Number: 6004. Error Message: challenge is not active.",
+      "Program HFDCAw9X4o8tGP4BMffXTwzW4fjP9Xvv6hCJBGwyTtP1 consumed 10202 of 399850 compute units",
+      "Program HFDCAw9X4o8tGP4BMffXTwzW4fjP9Xvv6hCJBGwyTtP1 failed: custom program error: 0x1774"
+    ],
+    "postBalances": [
+      1128053171,
+      829150,
+      623150,
+      1,
+      422300
+    ],
+    "postTokenBalances": [],
+    "preBalances": [
+      1128058171,
+      829150,
+      623150,
+      1,
+      422300
+    ],
+    "preTokenBalances": [],
+    "rewards": [],
+    "status": {
+      "Err": {
+        "InstructionError": [
+          1,
+          {
+            "Custom": 6004
+          }
+        ]
+      }
+    }
+  },
+  "slot": 535714833,
+  "transaction": {
+    "message": {
+      "accountKeys": [
+        "FrD3NjeseBMDGET5UsKFMmL3MpSvrxJfwpqDxg5NzNdv",
+        "4GnkjsPyXxrgno5sWUnxUAc2JA3jUwoCiFgL1Y9ajnCR",
+        "9pJTo2LQJpEGMmpDrGbH8z6B3xeaxneWhYjFqT9J2SiR",
+        "ComputeBudget111111111111111111111111111111",
+        "HFDCAw9X4o8tGP4BMffXTwzW4fjP9Xvv6hCJBGwyTtP1"
+      ],
+      "header": {
+        "numReadonlySignedAccounts": 0,
+        "numReadonlyUnsignedAccounts": 3,
+        "numRequiredSignatures": 1
+      },
+      "instructions": [
+        {
+          "accounts": [],
+          "data": "HMypLP",
+          "programIdIndex": 3,
+          "stackHeight": 1
+        },
+        {
+          "accounts": [
+            0,
+            1,
+            2
+          ],
+          "data": "N9SwvhQTmPSgLYkV7yjaET",
+          "programIdIndex": 4,
+          "stackHeight": 1
+        }
+      ],
+      "recentBlockhash": "3ACfTqRGpzHVUeN1MoYiCq9UXLx3hTfvuB2ENmv1sPXt"
+    },
+    "signatures": [
+      "43Nnr9gJqskZjogUfCQ3nBCbqE8UM4SNqHzPHiVgeosuCHkJbYqRnSS9Xz2hBjFLxiQPgmDDGTGjqM5HKD5w9RaH"
+    ]
+  },
+  "transactionIndex": 2,
+  "version": "legacy"
+}

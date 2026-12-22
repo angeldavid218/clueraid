@@ -1,0 +1,102 @@
+{
+  "blockTime": 1797907030,
+  "meta": {
+    "computeUnitsConsumed": 10621,
+    "costUnits": 11994,
+    "err": {
+      "InstructionError": [
+        1,
+        {
+          "Custom": 2006
+        }
+      ]
+    },
+    "fee": 5000,
+    "innerInstructions": [],
+    "loadedAddresses": {
+      "readonly": [],
+      "writable": []
+    },
+    "logMessages": [
+      "Program ComputeBudget111111111111111111111111111111 invoke [1]",
+      "Program ComputeBudget111111111111111111111111111111 success",
+      "Program HFDCAw9X4o8tGP4BMffXTwzW4fjP9Xvv6hCJBGwyTtP1 invoke [1]",
+      "Program log: Instruction: Finalize",
+      "Program log: AnchorError caused by account: session. Error Code: ConstraintSeeds. Error Number: 2006. Error Message: A seeds constraint was violated.",
+      "Program log: Left:",
+      "Program log: FgcqnXSeWMDSSGjMzVW33dm7RP2PgMXBsPEGtZ3sfdFo",
+      "Program log: Right:",
+      "Program log: CQGanYAWuyPkgU6MwJ5viMBLMb3447DTQaokYAYokhwN",
+      "Program HFDCAw9X4o8tGP4BMffXTwzW4fjP9Xvv6hCJBGwyTtP1 consumed 10471 of 399850 compute units",
+      "Program HFDCAw9X4o8tGP4BMffXTwzW4fjP9Xvv6hCJBGwyTtP1 failed: custom program error: 0x7d6"
+    ],
+    "postBalances": [
+      1128028171,
+      829150,
+      1,
+      623150,
+      422300
+    ],
+    "postTokenBalances": [],
+    "preBalances": [
+      1128033171,
+      829150,
+      1,
+      623150,
+      422300
+    ],
+    "preTokenBalances": [],
+    "rewards": [],
+    "status": {
+      "Err": {
+        "InstructionError": [
+          1,
+          {
+            "Custom": 2006
+          }
+        ]
+      }
+    }
+  },
+  "slot": 535715396,
+  "transaction": {
+    "message": {
+      "accountKeys": [
+        "FrD3NjeseBMDGET5UsKFMmL3MpSvrxJfwpqDxg5NzNdv",
+        "5n7Z24LnxS585n5y1NJM5fqE4qogw2Z7v2yZ7AJogVRF",
+        "ComputeBudget111111111111111111111111111111",
+        "FgcqnXSeWMDSSGjMzVW33dm7RP2PgMXBsPEGtZ3sfdFo",
+        "HFDCAw9X4o8tGP4BMffXTwzW4fjP9Xvv6hCJBGwyTtP1"
+      ],
+      "header": {
+        "numReadonlySignedAccounts": 0,
+        "numReadonlyUnsignedAccounts": 3,
+        "numRequiredSignatures": 1
+      },
+      "instructions": [
+        {
+          "accounts": [],
+          "data": "HMypLP",
+          "programIdIndex": 2,
+          "stackHeight": 1
+        },
+        {
+          "accounts": [
+            0,
+            1,
+            3
+          ],
+          "data": "N9SwvhQTmPSgqemXYSDQ31",
+          "programIdIndex": 4,
+          "stackHeight": 1
+        }
+      ],
+      "recentBlockhash": "pHCcvPBVFoxEXiEyUSxY772ZhN49YkbobZKUkVgtHiv"
+    },
+    "signatures": [
+      "2eJgfvNVMm1m1tSM6JpctdudvTPXopMSNT5hdd9oArMmdCHKnD2rgfW6B9uTvzCYp9aMXUE38GSE7tgXMJGFD4ri"
+    ]
+  },
+  "transactionIndex": 11,
+  "version": "legacy"
+}

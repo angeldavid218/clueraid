@@ -1,0 +1,99 @@
+{
+  "blockTime": 1797888120,
+  "meta": {
+    "computeUnitsConsumed": 6011,
+    "costUnits": 7400,
+    "err": {
+      "InstructionError": [
+        1,
+        {
+          "Custom": 6016
+        }
+      ]
+    },
+    "fee": 5000,
+    "innerInstructions": [],
+    "loadedAddresses": {
+      "readonly": [],
+      "writable": []
+    },
+    "logMessages": [
+      "Program ComputeBudget111111111111111111111111111111 invoke [1]",
+      "Program ComputeBudget111111111111111111111111111111 success",
+      "Program GQkqkJcNqLsLBBDSUXVwTpzHQPxMhtmUNNBRuP9tCbUT invoke [1]",
+      "Program log: Instruction: ExperimentalMagicContextProbe",
+      "Program log: AnchorError thrown in programs/m2-forge/src/lib.rs:261. Error Code: MagicContextRejected. Error Number: 6016. Error Message: magic context is not owned by the magic program.",
+      "Program GQkqkJcNqLsLBBDSUXVwTpzHQPxMhtmUNNBRuP9tCbUT consumed 5861 of 1399850 compute units",
+      "Program GQkqkJcNqLsLBBDSUXVwTpzHQPxMhtmUNNBRuP9tCbUT failed: custom program error: 0x1780"
+    ],
+    "postBalances": [
+      923547148,
+      1256600,
+      1,
+      422300,
+      0
+    ],
+    "postTokenBalances": [],
+    "preBalances": [
+      923552148,
+      1256600,
+      1,
+      422300,
+      0
+    ],
+    "preTokenBalances": [],
+    "rewards": [],
+    "status": {
+      "Err": {
+        "InstructionError": [
+          1,
+          {
+            "Custom": 6016
+          }
+        ]
+      }
+    }
+  },
+  "slot": 535636410,
+  "transaction": {
+    "message": {
+      "header": {
+        "numReadonlySignedAccounts": 0,
+        "numReadonlyUnsignedAccounts": 3,
+        "numRequiredSignatures": 1
+      },
+      "accountKeys": [
+        "FrD3NjeseBMDGET5UsKFMmL3MpSvrxJfwpqDxg5NzNdv",
+        "EBKG1ZuChWuNF7oQB5aGWjDJviBCFMDxQSMoKj54oM7F",
+        "ComputeBudget111111111111111111111111111111",
+        "GQkqkJcNqLsLBBDSUXVwTpzHQPxMhtmUNNBRuP9tCbUT",
+        "MagicContext1111111111111111111111111111111"
+      ],
+      "recentBlockhash": "HG4ZZx4z3nm6L9pLGdrFD7ptcosBerG3oRUNgRYghXUc",
+      "instructions": [
+        {
+          "accounts": [],
+          "data": "K1FDJ7",
+          "programIdIndex": 2,
+          "stackHeight": 1
+        },
+        {
+          "accounts": [
+            0,
+            1,
+            4
+          ],
+          "data": "5oKxMMoQJk3YxgUKpUcMao",
+          "programIdIndex": 3,
+          "stackHeight": 1
+        }
+      ],
+      "indexToProgramIds": {}
+    },
+    "signatures": [
+      "55sf8TG2CmZtPD8H4KaNj8ZTw9PpLyVXbE2N6fA72urtvRY6DfV9xut5Qqk7dnt2UsSjWPV47VKRdEsk5sZrYnKy"
+    ]
+  },
+  "transactionIndex": 4,
+  "version": "legacy"
+}

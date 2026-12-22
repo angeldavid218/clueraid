@@ -1,0 +1,530 @@
+{
+  "startedAt": "2026-12-19T03:28:27.955Z",
+  "steps": [
+    {
+      "label": "retry undelegate chal1",
+      "ok": false,
+      "message": "Simulation failed. \nMessage: transaction verification error: Error processing Instruction 1: custom program error: 0xbbf. \n\nCatch the `SendTransactionError` and call `getLogs()` on it for full details.",
+      "logs": []
+    },
+    {
+      "label": "forged winner",
+      "ok": false,
+      "message": "Simulation failed. \nMessage: Transaction simulation failed: Error processing Instruction 1: custom program error: 0xbbf. \nLogs: \n[\n  \"Program ComputeBudget111111111111111111111111111111 success\",\n  \"Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC invoke [1]\",\n  \"Program log: Instruction: Claim\",\n  \"Program log: AnchorError caused by account: result. Error Code: AccountOwnedByWrongProgram. Error Number: 3007. Error Message: The given account is owned by a different program than expected.\",\n  \"Program log: Left:\",\n  \"Program log: DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh\",\n  \"Program log: Right:\",\n  \"Program log: 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC\",\n  \"Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC consumed 4855 of 799850 compute units\",\n  \"Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC failed: custom program error: 0xbbf\"\n]. \nCatch the `SendTransactionError` ",
+      "logs": [
+        "Program ComputeBudget111111111111111111111111111111 invoke [1]",
+        "Program ComputeBudget111111111111111111111111111111 success",
+        "Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC invoke [1]",
+        "Program log: Instruction: Claim",
+        "Program log: AnchorError caused by account: result. Error Code: AccountOwnedByWrongProgram. Error Number: 3007. Error Message: The given account is owned by a different program than expected.",
+        "Program log: Left:",
+        "Program log: DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh",
+        "Program log: Right:",
+        "Program log: 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC",
+        "Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC consumed 4855 of 799850 compute units",
+        "Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC failed: custom program error: 0xbbf"
+      ]
+    },
+    {
+      "label": "substitute result",
+      "ok": false,
+      "message": "Simulation failed. \nMessage: Transaction simulation failed: Error processing Instruction 1: custom program error: 0xbbf. \nLogs: \n[\n  \"Program ComputeBudget111111111111111111111111111111 success\",\n  \"Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC invoke [1]\",\n  \"Program log: Instruction: Claim\",\n  \"Program log: AnchorError caused by account: result. Error Code: AccountOwnedByWrongProgram. Error Number: 3007. Error Message: The given account is owned by a different program than expected.\",\n  \"Program log: Left:\",\n  \"Program log: DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh\",\n  \"Program log: Right:\",\n  \"Program log: 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC\",\n  \"Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC consumed 4855 of 799850 compute units\",\n  \"Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC failed: custom program error: 0xbbf\"\n]. \nCatch the `SendTransactionError` ",
+      "logs": [
+        "Program ComputeBudget111111111111111111111111111111 invoke [1]",
+        "Program ComputeBudget111111111111111111111111111111 success",
+        "Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC invoke [1]",
+        "Program log: Instruction: Claim",
+        "Program log: AnchorError caused by account: result. Error Code: AccountOwnedByWrongProgram. Error Number: 3007. Error Message: The given account is owned by a different program than expected.",
+        "Program log: Left:",
+        "Program log: DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh",
+        "Program log: Right:",
+        "Program log: 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC",
+        "Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC consumed 4855 of 799850 compute units",
+        "Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC failed: custom program error: 0xbbf"
+      ]
+    },
+    {
+      "label": "unauthorized account",
+      "ok": false,
+      "message": "Simulation failed. \nMessage: Transaction simulation failed: Error processing Instruction 1: custom program error: 0xbbf. \nLogs: \n[\n  \"Program ComputeBudget111111111111111111111111111111 success\",\n  \"Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC invoke [1]\",\n  \"Program log: Instruction: Claim\",\n  \"Program log: AnchorError caused by account: result. Error Code: AccountOwnedByWrongProgram. Error Number: 3007. Error Message: The given account is owned by a different program than expected.\",\n  \"Program log: Left:\",\n  \"Program log: TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA\",\n  \"Program log: Right:\",\n  \"Program log: 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC\",\n  \"Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC consumed 4663 of 799850 compute units\",\n  \"Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC failed: custom program error: 0xbbf\"\n]. \nCatch the `SendTransactionError` a",
+      "logs": [
+        "Program ComputeBudget111111111111111111111111111111 invoke [1]",
+        "Program ComputeBudget111111111111111111111111111111 success",
+        "Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC invoke [1]",
+        "Program log: Instruction: Claim",
+        "Program log: AnchorError caused by account: result. Error Code: AccountOwnedByWrongProgram. Error Number: 3007. Error Message: The given account is owned by a different program than expected.",
+        "Program log: Left:",
+        "Program log: TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+        "Program log: Right:",
+        "Program log: 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC",
+        "Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC consumed 4663 of 799850 compute units",
+        "Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC failed: custom program error: 0xbbf"
+      ]
+    },
+    {
+      "label": "reuse against chal4 vault",
+      "ok": false,
+      "message": "Simulation failed. \nMessage: Transaction simulation failed: Error processing Instruction 1: custom program error: 0xbbf. \nLogs: \n[\n  \"Program ComputeBudget111111111111111111111111111111 success\",\n  \"Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC invoke [1]\",\n  \"Program log: Instruction: Claim\",\n  \"Program log: AnchorError caused by account: result. Error Code: AccountOwnedByWrongProgram. Error Number: 3007. Error Message: The given account is owned by a different program than expected.\",\n  \"Program log: Left:\",\n  \"Program log: DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh\",\n  \"Program log: Right:\",\n  \"Program log: 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC\",\n  \"Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC consumed 4855 of 799850 compute units\",\n  \"Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC failed: custom program error: 0xbbf\"\n]. \nCatch the `SendTransactionError` ",
+      "logs": [
+        "Program ComputeBudget111111111111111111111111111111 invoke [1]",
+        "Program ComputeBudget111111111111111111111111111111 success",
+        "Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC invoke [1]",
+        "Program log: Instruction: Claim",
+        "Program log: AnchorError caused by account: result. Error Code: AccountOwnedByWrongProgram. Error Number: 3007. Error Message: The given account is owned by a different program than expected.",
+        "Program log: Left:",
+        "Program log: DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh",
+        "Program log: Right:",
+        "Program log: 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC",
+        "Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC consumed 4855 of 799850 compute units",
+        "Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC failed: custom program error: 0xbbf"
+      ]
+    },
+    {
+      "label": "claim and refund same tx",
+      "ok": false,
+      "message": "Simulation failed. \nMessage: Transaction simulation failed: Error processing Instruction 1: custom program error: 0xbbf. \nLogs: \n[\n  \"Program ComputeBudget111111111111111111111111111111 success\",\n  \"Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC invoke [1]\",\n  \"Program log: Instruction: Claim\",\n  \"Program log: AnchorError caused by account: result. Error Code: AccountOwnedByWrongProgram. Error Number: 3007. Error Message: The given account is owned by a different program than expected.\",\n  \"Program log: Left:\",\n  \"Program log: DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh\",\n  \"Program log: Right:\",\n  \"Program log: 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC\",\n  \"Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC consumed 4855 of 799850 compute units\",\n  \"Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC failed: custom program error: 0xbbf\"\n]. \nCatch the `SendTransactionError` ",
+      "logs": [
+        "Program ComputeBudget111111111111111111111111111111 invoke [1]",
+        "Program ComputeBudget111111111111111111111111111111 success",
+        "Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC invoke [1]",
+        "Program log: Instruction: Claim",
+        "Program log: AnchorError caused by account: result. Error Code: AccountOwnedByWrongProgram. Error Number: 3007. Error Message: The given account is owned by a different program than expected.",
+        "Program log: Left:",
+        "Program log: DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh",
+        "Program log: Right:",
+        "Program log: 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC",
+        "Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC consumed 4855 of 799850 compute units",
+        "Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC failed: custom program error: 0xbbf"
+      ]
+    },
+    {
+      "label": "refund settled",
+      "ok": false,
+      "message": "Simulation failed. \nMessage: Transaction simulation failed: Error processing Instruction 1: custom program error: 0xbbf. \nLogs: \n[\n  \"Program ComputeBudget111111111111111111111111111111 success\",\n  \"Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC invoke [1]\",\n  \"Program log: Instruction: Refund\",\n  \"Program log: AnchorError caused by account: result. Error Code: AccountOwnedByWrongProgram. Error Number: 3007. Error Message: The given account is owned by a different program than expected.\",\n  \"Program log: Left:\",\n  \"Program log: DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh\",\n  \"Program log: Right:\",\n  \"Program log: 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC\",\n  \"Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC consumed 4664 of 799850 compute units\",\n  \"Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC failed: custom program error: 0xbbf\"\n]. \nCatch the `SendTransactionError`",
+      "logs": [
+        "Program ComputeBudget111111111111111111111111111111 invoke [1]",
+        "Program ComputeBudget111111111111111111111111111111 success",
+        "Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC invoke [1]",
+        "Program log: Instruction: Refund",
+        "Program log: AnchorError caused by account: result. Error Code: AccountOwnedByWrongProgram. Error Number: 3007. Error Message: The given account is owned by a different program than expected.",
+        "Program log: Left:",
+        "Program log: DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh",
+        "Program log: Right:",
+        "Program log: 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC",
+        "Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC consumed 4664 of 799850 compute units",
+        "Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC failed: custom program error: 0xbbf"
+      ]
+    },
+    {
+      "label": "valid claim",
+      "ok": false,
+      "message": "Simulation failed. \nMessage: Transaction simulation failed: Error processing Instruction 1: custom program error: 0xbbf. \nLogs: \n[\n  \"Program ComputeBudget111111111111111111111111111111 success\",\n  \"Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC invoke [1]\",\n  \"Program log: Instruction: Claim\",\n  \"Program log: AnchorError caused by account: result. Error Code: AccountOwnedByWrongProgram. Error Number: 3007. Error Message: The given account is owned by a different program than expected.\",\n  \"Program log: Left:\",\n  \"Program log: DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh\",\n  \"Program log: Right:\",\n  \"Program log: 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC\",\n  \"Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC consumed 4855 of 799850 compute units\",\n  \"Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC failed: custom program error: 0xbbf\"\n]. \nCatch the `SendTransactionError` ",
+      "logs": [
+        "Program ComputeBudget111111111111111111111111111111 invoke [1]",
+        "Program ComputeBudget111111111111111111111111111111 success",
+        "Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC invoke [1]",
+        "Program log: Instruction: Claim",
+        "Program log: AnchorError caused by account: result. Error Code: AccountOwnedByWrongProgram. Error Number: 3007. Error Message: The given account is owned by a different program than expected.",
+        "Program log: Left:",
+        "Program log: DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh",
+        "Program log: Right:",
+        "Program log: 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC",
+        "Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC consumed 4855 of 799850 compute units",
+        "Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC failed: custom program error: 0xbbf"
+      ]
+    },
+    {
+      "label": "claim twice",
+      "ok": false,
+      "message": "Simulation failed. \nMessage: Transaction simulation failed: Error processing Instruction 1: custom program error: 0xbbf. \nLogs: \n[\n  \"Program ComputeBudget111111111111111111111111111111 success\",\n  \"Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC invoke [1]\",\n  \"Program log: Instruction: Claim\",\n  \"Program log: AnchorError caused by account: result. Error Code: AccountOwnedByWrongProgram. Error Number: 3007. Error Message: The given account is owned by a different program than expected.\",\n  \"Program log: Left:\",\n  \"Program log: DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh\",\n  \"Program log: Right:\",\n  \"Program log: 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC\",\n  \"Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC consumed 4855 of 799850 compute units\",\n  \"Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC failed: custom program error: 0xbbf\"\n]. \nCatch the `SendTransactionError` ",
+      "logs": [
+        "Program ComputeBudget111111111111111111111111111111 invoke [1]",
+        "Program ComputeBudget111111111111111111111111111111 success",
+        "Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC invoke [1]",
+        "Program log: Instruction: Claim",
+        "Program log: AnchorError caused by account: result. Error Code: AccountOwnedByWrongProgram. Error Number: 3007. Error Message: The given account is owned by a different program than expected.",
+        "Program log: Left:",
+        "Program log: DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh",
+        "Program log: Right:",
+        "Program log: 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC",
+        "Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC consumed 4855 of 799850 compute units",
+        "Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC failed: custom program error: 0xbbf"
+      ]
+    },
+    {
+      "label": "refund after claim",
+      "ok": false,
+      "message": "Simulation failed. \nMessage: Transaction simulation failed: Error processing Instruction 1: custom program error: 0xbbf. \nLogs: \n[\n  \"Program ComputeBudget111111111111111111111111111111 success\",\n  \"Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC invoke [1]\",\n  \"Program log: Instruction: Refund\",\n  \"Program log: AnchorError caused by account: result. Error Code: AccountOwnedByWrongProgram. Error Number: 3007. Error Message: The given account is owned by a different program than expected.\",\n  \"Program log: Left:\",\n  \"Program log: DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh\",\n  \"Program log: Right:\",\n  \"Program log: 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC\",\n  \"Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC consumed 4664 of 799850 compute units\",\n  \"Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC failed: custom program error: 0xbbf\"\n]. \nCatch the `SendTransactionError`",
+      "logs": [
+        "Program ComputeBudget111111111111111111111111111111 invoke [1]",
+        "Program ComputeBudget111111111111111111111111111111 success",
+        "Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC invoke [1]",
+        "Program log: Instruction: Refund",
+        "Program log: AnchorError caused by account: result. Error Code: AccountOwnedByWrongProgram. Error Number: 3007. Error Message: The given account is owned by a different program than expected.",
+        "Program log: Left:",
+        "Program log: DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh",
+        "Program log: Right:",
+        "Program log: 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC",
+        "Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC consumed 4664 of 799850 compute units",
+        "Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC failed: custom program error: 0xbbf"
+      ]
+    },
+    {
+      "label": "init forge challenge",
+      "ok": true,
+      "signature": "5X6NRY8f5ym7KnQ4EqMP5dBbNp8DbLHY9qFhvhH2TBZGrqgK2ZDCM9UmJZv3q9Kdr9H3pXNEeVMdV2pT8qwj6sQg"
+    },
+    {
+      "label": "forge seal",
+      "ok": true,
+      "signature": "2tcfDZz9HLMhE1ooiJR1if6suw8enEtV6XPv9KFRCUgYnWdKeCvYH5JFYd2Lkgmiibn7MgEszFFbYeyvtt2ThNiG"
+    },
+    {
+      "label": "forge guess",
+      "ok": true,
+      "signature": "2wwFMb48BiYg51BkQhSArQG3Pw735CHdVciijKDXWJ2c7GZuUeuKKhe5CXMeUK9UAB58uw3U7ycHwoWaewCxoJvh"
+    },
+    {
+      "label": "forge sanitize",
+      "ok": true,
+      "signature": "3xn2AMki2RjesW1rBdUfAdgz9LLcAA2hhBTg6Z4uM6kahe3ygSEzpWuGMLRN9DMM2WFiVENxN6t5yFeSiM26Dmsp"
+    },
+    {
+      "label": "forge claim without tee",
+      "ok": true,
+      "signature": "3NGkctdhSao7k3wZe4XnQ7nGDqA7yvu8PuupSMxqza92mRfpBQgvR2ZxR5beKbAD3s8vuPFkDPK6dD7Ata49gjDq"
+    },
+    {
+      "label": "init and delegate same tx",
+      "ok": true,
+      "signature": "22vpnoZmsaaMHEq7Zoe4DKCkjrxYBpEAMSXtA2XcKH5Bq3ZyFZYui7Cg6Sy7y8TJc5syqKajGMAbUoyVHsmXEJWf"
+    },
+    {
+      "label": "seal on L1 after atomic delegate",
+      "ok": false,
+      "message": "Simulation failed. \nMessage: Transaction simulation failed: Error processing Instruction 1: custom program error: 0xbbf. \nLogs: \n[\n  \"Program ComputeBudget111111111111111111111111111111 success\",\n  \"Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC invoke [1]\",\n  \"Program log: Instruction: SealAnswer\",\n  \"Program log: AnchorError caused by account: result. Error Code: AccountOwnedByWrongProgram. Error Number: 3007. Error Message: The given account is owned by a different program than expected.\",\n  \"Program log: Left:\",\n  \"Program log: DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh\",\n  \"Program log: Right:\",\n  \"Program log: 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC\",\n  \"Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC consumed 2962 of 799850 compute units\",\n  \"Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC failed: custom program error: 0xbbf\"\n]. \nCatch the `SendTransactionEr",
+      "logs": [
+        "Program ComputeBudget111111111111111111111111111111 invoke [1]",
+        "Program ComputeBudget111111111111111111111111111111 success",
+        "Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC invoke [1]",
+        "Program log: Instruction: SealAnswer",
+        "Program log: AnchorError caused by account: result. Error Code: AccountOwnedByWrongProgram. Error Number: 3007. Error Message: The given account is owned by a different program than expected.",
+        "Program log: Left:",
+        "Program log: DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh",
+        "Program log: Right:",
+        "Program log: 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC",
+        "Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC consumed 2962 of 799850 compute units",
+        "Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC failed: custom program error: 0xbbf"
+      ]
+    }
+  ],
+  "chal1Account": {
+    "owner": "DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh",
+    "len": 187,
+    "status": 1,
+    "origin": 0,
+    "winner": "EJUB1wQQJLF9bL1mGRrTFc4EvVNdDNGLSDsXFTy89Fr",
+    "answer": false,
+    "wrong": false
+  },
+  "chal1Sigs": [
+    {
+      "signature": "4ehy2qRXdazV67zyM97uc4TuCg7HbNKje9GLZH4sqxujjmq6TC7AfrprDkDB3FreGCLyTMuT8Hit4arDqUpLMCPG",
+      "found": true,
+      "err": null,
+      "hits": [],
+      "logs": [
+        "Program DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh invoke [1]",
+        "Program DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh consumed 1349 of 121000 compute units",
+        "Program DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh success",
+        "Program noopb9bkMVfRPU8AsbpTUg8AQkHtKwMYZiFUjNRtMmV invoke [1]",
+        "Program noopb9bkMVfRPU8AsbpTUg8AQkHtKwMYZiFUjNRtMmV consumed 97 of 119651 compute units",
+        "Program noopb9bkMVfRPU8AsbpTUg8AQkHtKwMYZiFUjNRtMmV success"
+      ],
+      "version": 1
+    },
+    {
+      "signature": "LHgmTNSaKJJz6biaFs2pwNcFuELESkSRCg73f1zZcCrPYYrv6kqdoNXcqMknxbDjWNpsMtAKnKLEf9AV5bFmJ8J",
+      "found": true,
+      "err": {
+        "InstructionError": [
+          1,
+          {
+            "Custom": 7
+          }
+        ]
+      },
+      "hits": [],
+      "logs": [
+        "Program DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh invoke [1]",
+        "Program DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh consumed 1349 of 241000 compute units",
+        "Program DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh success",
+        "Program DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh invoke [1]",
+        "Program 11111111111111111111111111111111 invoke [2]",
+        "Program 11111111111111111111111111111111 success",
+        "Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC invoke [2]",
+        "Program log: Instruction: ProcessUndelegation",
+        "Program 11111111111111111111111111111111 invoke [3]",
+        "Program 11111111111111111111111111111111 success",
+        "Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC consumed 9659 of 213213 compute units",
+        "Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC success",
+        "Program log: fast_process_instruction: InvalidAccountDataAfterCPI",
+        "Program DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh consumed 36897 of 239651 compute units",
+        "Program DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh failed: custom program error: 0x7"
+      ],
+      "version": 1
+    },
+    {
+      "signature": "5gwMtUqEEwqJqeBUGSXvs8nUfVVedyhWJrP1fM2wLvqhzrxiRcAmnEHy24ssCeGt7zQRoCn72B2i5uAxR3WGR8Hc",
+      "found": true,
+      "err": null,
+      "hits": [],
+      "logs": [
+        "Program ComputeBudget111111111111111111111111111111 invoke [1]",
+        "Program ComputeBudget111111111111111111111111111111 success",
+        "Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC invoke [1]",
+        "Program log: Instruction: Delegate",
+        "Program 11111111111111111111111111111111 invoke [2]",
+        "Program 11111111111111111111111111111111 success",
+        "Program 11111111111111111111111111111111 invoke [2]",
+        "Program 11111111111111111111111111111111 success",
+        "Program DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh invoke [2]",
+        "Program 11111111111111111111111111111111 invoke [3]",
+        "Program 11111111111111111111111111111111 success",
+        "Program 11111111111111111111111111111111 invoke [3]",
+        "Program 11111111111111111111111111111111 success",
+        "Program DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh consumed 16044 of 777046 compute units",
+        "Program DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh success",
+        "Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC consumed 39485 of 799850 compute units",
+        "Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC success"
+      ],
+      "version": "legacy"
+    },
+    {
+      "signature": "54hNDgAdmbhbwBUXHfbNRMm5NmNah2vBGnUTbJJesQ6Chtv4EAuZyVyGNjoh4nbRWzJz6cWQxA2z3hDFBBaLReSN",
+      "found": true,
+      "err": null,
+      "hits": [],
+      "logs": [
+        "Program ComputeBudget111111111111111111111111111111 invoke [1]",
+        "Program ComputeBudget111111111111111111111111111111 success",
+        "Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC invoke [1]",
+        "Program log: Instruction: Initialize",
+        "Program 11111111111111111111111111111111 invoke [2]",
+        "Program 11111111111111111111111111111111 success",
+        "Program 11111111111111111111111111111111 invoke [2]",
+        "Program 11111111111111111111111111111111 success",
+        "Program 11111111111111111111111111111111 invoke [2]",
+        "Program 11111111111111111111111111111111 success",
+        "Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC consumed 20980 of 799850 compute units",
+        "Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC success"
+      ],
+      "version": "legacy"
+    }
+  ],
+  "adversarial": {
+    "retry": {
+      "label": "retry undelegate chal1",
+      "ok": false,
+      "message": "Simulation failed. \nMessage: transaction verification error: Error processing Instruction 1: custom program error: 0xbbf. \n\nCatch the `SendTransactionError` and call `getLogs()` on it for full details.",
+      "logs": []
+    },
+    "forgedWinner": {
+      "label": "forged winner",
+      "ok": false,
+      "message": "Simulation failed. \nMessage: Transaction simulation failed: Error processing Instruction 1: custom program error: 0xbbf. \nLogs: \n[\n  \"Program ComputeBudget111111111111111111111111111111 success\",\n  \"Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC invoke [1]\",\n  \"Program log: Instruction: Claim\",\n  \"Program log: AnchorError caused by account: result. Error Code: AccountOwnedByWrongProgram. Error Number: 3007. Error Message: The given account is owned by a different program than expected.\",\n  \"Program log: Left:\",\n  \"Program log: DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh\",\n  \"Program log: Right:\",\n  \"Program log: 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC\",\n  \"Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC consumed 4855 of 799850 compute units\",\n  \"Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC failed: custom program error: 0xbbf\"\n]. \nCatch the `SendTransactionError` ",
+      "logs": [
+        "Program ComputeBudget111111111111111111111111111111 invoke [1]",
+        "Program ComputeBudget111111111111111111111111111111 success",
+        "Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC invoke [1]",
+        "Program log: Instruction: Claim",
+        "Program log: AnchorError caused by account: result. Error Code: AccountOwnedByWrongProgram. Error Number: 3007. Error Message: The given account is owned by a different program than expected.",
+        "Program log: Left:",
+        "Program log: DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh",
+        "Program log: Right:",
+        "Program log: 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC",
+        "Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC consumed 4855 of 799850 compute units",
+        "Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC failed: custom program error: 0xbbf"
+      ]
+    },
+    "substituted": {
+      "label": "substitute result",
+      "ok": false,
+      "message": "Simulation failed. \nMessage: Transaction simulation failed: Error processing Instruction 1: custom program error: 0xbbf. \nLogs: \n[\n  \"Program ComputeBudget111111111111111111111111111111 success\",\n  \"Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC invoke [1]\",\n  \"Program log: Instruction: Claim\",\n  \"Program log: AnchorError caused by account: result. Error Code: AccountOwnedByWrongProgram. Error Number: 3007. Error Message: The given account is owned by a different program than expected.\",\n  \"Program log: Left:\",\n  \"Program log: DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh\",\n  \"Program log: Right:\",\n  \"Program log: 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC\",\n  \"Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC consumed 4855 of 799850 compute units\",\n  \"Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC failed: custom program error: 0xbbf\"\n]. \nCatch the `SendTransactionError` ",
+      "logs": [
+        "Program ComputeBudget111111111111111111111111111111 invoke [1]",
+        "Program ComputeBudget111111111111111111111111111111 success",
+        "Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC invoke [1]",
+        "Program log: Instruction: Claim",
+        "Program log: AnchorError caused by account: result. Error Code: AccountOwnedByWrongProgram. Error Number: 3007. Error Message: The given account is owned by a different program than expected.",
+        "Program log: Left:",
+        "Program log: DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh",
+        "Program log: Right:",
+        "Program log: 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC",
+        "Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC consumed 4855 of 799850 compute units",
+        "Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC failed: custom program error: 0xbbf"
+      ]
+    },
+    "unauthorized": {
+      "label": "unauthorized account",
+      "ok": false,
+      "message": "Simulation failed. \nMessage: Transaction simulation failed: Error processing Instruction 1: custom program error: 0xbbf. \nLogs: \n[\n  \"Program ComputeBudget111111111111111111111111111111 success\",\n  \"Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC invoke [1]\",\n  \"Program log: Instruction: Claim\",\n  \"Program log: AnchorError caused by account: result. Error Code: AccountOwnedByWrongProgram. Error Number: 3007. Error Message: The given account is owned by a different program than expected.\",\n  \"Program log: Left:\",\n  \"Program log: TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA\",\n  \"Program log: Right:\",\n  \"Program log: 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC\",\n  \"Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC consumed 4663 of 799850 compute units\",\n  \"Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC failed: custom program error: 0xbbf\"\n]. \nCatch the `SendTransactionError` a",
+      "logs": [
+        "Program ComputeBudget111111111111111111111111111111 invoke [1]",
+        "Program ComputeBudget111111111111111111111111111111 success",
+        "Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC invoke [1]",
+        "Program log: Instruction: Claim",
+        "Program log: AnchorError caused by account: result. Error Code: AccountOwnedByWrongProgram. Error Number: 3007. Error Message: The given account is owned by a different program than expected.",
+        "Program log: Left:",
+        "Program log: TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+        "Program log: Right:",
+        "Program log: 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC",
+        "Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC consumed 4663 of 799850 compute units",
+        "Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC failed: custom program error: 0xbbf"
+      ]
+    },
+    "reuse": {
+      "label": "reuse against chal4 vault",
+      "ok": false,
+      "message": "Simulation failed. \nMessage: Transaction simulation failed: Error processing Instruction 1: custom program error: 0xbbf. \nLogs: \n[\n  \"Program ComputeBudget111111111111111111111111111111 success\",\n  \"Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC invoke [1]\",\n  \"Program log: Instruction: Claim\",\n  \"Program log: AnchorError caused by account: result. Error Code: AccountOwnedByWrongProgram. Error Number: 3007. Error Message: The given account is owned by a different program than expected.\",\n  \"Program log: Left:\",\n  \"Program log: DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh\",\n  \"Program log: Right:\",\n  \"Program log: 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC\",\n  \"Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC consumed 4855 of 799850 compute units\",\n  \"Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC failed: custom program error: 0xbbf\"\n]. \nCatch the `SendTransactionError` ",
+      "logs": [
+        "Program ComputeBudget111111111111111111111111111111 invoke [1]",
+        "Program ComputeBudget111111111111111111111111111111 success",
+        "Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC invoke [1]",
+        "Program log: Instruction: Claim",
+        "Program log: AnchorError caused by account: result. Error Code: AccountOwnedByWrongProgram. Error Number: 3007. Error Message: The given account is owned by a different program than expected.",
+        "Program log: Left:",
+        "Program log: DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh",
+        "Program log: Right:",
+        "Program log: 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC",
+        "Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC consumed 4855 of 799850 compute units",
+        "Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC failed: custom program error: 0xbbf"
+      ]
+    },
+    "both": {
+      "label": "claim and refund same tx",
+      "ok": false,
+      "message": "Simulation failed. \nMessage: Transaction simulation failed: Error processing Instruction 1: custom program error: 0xbbf. \nLogs: \n[\n  \"Program ComputeBudget111111111111111111111111111111 success\",\n  \"Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC invoke [1]\",\n  \"Program log: Instruction: Claim\",\n  \"Program log: AnchorError caused by account: result. Error Code: AccountOwnedByWrongProgram. Error Number: 3007. Error Message: The given account is owned by a different program than expected.\",\n  \"Program log: Left:\",\n  \"Program log: DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh\",\n  \"Program log: Right:\",\n  \"Program log: 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC\",\n  \"Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC consumed 4855 of 799850 compute units\",\n  \"Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC failed: custom program error: 0xbbf\"\n]. \nCatch the `SendTransactionError` ",
+      "logs": [
+        "Program ComputeBudget111111111111111111111111111111 invoke [1]",
+        "Program ComputeBudget111111111111111111111111111111 success",
+        "Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC invoke [1]",
+        "Program log: Instruction: Claim",
+        "Program log: AnchorError caused by account: result. Error Code: AccountOwnedByWrongProgram. Error Number: 3007. Error Message: The given account is owned by a different program than expected.",
+        "Program log: Left:",
+        "Program log: DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh",
+        "Program log: Right:",
+        "Program log: 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC",
+        "Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC consumed 4855 of 799850 compute units",
+        "Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC failed: custom program error: 0xbbf"
+      ]
+    },
+    "refundSettled": {
+      "label": "refund settled",
+      "ok": false,
+      "message": "Simulation failed. \nMessage: Transaction simulation failed: Error processing Instruction 1: custom program error: 0xbbf. \nLogs: \n[\n  \"Program ComputeBudget111111111111111111111111111111 success\",\n  \"Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC invoke [1]\",\n  \"Program log: Instruction: Refund\",\n  \"Program log: AnchorError caused by account: result. Error Code: AccountOwnedByWrongProgram. Error Number: 3007. Error Message: The given account is owned by a different program than expected.\",\n  \"Program log: Left:\",\n  \"Program log: DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh\",\n  \"Program log: Right:\",\n  \"Program log: 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC\",\n  \"Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC consumed 4664 of 799850 compute units\",\n  \"Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC failed: custom program error: 0xbbf\"\n]. \nCatch the `SendTransactionError`",
+      "logs": [
+        "Program ComputeBudget111111111111111111111111111111 invoke [1]",
+        "Program ComputeBudget111111111111111111111111111111 success",
+        "Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC invoke [1]",
+        "Program log: Instruction: Refund",
+        "Program log: AnchorError caused by account: result. Error Code: AccountOwnedByWrongProgram. Error Number: 3007. Error Message: The given account is owned by a different program than expected.",
+        "Program log: Left:",
+        "Program log: DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh",
+        "Program log: Right:",
+        "Program log: 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC",
+        "Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC consumed 4664 of 799850 compute units",
+        "Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC failed: custom program error: 0xbbf"
+      ]
+    },
+    "claim": {
+      "label": "valid claim",
+      "ok": false,
+      "message": "Simulation failed. \nMessage: Transaction simulation failed: Error processing Instruction 1: custom program error: 0xbbf. \nLogs: \n[\n  \"Program ComputeBudget111111111111111111111111111111 success\",\n  \"Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC invoke [1]\",\n  \"Program log: Instruction: Claim\",\n  \"Program log: AnchorError caused by account: result. Error Code: AccountOwnedByWrongProgram. Error Number: 3007. Error Message: The given account is owned by a different program than expected.\",\n  \"Program log: Left:\",\n  \"Program log: DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh\",\n  \"Program log: Right:\",\n  \"Program log: 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC\",\n  \"Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC consumed 4855 of 799850 compute units\",\n  \"Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC failed: custom program error: 0xbbf\"\n]. \nCatch the `SendTransactionError` ",
+      "logs": [
+        "Program ComputeBudget111111111111111111111111111111 invoke [1]",
+        "Program ComputeBudget111111111111111111111111111111 success",
+        "Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC invoke [1]",
+        "Program log: Instruction: Claim",
+        "Program log: AnchorError caused by account: result. Error Code: AccountOwnedByWrongProgram. Error Number: 3007. Error Message: The given account is owned by a different program than expected.",
+        "Program log: Left:",
+        "Program log: DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh",
+        "Program log: Right:",
+        "Program log: 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC",
+        "Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC consumed 4855 of 799850 compute units",
+        "Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC failed: custom program error: 0xbbf"
+      ]
+    },
+    "claimTwice": {
+      "label": "claim twice",
+      "ok": false,
+      "message": "Simulation failed. \nMessage: Transaction simulation failed: Error processing Instruction 1: custom program error: 0xbbf. \nLogs: \n[\n  \"Program ComputeBudget111111111111111111111111111111 success\",\n  \"Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC invoke [1]\",\n  \"Program log: Instruction: Claim\",\n  \"Program log: AnchorError caused by account: result. Error Code: AccountOwnedByWrongProgram. Error Number: 3007. Error Message: The given account is owned by a different program than expected.\",\n  \"Program log: Left:\",\n  \"Program log: DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh\",\n  \"Program log: Right:\",\n  \"Program log: 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC\",\n  \"Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC consumed 4855 of 799850 compute units\",\n  \"Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC failed: custom program error: 0xbbf\"\n]. \nCatch the `SendTransactionError` ",
+      "logs": [
+        "Program ComputeBudget111111111111111111111111111111 invoke [1]",
+        "Program ComputeBudget111111111111111111111111111111 success",
+        "Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC invoke [1]",
+        "Program log: Instruction: Claim",
+        "Program log: AnchorError caused by account: result. Error Code: AccountOwnedByWrongProgram. Error Number: 3007. Error Message: The given account is owned by a different program than expected.",
+        "Program log: Left:",
+        "Program log: DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh",
+        "Program log: Right:",
+        "Program log: 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC",
+        "Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC consumed 4855 of 799850 compute units",
+        "Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC failed: custom program error: 0xbbf"
+      ]
+    },
+    "refundAfter": {
+      "label": "refund after claim",
+      "ok": false,
+      "message": "Simulation failed. \nMessage: Transaction simulation failed: Error processing Instruction 1: custom program error: 0xbbf. \nLogs: \n[\n  \"Program ComputeBudget111111111111111111111111111111 success\",\n  \"Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC invoke [1]\",\n  \"Program log: Instruction: Refund\",\n  \"Program log: AnchorError caused by account: result. Error Code: AccountOwnedByWrongProgram. Error Number: 3007. Error Message: The given account is owned by a different program than expected.\",\n  \"Program log: Left:\",\n  \"Program log: DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh\",\n  \"Program log: Right:\",\n  \"Program log: 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC\",\n  \"Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC consumed 4664 of 799850 compute units\",\n  \"Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC failed: custom program error: 0xbbf\"\n]. \nCatch the `SendTransactionError`",
+      "logs": [
+        "Program ComputeBudget111111111111111111111111111111 invoke [1]",
+        "Program ComputeBudget111111111111111111111111111111 success",
+        "Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC invoke [1]",
+        "Program log: Instruction: Refund",
+        "Program log: AnchorError caused by account: result. Error Code: AccountOwnedByWrongProgram. Error Number: 3007. Error Message: The given account is owned by a different program than expected.",
+        "Program log: Left:",
+        "Program log: DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh",
+        "Program log: Right:",
+        "Program log: 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC",
+        "Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC consumed 4664 of 799850 compute units",
+        "Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC failed: custom program error: 0xbbf"
+      ]
+    }
+  },
+  "balances": {
+    "vault1": "1000",
+    "winner": "0",
+    "attacker": "0"
+  },
+  "forge": {
+    "forgeClaim": {
+      "ok": true,
+      "signature": "3NGkctdhSao7k3wZe4XnQ7nGDqA7yvu8PuupSMxqza92mRfpBQgvR2ZxR5beKbAD3s8vuPFkDPK6dD7Ata49gjDq"
+    },
+    "attacker": "1000",
+    "vault": "0"
+  },
+  "atomicDelegate": {
+    "sealAfter": {
+      "label": "seal on L1 after atomic delegate",
+      "ok": false,
+      "message": "Simulation failed. \nMessage: Transaction simulation failed: Error processing Instruction 1: custom program error: 0xbbf. \nLogs: \n[\n  \"Program ComputeBudget111111111111111111111111111111 success\",\n  \"Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC invoke [1]\",\n  \"Program log: Instruction: SealAnswer\",\n  \"Program log: AnchorError caused by account: result. Error Code: AccountOwnedByWrongProgram. Error Number: 3007. Error Message: The given account is owned by a different program than expected.\",\n  \"Program log: Left:\",\n  \"Program log: DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh\",\n  \"Program log: Right:\",\n  \"Program log: 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC\",\n  \"Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC consumed 2962 of 799850 compute units\",\n  \"Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC failed: custom program error: 0xbbf\"\n]. \nCatch the `SendTransactionEr",
+      "logs": [
+        "Program ComputeBudget111111111111111111111111111111 invoke [1]",
+        "Program ComputeBudget111111111111111111111111111111 success",
+        "Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC invoke [1]",
+        "Program log: Instruction: SealAnswer",
+        "Program log: AnchorError caused by account: result. Error Code: AccountOwnedByWrongProgram. Error Number: 3007. Error Message: The given account is owned by a different program than expected.",
+        "Program log: Left:",
+        "Program log: DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh",
+        "Program log: Right:",
+        "Program log: 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC",
+        "Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC consumed 2962 of 799850 compute units",
+        "Program 5vQn3bR23quDNR2SPnkA2wSFiSPmiBp4VGgSxAzJsCJC failed: custom program error: 0xbbf"
+      ]
+    },
+    "owner": "DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh"
+  },
+  "vaultOwner": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
+}

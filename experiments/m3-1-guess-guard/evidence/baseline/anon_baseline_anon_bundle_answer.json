@@ -1,0 +1,27 @@
+{
+  "label": "baseline anon bundle answer",
+  "result": {
+    "context": {
+      "slot": 1114755198
+    },
+    "value": {
+      "accounts": null,
+      "err": null,
+      "fee": null,
+      "innerInstructions": null,
+      "loadedAccountsDataSize": null,
+      "loadedAddresses": null,
+      "logs": [],
+      "postBalances": null,
+      "postTokenBalances": null,
+      "preBalances": null,
+      "preTokenBalances": null,
+      "replacementBlockhash": {
+        "blockhash": "GdsmitwownrUtBARW5igHLZXoEamh139WSrFxmBYK3Ks",
+        "lastValidBlockHeight": 1114761197
+      },
+      "returnData": null,
+      "unitsConsumed": 0
+    }
+  }
+}

@@ -1,0 +1,72 @@
+evidence files: 92 hits: []
+feesVault 7JrkjmZPprHwtuvtuGTXp9hwfGYFAQLnLeFM52kqAgXg teeValidatorFeesVault DB8CqBdMvmgcUCsF6UizAgwyUTy4BLJwijcRsBZC43br
+versions {"solana":"solana-cli 4.4.1 (src:5bb30402; feat:9fd5a0b5, client:Agave)","rustc":"rustc 1.100.0 (0ef1bc386 2026-11-09)","node":"v24.21.0","web3":"1.98.4","splToken":"0.4.14","sdk":"0.20.1","bs58":"6.0.0","tweetnacl":"1.0.3"}
+wallets {"deployer":"FrD3NjeseBMDGET5UsKFMmL3MpSvrxJfwpqDxg5NzNdv","creator":"Es3JCK5az7pTDkBhEoTm48Tk9TtwRPrM9BiEHvzk2FHy","playerA":"33Dq64P8K3FCk9SB7RgwCX2YbzeXGPNsZd22BG2QU8g8","playerB":"84BT6T1k1uAd8bt3h7hXcfxvKXGfiozHtv8ab3oqmgQa","playerC":"3EsLCpXfgChJkuCXXTbZcKyDGnYs3tSWNUu3BkdE6RSS","playerD":"ARzfNAeHuZdKYhoWQSi26ANDPyLA4QAQRQPffrVyFtEY","observer":"7XCpSDn5tWKE1zXS78zjHr8BJb3wieKKqqxsvKQkiEVf"}
+addresses {"mint":"G4eXjfE3Jz9XFCWFDWWteL3MSn5WBEJzL9s8Gba6283k","creatorAta":"BKpQVXvMdyJcvehkzc834HnVE275Vy6p93fnVMfGegae","challenge":"9qnw9mEsJx3srxmdpxKGNTZCmZLXNSJQ9CLQxTkzCiXM","session":"2WLTstS2HxjqVBXzPtwvQMdt2hyhH3xRAkmvZfy7YMy1","vaultAuthority":"CdEWShbQa1wgBQhqabC3LXTFrqyeRpDmWnTQppwweG6L","vault":"EQEiG2NwMBS6ffC8GFFwBAC7nRtACSpf45r6ajc87dRe","permission":"2Zzq9YF1peJ3gYqvMdhqX78E1t6gJcGnNBvJAhkdFcq8","delegationRecord":"BkqpdHhAwLm8eq15EWRKx4opoqk4ZGUztatPoe25gUaW","delegationMetadata":"GCRqrmV6K25Yr3MYUBhgDhAUD8V7t9XFAcNwEBk3TUAE","delegateBuffer":"7cDPc3qfPvi2EvqMZueDgTTayZ2XTckaxPbsxCCJY27e","commitState":"DbCg9WzEAoFQdHG2iodBEoZnzP6kMAr6xRUn45QcujQZ","commitRecord":"98ZLz1trQhyNmvrfE1nFQFF4JiNCXq9iJDV5zPoHBKGu","undelegateBuffer":"9wr6kcoAXC6yXxcTU4HNsJviMxjDUMkHfCU8PxU4wwMJ"} challengeId 1797890687731
+markers {"note":"Random 32-byte test values. `decoy` is used for calls that are expected to be rejected.","answerSha256":"a5722eed42bd316c8525176c5529f3a97e2a3f4eca5a0e961bbc0d8fa1b91044","wrongSha256":"7011496edee9330358b87097515b0e5be2cf3786bfda94bf797bf1c16f557505","decoySha256":"67dff9fe594fd2d738675c7246cabad2f2b6fb219bc9544d8571191d19899fde"}
+tee {"url":"https://devnet-tee.magicblock.app","version":{"core":"2.1.3","solana-core":"4.2.2","feature-set":565236538,"git-commit":"v2.1.3"},"identity":"MTEWGuqxUpYZGFJQcp8tLN7x5v9BSeoFHYWQQ3n3xzo","integrity":{"ok":false,"measurementPinned":false},"integrityPrivacyPhaseNote":"The privacy phase stored ok=false because the harness coerced the SDK function's undefined return value to false. No error was thrown in that call. The value below is the corrected check, taken before sealing.","integrityBeforeSeal":{"ok":true,"threw":false,"measurementPinned":false,"at":"2026-12-21T22:06:08.118Z"}}
+fatal null
+devnet | fund test wallets | ok | 3y7pN7qfeZmZJmzSuoMg8cNcNq9ZSm7kGjkL9n132Huyb6yBHZLTSzLMiW6m1WSbQN3ozEafLr3Hf8Bh4AL2a1hV |  | 535647142
+devnet | initialize_and_delegate | ok | 2ZRBk9Jwn2snHwvmnLxndfPFTAHbhfD8fyk4BUDqLvbP2HVmqFd1B4jkjkA8HaPmsPXkRDG74Lpxziw2YEbamd5e |  | 535647161
+tee | B1 seal (decoy) before a permission account exists | rej | 3hG2jdGTdcr8hwe9it1nTUC6LrYfqxZM8TTtazL5mSnXUojgiL1KSd3No1aZFQfGKUfDwoB3uUVKG5bwzCocdXE9 | 0x1783 | 
+tee | B2 init_permission by player A | rej | 4vHQtnTuH9P4zW6saR5kABMwckmTm6sXsJRoop6ciksu7HvjhdG5x8xHzcR72yWMunXvpXEw7Aw7VHriYYCc9aSk | 0x177c | 
+tee | B3 init_permission by creator | ok | 5mqmsq46bhpTcXnZQsfQo1ZgcmMPFSmKHaeYjudhdv8LkpU37uQMYbgoQXafUgxuPXJ4YAjNTMoJr62YtHicUS5Q |  | 
+tee | B4 seal (decoy) while the permission is public | rej | 4Mnhh8gchoN573SddwaFKSiFUaQjRAy78DEt8LxPBeSK6fyc1zp88jppdrqCL47YGWenZTVyytzrbQUM4a1LXrLs | 0x1785 | 
+tee | B5 set_private by player A | rej | 5Tv5bzAjmUVQFDreyZB8XCpD4eyaPKspxrraoe6JSmuqkLL2WBPJBEU6KM6yxhMXsuQ1f9QNnby7N7anHTJZc35y | 0x177c | 
+tee | B6 set_private by creator | ok | 4BzhmyNYgFUqPDpVgRhpW2Jr2UD8y9i42nMahYmoKz9sfchZLmhNVtTfmrZBnnDoMEoQrPpijkM11zXwnBdi2YVU |  | 
+tee | C1 seal (decoy) by player A | rej | 6Cr53yWzngmMbDDsgSuQBvYGRQq1dQXBiCVuRewGfaZ1uGKt51UMqo6UKxLTytcgAtoUseVnrp5AvWtLoqSUnz2 | 0x177c | 
+tee | C2 seal with an all-zero value | rej | 55B1iNeEdwqxjCzQZzqW61wjqJVQ8W48HvJHxU9wSKYGDJDxM5e9WTzAXqGDBSx1fk367G2iEEYYcVd32se1RLea | 0x1782 | 
+tee | C3 seal answer marker by creator | ok | 5kLCeQ6DFJDLd4T2TzxJ3L21pztmBLG5oAEBSG3USQ4Fw4Adqd7YZ8R1micJuJToMmA1MnGHSdQdKaUcK6L721dx |  | 
+tee | C4 seal (decoy) a second time | rej | 3umSy4XVVUjvu2jfErECCgSYAofF23sxsVTBMzEUrwnPYzxhzo76sJMNQCtXgf46eX78PT316WXnqDCUZc6uV7as | 0x1780 | 
+tee | C5 set_private after the answer is sealed | rej | pGyE6GkRLcciyqGNX6yyFwM3SEd5Jm45qNF3L33QbLpVsWJSC4K4pBrD9AhwgPS3GjUn23byqdpudk3bvy2gYnS | 0x1780 | 
+tee | D1 creator submits the answer as a guess | rej | 5hLtEoF9U6zqhXuFvWFzry37SNP4PgpUf7nrmAJFXwCHymoTx55tawFh6M2n8qgKLWSifxAsWDojy5iQ7N7kdB2G | 0x1788 | 
+tee | D2 player D submits an all-zero guess | rej | 2QZTHtMDRTvY8TnRh3m4d6bSEvRB5TmrBE21RkFEwBVauP7Ax74ZfgvUds1GFMEkLN9zNNhdaSujMan7KV9Zwenq | 0x1782 | 
+tee | D3 player A submits the wrong-guess marker | ok | xMsWewCNUFy9FUMzpbFiLAFgbrVrXbAgpprvWwTe3izKbEgNc5jcWTdcDH9qfSx5FYRBcBFDdyrY7jP2f42FyJm |  | 
+tee | D4 player A submits a second guess (decoy) | rej | 3MQr5kzLMLuphbaC2kTv2fESNeaAmEmKky3DCVK8kJjmDkqgdxJoRi6ZiTZUgrf3hmtyKAEdeknK1nryLxwz8t1s | 0x178a | 
+tee | D5 sanitize before any winner | rej | 3wv51g2YsTAJb8AQEPpR1pCj82yGjLVCEBYVYbGfHNVDd53UEDJufiUhaQ1dqNd32fRGEv12dacHnozPXkHgTFg1 | 0x178b | 
+tee | D8 player B submits the answer marker | ok | 5bWNifGVtmijfJMP9zWoURnjfGLoEfDzeEmmLro2UFeaav23vbbnJMnTroAvXdpjB71XZyLdV8vG9G3ppweHotoS |  | 
+tee | D9 undelegate while the answer is still stored | rej | 3CB7u7rZ6PTyPUAKBbWjstBt1RaYFBbJiwR3c25LjdwtvozAQPgJkvw8cUJx3H9qtwBVgEgtyg2v3yLfhKSQ9RbZ | 0x178e | 
+tee | D10 player C submits the answer marker after a winner exists | ok | 33J9SzJr3cGxtimS3Np7yKW8k8yjTE1DDGVgNizqZRhaqb9PhDVJVgEH3tyRkfWYyvBp7aFpP1Staeu8p457Bxov |  | 
+tee | E1 sanitize sent by player B (not the creator) | ok | 5PXADA8smZ3dffzJR7Uh5vGqZDuCJuuWffz4SYkQTPvpzs3u8UbqTcs1mH4wYUWAHTfQoEkFVXq4d86avmnjrJMu |  | 
+tee | E2 sanitize a second time | rej | 61UCcQdZycyjafGMnmgERPt4sFCooZwz25CCNrxK67cNRAioKjgGUtnL2norFvypCZGBaLVhAxCUGnmQBiQi2iyx | 0x177f | 
+tee | E3 player D submits a guess (decoy) after sanitize | rej | 2Ze9u68WG5WtH9TbmA7Zi5ZyysPvKJFMSMvXUQURNSyoDfsVtQGTUuczRJ3fBz7sXk4c6MHWcFMgLSB1LeMTuAD8 | 0x177f | 
+tee | E4 creator seals (decoy) after sanitize | rej | jdPFP74ci9G9gsnL5ULuY1A6Q2oX8EQzPNiKx8V44qaCXNgZ91Q34ghpU4gyK4ZootJFPyFjwzHMf1m2cjRKEsK | 0x177f | 
+tee | F1 undelegate sent by player A (second request; the first was never sent) | ok | 3v1W9MML1wAPAJCkAixJJk4swryMC6BSxvN2DJ1GAX4mpAUEajZgxpfaU2v1pxBFPe9wMVvcnm83MpWJ8oz6Vo6Z |  | 
+devnet | G L1 submit_guess (decoy) against the settled session | rej | 35EesufDGoS44TdLBQCLprTtgFaacWgvM5jLnyyMkJRVyJjgC9WnJTfdKiu9BD5j3mo7p6JLDx9xy1imf1KYqkwE | 6014 | 535685670
+devnet | G L1 sanitize against the settled session | rej | 4dx8snAzvQmAsbJdymRZyVXPayc2dkEKGTbBb4CUwazBoP89xgVmKCCJiUzP9cMA9rZ7HrmcNH2qcYs7hxg7DXia | 6014 | 535685680
+devnet | G L1 seal_answer (decoy) against the settled session | rej | xARCetUcoqtnKfYG4mUYPAMXjRpJdgrF3bvhgj9xQdGm53H4CmNFK82dW3qcU8KmYtW8hGtUxq4FA4CngdBTfrj | 6014 | 535685684
+=== adversarial challengeId 1797900058608 {"challenge":"5sKWZzFRsm3JwoiUcjE3N47cJmKaqz7oeGTPzHf1qWMJ","session":"2DUT8voaN6W6P9ArxV7rDpBqyojHAR2yoB7WqpDueGPR","vault":"4ahesAMPzoJHZse2nBgVYnNmQdpTH6HzUPSjCshMEAyg","mint":"G4eXjfE3Jz9XFCWFDWWteL3MSn5WBEJzL9s8Gba6283k"} fatal null
+devnet | fund test wallets | ok | 4SCu4hkRBJ3f2FHgr3xZh7HiebQ9RYWuUZUHWYBu4jFotCvi22YZ68BHCqA4fBrh79E4CmKZWmMBNqJs6SBsHwba
+devnet | initialize_and_delegate | ok | 4D8CVoU8c5ufmoCNQkFebvUVwp7Ws5hEMmb5tXHKChZtvCawiWKjy3e9nC2nNSL3toGnZNbcKEZL4ypczcxTzB7b
+tee | B1 seal (decoy) before a permission account exists | rej | 5pBnTphENgoFxhghH8biXB8xjnMhnwouGCd9pNPioocaUBGZe56pjW8nR35EMz4oSxihHyWB8jRcbq6W8Ps1piMg
+tee | B2 init_permission by player A | rej | 5votn2UDgoStqaK7zQ7d2Tw2kUyx5bxj27J8v5uToQJZzydC8DZHZwMW4aonC5xPRurPmTXu1ps7HiJa9R92e6Vd
+tee | B3 init_permission by creator | ok | 5sr3icPuB38ANk5VyxKoorXszdRJLHci4KZgtEdM1xRaNAbVfJt628H5A3ocpVhCjJK9SqGBCG7cwDX2pUc9ZDjw
+tee | B4 seal (decoy) while the permission is public | rej | 5ijTj6y9Cu8Dy8JV1Q9yzfFfeLq2xiTCyRJ5a9wv7AW1L4KjpCCK5PW8tUPTkemmoLXjP5xi4C6eo2ZSPVAt144d
+tee | B5 set_private by player A | rej | 2FeB5UN7AzFtdv7crFKJ8HQdTom1E2LqhtH73EV8PUcnCEzj4gCSWZ1KmLuCReRdjXY8FC5gDHX33Wc8dxNWZYTV
+tee | B6 set_private by creator | ok | ehZXckaFiv8bK3BcpMcSfbAeqzuY7Lem8pax2GtdcV2VQmDCJaSaA9cb9xB4F9q1jKSpjrtYRKmvdicCyAT7kL2
+tee | C1 seal (decoy) by player A | rej | 5anuASqx1wf1fVpcgSbsaGvGQZYKz8nd16x6LkrSQHqWvwPPwbJwKxPjv2VshpYAiph413MSj3GKskUyrjsigbFm
+tee | C2 seal with an all-zero value | rej | 5d5wHwAMFGXvJNxpn2X1jvJXTQFHLz3nykA37K1rmo6wawrSqPUA7vKzx6tf1vxnvpN2Abk7HrHiSnwSmoSxanqV
+tee | C3 seal answer marker by creator | ok | 36gBDgakurskeKHobCZT8kSMA7y9i7f3fxni4MoApdRNegPCyAfA1tLZu34y7Z4VTEDo4oS1DfQ6wje1A7AELU93
+tee | C4 seal (decoy) a second time | rej | 4T2kCUkH5ne6TfHdvj4wKWQK67Tw42T8ihf45Qph648i4uq7jPfbgJMi51JPGDqq4kGzsDzwGqJMAH2b8ffF4YtC
+tee | C5 set_private after the answer is sealed | rej | 4b1W69C4BxWNyyokR4yVW4LrTNyFEynWT43GQ2KQWea4nF8L8Dp9zLKmDhgJSNWjLM6YtDVEaNsGPcW2Jcn3cGun
+tee | attack wrong guess bundled with sanitize, first send | rej | 44p9oQ6vxGXxzqijytgGL9pLaMUxbbZnacP6HYqn88URRYBMvKoF11z5KMk3HBgr2gwMkDDXeHkHbk1EE13g7imq
+tee | attack wrong guess bundled with sanitize, second send | rej | vRXz3q3Z8fVicspMXLc23PUbXGb3n8KfkaJ3vX825Z2NqSstqTwy3B4mzCjHSz8wvbh7a3R23ARYxADVgfyJx3o
+tee | attack wrong guess bundled with sanitize, first send | rej | 2g5gHxdw5BY5vc8UR4vUMCpTgTJ4REVPdLgrXEx8jkrwYwB7ixywWSdCwQes5ctxaRx7pifxtqq5K7arvAV53dPt
+tee | attack wrong guess bundled with sanitize, second send | rej | 8Audobq71AkRmFtYRYF8Q1YBmn5bECMJBFMquiC1Hmhqq79bym92xNUWaxWUZ2CQUsHE9juf9p1ziQXh169V4aT
+{"hiddenFromRpcBefore":true,"hiddenFromRpcAfter":true,"l1SessionOwner":"DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh","l1SessionContains":{"answer":false,"wrong":false}} 20 {"err":null,"rpcError":"\"Access denied\""} true null {"stoppedAt":16,"matches":false}
+=== surfaces challengeId 1797900225852 {"challenge":"HazBPDKsXVhzsKDi1miEH9CvVLuZdLaNaWThqbbjvBVF","session":"FCD28wLEiA2j61e8imCEBPvDnyT6jNedhDRF9ymvTxFA","vault":"2kVTXQGTvjnDhFBD4MSCxy3iG9BPZ7tsevwjvAZuxp1G","mint":"G4eXjfE3Jz9XFCWFDWWteL3MSn5WBEJzL9s8Gba6283k"} fatal null
+devnet | fund test wallets | ok | 4cdi2tpvTNsrwSt1SbtoGH8XeqsSB4FoL6npFnbXems3wmzUwCZ9cVhEwim7chDgqU1jES8UFhK6eyPa43jn9DA5
+devnet | initialize_and_delegate | ok | 5d95W2UFDZQqWh6d7LTu1i7y8ijkBjBPbjeJUN8f4wtFNDEuAW1QF7zUvcKo465FNLCGy8SPksRZiJwf7o7GKNAA
+tee | S1 init_permission (subscribers already connected) | ok | 3uZk4sXPqruabhWtxyvdacD9G4L9n2nodoo8V3UzW3Vs24tGoMNAUDVvgdYRJcFP9EERgQz6Z4Tefr2FXztdaKzN
+tee | S2 set_private | ok | 2SfCBaK3qRxmaWMrhM9HwAwwUWk4wfDsrvrgPcQnNE8crvxbncvu9gMm9or7csWdAo7FQepYRS9BVyBcB5sKmLPe
+tee | S3 seal | ok | 5xMviEoSScaW8dLRjTGNPBvqUhZZj5WkikCRMTphZby3RgmTbxTTCA1b5FSQRiX87sbRVt1ESeQcJfLMMcKfYpPr
+tee | S4 wrong guess by player A | ok | kxJARqoYAwkS1afuH5m8pn5Cf9FmRacez6y7aC9vfcdbnmDwHLCMN6JrkMrgwvCLsevUtNS6ZPNtq9gGu2nkerH
+tee | S5 matching guess by player C | ok | 2cRuyZUz34f4xwRy6BaQpHFhQj7HoTftCCmotB3xdQRHa65PeD2MotSu5nTayWifVtGQsezyCMifc12Aqdtu766d
+openedBeforePermission observer opened=true errors=0 ["account@initPermission","program@initPermission"]
+openedBeforePermission bare opened=true errors=0 ["account@initPermission","program@initPermission"]
+openedBeforePermission playerB opened=true errors=0 ["account@initPermission","program@initPermission"]
+openedAfterPrivate observer opened=true errors=0 []
+openedAfterPrivate bare opened=true errors=0 []
+openedAfterPrivate playerB opened=true errors=0 []
+openedAfterPrivate creator opened=true errors=0 []
+{"expected":"no marker over websocket subscriptions, bulk reads, block reads, or post-simulation account state","leakedByPush":false,"leakedByPull":false,"leakedBySimulation":false,"pass":true} [{"sigVerify":true,"rpcError":null,"err":null},{"sigVerify":false,"rpcError":null,"err":null}] {"ok":true,"threw":false,"measurementPinned":false,"at":"2026-12-22T00:43:53.124Z"}

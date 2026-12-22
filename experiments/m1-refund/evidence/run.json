@@ -1,0 +1,595 @@
+{
+  "startedAt": "2026-12-21T20:30:20.165Z",
+  "programId": "Fn8tmrH5Um6ENddFzu2TRMCQdGadvARB5CHC8Djwwuqz",
+  "payer": "FrD3NjeseBMDGET5UsKFMmL3MpSvrxJfwpqDxg5NzNdv",
+  "steps": [
+    {
+      "label": "initialize_and_delegate",
+      "signature": "EUXxS5WaWEZ167rYaE2sveLYxMk5qnWStSgePiS9pgsZyVJDcTbD4MgUwDKBs3h8M5MBwvfwRgMTie1tRpjbyQW",
+      "ok": true,
+      "err": null,
+      "errorCode": null,
+      "errorNumber": null,
+      "custom": null,
+      "file": "tx_initialize_and_delegate.json",
+      "logs": [
+        "Program ComputeBudget111111111111111111111111111111 invoke [1]",
+        "Program ComputeBudget111111111111111111111111111111 success",
+        "Program Fn8tmrH5Um6ENddFzu2TRMCQdGadvARB5CHC8Djwwuqz invoke [1]",
+        "Program log: Instruction: InitializeAndDelegate",
+        "Program 11111111111111111111111111111111 invoke [2]",
+        "Program 11111111111111111111111111111111 success",
+        "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL invoke [2]",
+        "Program log: Create",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [3]",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 179 of 1377927 compute units",
+        "Program return: TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA pQAAAAAAAAA=",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success",
+        "Program 11111111111111111111111111111111 invoke [3]",
+        "Program 11111111111111111111111111111111 success",
+        "Program log: Initialize the associated token account",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [3]",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 37 of 1372838 compute units",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [3]",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 233 of 1370375 compute units",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success",
+        "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL consumed 13510 of 1383348 compute units",
+        "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL success",
+        "Program 11111111111111111111111111111111 invoke [2]",
+        "Program 11111111111111111111111111111111 success",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 105 of 1353496 compute units",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success",
+        "Program 11111111111111111111111111111111 invoke [2]",
+        "Program 11111111111111111111111111111111 success",
+        "Program 11111111111111111111111111111111 invoke [2]",
+        "Program 11111111111111111111111111111111 success",
+        "Program DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh invoke [2]",
+        "Program 11111111111111111111111111111111 invoke [3]",
+        "Program 11111111111111111111111111111111 success",
+        "Program 11111111111111111111111111111111 invoke [3]",
+        "Program 11111111111111111111111111111111 success",
+        "Program DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh consumed 14544 of 1342289 compute units",
+        "Program DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh success",
+        "Program Fn8tmrH5Um6ENddFzu2TRMCQdGadvARB5CHC8Djwwuqz consumed 73756 of 1399850 compute units"
+      ]
+    },
+    {
+      "label": "A_refund_before_deadline",
+      "signature": "45EBtMJzhJtYThku9ZXpu45d7sGypA3uicFBn23rfg61KvPJy5YnbfXufQWyuPgrgvyjZXZZ8TYk9xie4fgMBYLt",
+      "ok": false,
+      "err": {
+        "InstructionError": [
+          1,
+          {
+            "Custom": 6005
+          }
+        ]
+      },
+      "errorCode": "Program log: AnchorError thrown in programs/m1-refund/src/lib.rs:132. Error Code: NotExpired. Error Number: 6005. Error Message: deadline has not passed.",
+      "errorNumber": "Program log: AnchorError thrown in programs/m1-refund/src/lib.rs:132. Error Code: NotExpired. Error Number: 6005. Error Message: deadline has not passed.",
+      "custom": "Program Fn8tmrH5Um6ENddFzu2TRMCQdGadvARB5CHC8Djwwuqz failed: custom program error: 0x1775",
+      "file": "tx_a_refund_before_deadline.json",
+      "logs": [
+        "Program ComputeBudget111111111111111111111111111111 invoke [1]",
+        "Program ComputeBudget111111111111111111111111111111 success",
+        "Program Fn8tmrH5Um6ENddFzu2TRMCQdGadvARB5CHC8Djwwuqz invoke [1]",
+        "Program log: Instruction: Refund",
+        "Program log: AnchorError thrown in programs/m1-refund/src/lib.rs:132. Error Code: NotExpired. Error Number: 6005. Error Message: deadline has not passed.",
+        "Program Fn8tmrH5Um6ENddFzu2TRMCQdGadvARB5CHC8Djwwuqz consumed 10654 of 1399850 compute units",
+        "Program Fn8tmrH5Um6ENddFzu2TRMCQdGadvARB5CHC8Djwwuqz failed: custom program error: 0x1775"
+      ]
+    },
+    {
+      "label": "E_unrelated_vault",
+      "signature": "SW9g22pRfAq7KPH5yybu6qRFk9yJaaaV1M6YvrMLmqivtPZwmDRSQPzrpAVuV3e8TFTBW5v38YBj2G4bJw6TXZj",
+      "ok": false,
+      "err": {
+        "InstructionError": [
+          1,
+          {
+            "Custom": 2040
+          }
+        ]
+      },
+      "errorCode": "Program log: AnchorError caused by account: destination. Error Code: ConstraintDuplicateMutableAccount. Error Number: 2040. Error Message: A duplicate mutable account constraint was violated.",
+      "errorNumber": "Program log: AnchorError caused by account: destination. Error Code: ConstraintDuplicateMutableAccount. Error Number: 2040. Error Message: A duplicate mutable account constraint was violated.",
+      "custom": "Program Fn8tmrH5Um6ENddFzu2TRMCQdGadvARB5CHC8Djwwuqz failed: custom program error: 0x7f8",
+      "file": "tx_e_unrelated_vault.json",
+      "logs": [
+        "Program ComputeBudget111111111111111111111111111111 invoke [1]",
+        "Program ComputeBudget111111111111111111111111111111 success",
+        "Program Fn8tmrH5Um6ENddFzu2TRMCQdGadvARB5CHC8Djwwuqz invoke [1]",
+        "Program log: Instruction: Refund",
+        "Program log: AnchorError caused by account: destination. Error Code: ConstraintDuplicateMutableAccount. Error Number: 2040. Error Message: A duplicate mutable account constraint was violated.",
+        "Program Fn8tmrH5Um6ENddFzu2TRMCQdGadvARB5CHC8Djwwuqz consumed 6753 of 1399850 compute units",
+        "Program Fn8tmrH5Um6ENddFzu2TRMCQdGadvARB5CHC8Djwwuqz failed: custom program error: 0x7f8"
+      ]
+    },
+    {
+      "label": "E_unrelated_destination",
+      "signature": "2uESNzSn4BE5azrzhWRavkwbm6rqPqRoz43kLVKM1q9atfuFjufgGBbpT2vU9xhgv2b7LxhqrNtxNp37u1344qBc",
+      "ok": false,
+      "err": {
+        "InstructionError": [
+          1,
+          {
+            "Custom": 6009
+          }
+        ]
+      },
+      "errorCode": "Program log: AnchorError caused by account: destination. Error Code: BadDestination. Error Number: 6009. Error Message: destination is not the creator token account.",
+      "errorNumber": "Program log: AnchorError caused by account: destination. Error Code: BadDestination. Error Number: 6009. Error Message: destination is not the creator token account.",
+      "custom": "Program Fn8tmrH5Um6ENddFzu2TRMCQdGadvARB5CHC8Djwwuqz failed: custom program error: 0x1779",
+      "file": "tx_e_unrelated_destination.json",
+      "logs": [
+        "Program ComputeBudget111111111111111111111111111111 invoke [1]",
+        "Program ComputeBudget111111111111111111111111111111 success",
+        "Program Fn8tmrH5Um6ENddFzu2TRMCQdGadvARB5CHC8Djwwuqz invoke [1]",
+        "Program log: Instruction: Refund",
+        "Program log: AnchorError caused by account: destination. Error Code: BadDestination. Error Number: 6009. Error Message: destination is not the creator token account.",
+        "Program Fn8tmrH5Um6ENddFzu2TRMCQdGadvARB5CHC8Djwwuqz consumed 10053 of 1399850 compute units",
+        "Program Fn8tmrH5Um6ENddFzu2TRMCQdGadvARB5CHC8Djwwuqz failed: custom program error: 0x1779"
+      ]
+    },
+    {
+      "label": "B_refund_while_delegated",
+      "signature": "4yQi7JMG2GankneYpZrzkET9YFkNjn82ZzdBPoZbw27gDYf7EYd6HfEMt6prfJMNzPzQnaNUgHW4fGPNwMrVJPJD",
+      "ok": true,
+      "err": null,
+      "errorCode": null,
+      "errorNumber": null,
+      "custom": null,
+      "file": "tx_b_refund_while_delegated.json",
+      "logs": [
+        "Program ComputeBudget111111111111111111111111111111 invoke [1]",
+        "Program ComputeBudget111111111111111111111111111111 success",
+        "Program Fn8tmrH5Um6ENddFzu2TRMCQdGadvARB5CHC8Djwwuqz invoke [1]",
+        "Program log: Instruction: Refund",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 105 of 1389440 compute units",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success",
+        "Program Fn8tmrH5Um6ENddFzu2TRMCQdGadvARB5CHC8Djwwuqz consumed 11626 of 1399850 compute units",
+        "Program Fn8tmrH5Um6ENddFzu2TRMCQdGadvARB5CHC8Djwwuqz success"
+      ]
+    },
+    {
+      "label": "C_second_refund",
+      "signature": "4AzobQ2uHXbMty9AyFQWB4yBAivHXt9MpGQ5d1P3iALwGPBbS7kAvGxc1dofV92S1mbt2oUxUsk6ugkKvF9336bv",
+      "ok": false,
+      "err": {
+        "InstructionError": [
+          1,
+          {
+            "Custom": 6007
+          }
+        ]
+      },
+      "errorCode": "Program log: AnchorError thrown in programs/m1-refund/src/lib.rs:128. Error Code: AlreadyRefunded. Error Number: 6007. Error Message: challenge is already refunded.",
+      "errorNumber": "Program log: AnchorError thrown in programs/m1-refund/src/lib.rs:128. Error Code: AlreadyRefunded. Error Number: 6007. Error Message: challenge is already refunded.",
+      "custom": "Program Fn8tmrH5Um6ENddFzu2TRMCQdGadvARB5CHC8Djwwuqz failed: custom program error: 0x1777",
+      "file": "tx_c_second_refund.json",
+      "logs": [
+        "Program ComputeBudget111111111111111111111111111111 invoke [1]",
+        "Program ComputeBudget111111111111111111111111111111 success",
+        "Program Fn8tmrH5Um6ENddFzu2TRMCQdGadvARB5CHC8Djwwuqz invoke [1]",
+        "Program log: Instruction: Refund",
+        "Program log: AnchorError thrown in programs/m1-refund/src/lib.rs:128. Error Code: AlreadyRefunded. Error Number: 6007. Error Message: challenge is already refunded.",
+        "Program Fn8tmrH5Um6ENddFzu2TRMCQdGadvARB5CHC8Djwwuqz consumed 10588 of 1399850 compute units",
+        "Program Fn8tmrH5Um6ENddFzu2TRMCQdGadvARB5CHC8Djwwuqz failed: custom program error: 0x1777"
+      ]
+    },
+    {
+      "label": "D_finalize_after_refund",
+      "signature": "2JC1BeqidA5E5fFuUTCT8azzsjNeGRWmuTXXfZRgQC2D1wCsKAXiTGVds4xBZKxatKnsQzEtJdE3k8VZyN7vsKj",
+      "ok": false,
+      "err": {
+        "InstructionError": [
+          1,
+          {
+            "Custom": 6007
+          }
+        ]
+      },
+      "errorCode": "Program log: AnchorError thrown in programs/m1-refund/src/lib.rs:170. Error Code: AlreadyRefunded. Error Number: 6007. Error Message: challenge is already refunded.",
+      "errorNumber": "Program log: AnchorError thrown in programs/m1-refund/src/lib.rs:170. Error Code: AlreadyRefunded. Error Number: 6007. Error Message: challenge is already refunded.",
+      "custom": "Program Fn8tmrH5Um6ENddFzu2TRMCQdGadvARB5CHC8Djwwuqz failed: custom program error: 0x1777",
+      "file": "tx_d_finalize_after_refund.json",
+      "logs": [
+        "Program ComputeBudget111111111111111111111111111111 invoke [1]",
+        "Program ComputeBudget111111111111111111111111111111 success",
+        "Program Fn8tmrH5Um6ENddFzu2TRMCQdGadvARB5CHC8Djwwuqz invoke [1]",
+        "Program log: Instruction: Finalize",
+        "Program log: AnchorError thrown in programs/m1-refund/src/lib.rs:170. Error Code: AlreadyRefunded. Error Number: 6007. Error Message: challenge is already refunded.",
+        "Program Fn8tmrH5Um6ENddFzu2TRMCQdGadvARB5CHC8Djwwuqz consumed 7370 of 1399850 compute units",
+        "Program Fn8tmrH5Um6ENddFzu2TRMCQdGadvARB5CHC8Djwwuqz failed: custom program error: 0x1777"
+      ]
+    },
+    {
+      "label": "E_unrelated_vault_distinct",
+      "signature": "4ffvjMndKMc1ZkbXv8aCPEVoBRFPYEShCvY9V1fKpXwADbFmqU77pC1LdheRmkN6nCbtJTqtxjgnki3uqKxodZ1h",
+      "ok": false,
+      "err": {
+        "InstructionError": [
+          1,
+          {
+            "Custom": 6008
+          }
+        ]
+      },
+      "errorCode": "Program log: AnchorError caused by account: vault. Error Code: VaultMismatch. Error Number: 6008. Error Message: vault does not belong to this challenge.",
+      "errorNumber": "Program log: AnchorError caused by account: vault. Error Code: VaultMismatch. Error Number: 6008. Error Message: vault does not belong to this challenge.",
+      "custom": "Program Fn8tmrH5Um6ENddFzu2TRMCQdGadvARB5CHC8Djwwuqz failed: custom program error: 0x1778",
+      "file": "tx_e_unrelated_vault_distinct.json",
+      "logs": [
+        "Program ComputeBudget111111111111111111111111111111 invoke [1]",
+        "Program ComputeBudget111111111111111111111111111111 success",
+        "Program Fn8tmrH5Um6ENddFzu2TRMCQdGadvARB5CHC8Djwwuqz invoke [1]",
+        "Program log: Instruction: Refund",
+        "Program log: AnchorError caused by account: vault. Error Code: VaultMismatch. Error Number: 6008. Error Message: vault does not belong to this challenge.",
+        "Program Fn8tmrH5Um6ENddFzu2TRMCQdGadvARB5CHC8Djwwuqz consumed 9988 of 1399850 compute units",
+        "Program Fn8tmrH5Um6ENddFzu2TRMCQdGadvARB5CHC8Djwwuqz failed: custom program error: 0x1778"
+      ]
+    }
+  ],
+  "tests": {
+    "A": {
+      "expected": "rejected, no token movement",
+      "errorCode": "Program log: AnchorError thrown in programs/m1-refund/src/lib.rs:132. Error Code: NotExpired. Error Number: 6005. Error Message: deadline has not passed.",
+      "errorNumber": "Program log: AnchorError thrown in programs/m1-refund/src/lib.rs:132. Error Code: NotExpired. Error Number: 6005. Error Message: deadline has not passed.",
+      "signature": "45EBtMJzhJtYThku9ZXpu45d7sGypA3uicFBn23rfg61KvPJy5YnbfXufQWyuPgrgvyjZXZZ8TYk9xie4fgMBYLt",
+      "balancesBefore": {
+        "vault": "1000",
+        "creator": "0"
+      },
+      "balancesAfter": {
+        "vault": "1000",
+        "creator": "0"
+      },
+      "unchanged": true,
+      "pass": true
+    },
+    "E_vault": {
+      "expected": "rejected by vault constraint",
+      "errorCode": "Program log: AnchorError caused by account: destination. Error Code: ConstraintDuplicateMutableAccount. Error Number: 2040. Error Message: A duplicate mutable account constraint was violated.",
+      "errorNumber": "Program log: AnchorError caused by account: destination. Error Code: ConstraintDuplicateMutableAccount. Error Number: 2040. Error Message: A duplicate mutable account constraint was violated.",
+      "signature": "SW9g22pRfAq7KPH5yybu6qRFk9yJaaaV1M6YvrMLmqivtPZwmDRSQPzrpAVuV3e8TFTBW5v38YBj2G4bJw6TXZj",
+      "unchanged": true,
+      "pass": false,
+      "note": "First attempt passed the creator token account as both vault and destination. Anchor rejected that duplicate before the vault-address constraint ran."
+    },
+    "E_destination": {
+      "expected": "rejected by destination constraint",
+      "errorCode": "Program log: AnchorError caused by account: destination. Error Code: BadDestination. Error Number: 6009. Error Message: destination is not the creator token account.",
+      "errorNumber": "Program log: AnchorError caused by account: destination. Error Code: BadDestination. Error Number: 6009. Error Message: destination is not the creator token account.",
+      "signature": "2uESNzSn4BE5azrzhWRavkwbm6rqPqRoz43kLVKM1q9atfuFjufgGBbpT2vU9xhgv2b7LxhqrNtxNp37u1344qBc",
+      "decoyBalance": "0",
+      "vaultBalance": "1000",
+      "pass": true
+    },
+    "B": {
+      "expected": "refund prize to creator, session still delegated",
+      "signature": "4yQi7JMG2GankneYpZrzkET9YFkNjn82ZzdBPoZbw27gDYf7EYd6HfEMt6prfJMNzPzQnaNUgHW4fGPNwMrVJPJD",
+      "balancesBefore": {
+        "vault": "1000",
+        "creator": "0"
+      },
+      "balancesAfter": {
+        "vault": "0",
+        "creator": "1000"
+      },
+      "sessionOwner": "DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh",
+      "challengeStatus": 4,
+      "pass": true
+    },
+    "F": {
+      "expected": "exactly 1000 tokens return to the creator",
+      "prize": "1000",
+      "vaultDelta": "-1000",
+      "creatorDelta": "1000",
+      "pass": true
+    },
+    "C": {
+      "expected": "rejected, no additional movement",
+      "errorCode": "Program log: AnchorError thrown in programs/m1-refund/src/lib.rs:128. Error Code: AlreadyRefunded. Error Number: 6007. Error Message: challenge is already refunded.",
+      "errorNumber": "Program log: AnchorError thrown in programs/m1-refund/src/lib.rs:128. Error Code: AlreadyRefunded. Error Number: 6007. Error Message: challenge is already refunded.",
+      "signature": "4AzobQ2uHXbMty9AyFQWB4yBAivHXt9MpGQ5d1P3iALwGPBbS7kAvGxc1dofV92S1mbt2oUxUsk6ugkKvF9336bv",
+      "balances": {
+        "vault": "0",
+        "creator": "1000"
+      },
+      "pass": true
+    },
+    "D": {
+      "expected": "rejected because the challenge is refunded",
+      "errorCode": "Program log: AnchorError thrown in programs/m1-refund/src/lib.rs:170. Error Code: AlreadyRefunded. Error Number: 6007. Error Message: challenge is already refunded.",
+      "errorNumber": "Program log: AnchorError thrown in programs/m1-refund/src/lib.rs:170. Error Code: AlreadyRefunded. Error Number: 6007. Error Message: challenge is already refunded.",
+      "signature": "2JC1BeqidA5E5fFuUTCT8azzsjNeGRWmuTXXfZRgQC2D1wCsKAXiTGVds4xBZKxatKnsQzEtJdE3k8VZyN7vsKj",
+      "status": 4,
+      "sessionOwner": "DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh",
+      "pass": true
+    },
+    "E_vault_distinct": {
+      "expected": "rejected because the vault is not this challenge's vault",
+      "errorCode": "Program log: AnchorError caused by account: vault. Error Code: VaultMismatch. Error Number: 6008. Error Message: vault does not belong to this challenge.",
+      "errorNumber": "Program log: AnchorError caused by account: vault. Error Code: VaultMismatch. Error Number: 6008. Error Message: vault does not belong to this challenge.",
+      "signature": "4ffvjMndKMc1ZkbXv8aCPEVoBRFPYEShCvY9V1fKpXwADbFmqU77pC1LdheRmkN6nCbtJTqtxjgnki3uqKxodZ1h",
+      "balancesBefore": {
+        "vault": "0",
+        "creator": "1000",
+        "decoy": "0"
+      },
+      "balancesAfter": {
+        "vault": "0",
+        "creator": "1000",
+        "decoy": "0"
+      },
+      "pass": true
+    }
+  },
+  "refundAccounts": [
+    "payer",
+    "challenge",
+    "vault_authority",
+    "vault",
+    "destination",
+    "mint",
+    "token_program"
+  ],
+  "versions": {
+    "solana": "solana-cli 4.4.1 (src:5bb30402; feat:9fd5a0b5, client:Agave)",
+    "anchor": "anchor-cli 1.2.2",
+    "rustc": "rustc 1.100.0 (0ef1bc386 2026-11-09)",
+    "node": "v24.21.0",
+    "web3": "1.98.4",
+    "splToken": "0.4.14",
+    "sdk": "0.20.1"
+  },
+  "challengeId": "1797885020490",
+  "expiresAt": "1797885139",
+  "clockAtStart": "1797885019",
+  "addresses": {
+    "mint": "EFsBZwXJFwqMfkS1ZPbpdmo7wrKHaD37EPn2VBQzt5uZ",
+    "creator": "FrD3NjeseBMDGET5UsKFMmL3MpSvrxJfwpqDxg5NzNdv",
+    "creatorAta": "2aBjtxuyGDmRfhEVaZdTtt2Fo21neFY8TKBnJ2XkZHqj",
+    "decoy": "GWyEFNM191wSxmVzJbxCRzKSfDF5qo4cQDia9x1NirBA",
+    "decoyAta": "96jQXQt4akK3g6vcAaUKjrRNb3iP1Eg8XBwZVu9bvMMY",
+    "challenge": "FqDh9vgdAXZgVDt1y4VftqTVCpJHEFZ9CuRHGtCDqjXJ",
+    "session": "dVj1RwsxNhBwJBNwpXh5Qsjb8PWvGZd49ijMJwn7fb5",
+    "vaultAuthority": "BFENFFXawNX8Pzv1bbeA8yWzy6PdWu285PVgpCce5YTr",
+    "vault": "FEYzmocq9cPuQ9NP5XgVwqzmyQRBUMj6qvKN4JJvQKRZ",
+    "delegationProgram": "DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh",
+    "validator": "MTEWGuqxUpYZGFJQcp8tLN7x5v9BSeoFHYWQQ3n3xzo"
+  },
+  "mintedToCreator": "1000",
+  "snapshots": {
+    "after_init": {
+      "challenge": {
+        "address": "FqDh9vgdAXZgVDt1y4VftqTVCpJHEFZ9CuRHGtCDqjXJ",
+        "exists": true,
+        "owner": "Fn8tmrH5Um6ENddFzu2TRMCQdGadvARB5CHC8Djwwuqz",
+        "lamports": 1254025,
+        "dataLength": 359,
+        "challenge": {
+          "challengeId": "1797885020490",
+          "creator": "FrD3NjeseBMDGET5UsKFMmL3MpSvrxJfwpqDxg5NzNdv",
+          "mint": "EFsBZwXJFwqMfkS1ZPbpdmo7wrKHaD37EPn2VBQzt5uZ",
+          "vault": "FEYzmocq9cPuQ9NP5XgVwqzmyQRBUMj6qvKN4JJvQKRZ",
+          "expiresAt": "1797885139",
+          "prize": "1000",
+          "clue": "m1-refund-probe",
+          "status": 1,
+          "winner": "11111111111111111111111111111111",
+          "session": "dVj1RwsxNhBwJBNwpXh5Qsjb8PWvGZd49ijMJwn7fb5",
+          "rentPayer": "FrD3NjeseBMDGET5UsKFMmL3MpSvrxJfwpqDxg5NzNdv",
+          "rollback": 0,
+          "bump": 253
+        }
+      },
+      "session": {
+        "address": "dVj1RwsxNhBwJBNwpXh5Qsjb8PWvGZd49ijMJwn7fb5",
+        "exists": true,
+        "owner": "DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh",
+        "lamports": 1944125,
+        "dataLength": 627
+      },
+      "vault": {
+        "address": "FEYzmocq9cPuQ9NP5XgVwqzmyQRBUMj6qvKN4JJvQKRZ",
+        "exists": true,
+        "owner": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+        "lamports": 754475,
+        "dataLength": 165,
+        "tokenAmount": "1000",
+        "tokenAuthority": "BFENFFXawNX8Pzv1bbeA8yWzy6PdWu285PVgpCce5YTr",
+        "tokenDelegate": null,
+        "mint": "EFsBZwXJFwqMfkS1ZPbpdmo7wrKHaD37EPn2VBQzt5uZ"
+      },
+      "creatorAta": {
+        "address": "2aBjtxuyGDmRfhEVaZdTtt2Fo21neFY8TKBnJ2XkZHqj",
+        "exists": true,
+        "owner": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+        "lamports": 754475,
+        "dataLength": 165,
+        "tokenAmount": "0",
+        "tokenAuthority": "FrD3NjeseBMDGET5UsKFMmL3MpSvrxJfwpqDxg5NzNdv",
+        "tokenDelegate": null,
+        "mint": "EFsBZwXJFwqMfkS1ZPbpdmo7wrKHaD37EPn2VBQzt5uZ"
+      },
+      "decoyAta": {
+        "address": "96jQXQt4akK3g6vcAaUKjrRNb3iP1Eg8XBwZVu9bvMMY",
+        "exists": true,
+        "owner": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+        "lamports": 754475,
+        "dataLength": 165,
+        "tokenAmount": "0",
+        "tokenAuthority": "GWyEFNM191wSxmVzJbxCRzKSfDF5qo4cQDia9x1NirBA",
+        "tokenDelegate": null,
+        "mint": "EFsBZwXJFwqMfkS1ZPbpdmo7wrKHaD37EPn2VBQzt5uZ"
+      }
+    },
+    "after_refund": {
+      "challenge": {
+        "address": "FqDh9vgdAXZgVDt1y4VftqTVCpJHEFZ9CuRHGtCDqjXJ",
+        "exists": true,
+        "owner": "Fn8tmrH5Um6ENddFzu2TRMCQdGadvARB5CHC8Djwwuqz",
+        "lamports": 1254025,
+        "dataLength": 359,
+        "challenge": {
+          "challengeId": "1797885020490",
+          "creator": "FrD3NjeseBMDGET5UsKFMmL3MpSvrxJfwpqDxg5NzNdv",
+          "mint": "EFsBZwXJFwqMfkS1ZPbpdmo7wrKHaD37EPn2VBQzt5uZ",
+          "vault": "FEYzmocq9cPuQ9NP5XgVwqzmyQRBUMj6qvKN4JJvQKRZ",
+          "expiresAt": "1797885139",
+          "prize": "1000",
+          "clue": "m1-refund-probe",
+          "status": 4,
+          "winner": "11111111111111111111111111111111",
+          "session": "dVj1RwsxNhBwJBNwpXh5Qsjb8PWvGZd49ijMJwn7fb5",
+          "rentPayer": "FrD3NjeseBMDGET5UsKFMmL3MpSvrxJfwpqDxg5NzNdv",
+          "rollback": 0,
+          "bump": 253
+        }
+      },
+      "session": {
+        "address": "dVj1RwsxNhBwJBNwpXh5Qsjb8PWvGZd49ijMJwn7fb5",
+        "exists": true,
+        "owner": "DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh",
+        "lamports": 1944125,
+        "dataLength": 627
+      },
+      "vault": {
+        "address": "FEYzmocq9cPuQ9NP5XgVwqzmyQRBUMj6qvKN4JJvQKRZ",
+        "exists": true,
+        "owner": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+        "lamports": 754475,
+        "dataLength": 165,
+        "tokenAmount": "0",
+        "tokenAuthority": "BFENFFXawNX8Pzv1bbeA8yWzy6PdWu285PVgpCce5YTr",
+        "tokenDelegate": null,
+        "mint": "EFsBZwXJFwqMfkS1ZPbpdmo7wrKHaD37EPn2VBQzt5uZ"
+      },
+      "creatorAta": {
+        "address": "2aBjtxuyGDmRfhEVaZdTtt2Fo21neFY8TKBnJ2XkZHqj",
+        "exists": true,
+        "owner": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+        "lamports": 754475,
+        "dataLength": 165,
+        "tokenAmount": "1000",
+        "tokenAuthority": "FrD3NjeseBMDGET5UsKFMmL3MpSvrxJfwpqDxg5NzNdv",
+        "tokenDelegate": null,
+        "mint": "EFsBZwXJFwqMfkS1ZPbpdmo7wrKHaD37EPn2VBQzt5uZ"
+      },
+      "decoyAta": {
+        "address": "96jQXQt4akK3g6vcAaUKjrRNb3iP1Eg8XBwZVu9bvMMY",
+        "exists": true,
+        "owner": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+        "lamports": 754475,
+        "dataLength": 165,
+        "tokenAmount": "0",
+        "tokenAuthority": "GWyEFNM191wSxmVzJbxCRzKSfDF5qo4cQDia9x1NirBA",
+        "tokenDelegate": null,
+        "mint": "EFsBZwXJFwqMfkS1ZPbpdmo7wrKHaD37EPn2VBQzt5uZ"
+      }
+    },
+    "after_finalize_attempt": {
+      "challenge": {
+        "address": "FqDh9vgdAXZgVDt1y4VftqTVCpJHEFZ9CuRHGtCDqjXJ",
+        "exists": true,
+        "owner": "Fn8tmrH5Um6ENddFzu2TRMCQdGadvARB5CHC8Djwwuqz",
+        "lamports": 1254025,
+        "dataLength": 359,
+        "challenge": {
+          "challengeId": "1797885020490",
+          "creator": "FrD3NjeseBMDGET5UsKFMmL3MpSvrxJfwpqDxg5NzNdv",
+          "mint": "EFsBZwXJFwqMfkS1ZPbpdmo7wrKHaD37EPn2VBQzt5uZ",
+          "vault": "FEYzmocq9cPuQ9NP5XgVwqzmyQRBUMj6qvKN4JJvQKRZ",
+          "expiresAt": "1797885139",
+          "prize": "1000",
+          "clue": "m1-refund-probe",
+          "status": 4,
+          "winner": "11111111111111111111111111111111",
+          "session": "dVj1RwsxNhBwJBNwpXh5Qsjb8PWvGZd49ijMJwn7fb5",
+          "rentPayer": "FrD3NjeseBMDGET5UsKFMmL3MpSvrxJfwpqDxg5NzNdv",
+          "rollback": 0,
+          "bump": 253
+        }
+      },
+      "session": {
+        "address": "dVj1RwsxNhBwJBNwpXh5Qsjb8PWvGZd49ijMJwn7fb5",
+        "exists": true,
+        "owner": "DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh",
+        "lamports": 1944125,
+        "dataLength": 627
+      },
+      "vault": {
+        "address": "FEYzmocq9cPuQ9NP5XgVwqzmyQRBUMj6qvKN4JJvQKRZ",
+        "exists": true,
+        "owner": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+        "lamports": 754475,
+        "dataLength": 165,
+        "tokenAmount": "0",
+        "tokenAuthority": "BFENFFXawNX8Pzv1bbeA8yWzy6PdWu285PVgpCce5YTr",
+        "tokenDelegate": null,
+        "mint": "EFsBZwXJFwqMfkS1ZPbpdmo7wrKHaD37EPn2VBQzt5uZ"
+      },
+      "creatorAta": {
+        "address": "2aBjtxuyGDmRfhEVaZdTtt2Fo21neFY8TKBnJ2XkZHqj",
+        "exists": true,
+        "owner": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+        "lamports": 754475,
+        "dataLength": 165,
+        "tokenAmount": "1000",
+        "tokenAuthority": "FrD3NjeseBMDGET5UsKFMmL3MpSvrxJfwpqDxg5NzNdv",
+        "tokenDelegate": null,
+        "mint": "EFsBZwXJFwqMfkS1ZPbpdmo7wrKHaD37EPn2VBQzt5uZ"
+      },
+      "decoyAta": {
+        "address": "96jQXQt4akK3g6vcAaUKjrRNb3iP1Eg8XBwZVu9bvMMY",
+        "exists": true,
+        "owner": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+        "lamports": 754475,
+        "dataLength": 165,
+        "tokenAmount": "0",
+        "tokenAuthority": "GWyEFNM191wSxmVzJbxCRzKSfDF5qo4cQDia9x1NirBA",
+        "tokenDelegate": null,
+        "mint": "EFsBZwXJFwqMfkS1ZPbpdmo7wrKHaD37EPn2VBQzt5uZ"
+      }
+    }
+  },
+  "sessionOwnerBeforeRefund": "DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh",
+  "clockAtRefund": "1797885140",
+  "verdict": "PASS",
+  "results": [
+    {
+      "name": "A",
+      "pass": true
+    },
+    {
+      "name": "E_vault_distinct",
+      "pass": true
+    },
+    {
+      "name": "E_destination",
+      "pass": true
+    },
+    {
+      "name": "B",
+      "pass": true
+    },
+    {
+      "name": "C",
+      "pass": true
+    },
+    {
+      "name": "D",
+      "pass": true
+    },
+    {
+      "name": "F",
+      "pass": true
+    }
+  ],
+  "finishedAt": "2026-12-21T20:32:38.245Z",
+  "correctedAt": "2026-12-21T20:33:22.845Z"
+}

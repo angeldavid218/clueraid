@@ -1,0 +1,2994 @@
+{
+  "failures": [],
+  "fixtureSha256": "eddb8a177c203038160f1d233c77062c5128d40716eeb893a762984e3ad3669c",
+  "pass": true,
+  "patched_m3_1": {
+    "binary": "../target/deploy/m3_1_guess_guard.so",
+    "binarySha256": "800f53e67ea785fb6011742ee4af6f155166d4bfa0b6229f140f122c4bfed3bf",
+    "programId": "BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp",
+    "tests": {
+      "A_guess_then_sanitize": {
+        "everyCandidateRejected": true,
+        "identicalForEveryCandidate": true,
+        "rows": [
+          {
+            "candidate": "answer",
+            "observed": {
+              "customCode": 6036,
+              "error": "InstructionError(0, Custom(6036))",
+              "failedInstruction": 0,
+              "innerInstructions": 0,
+              "logs": [
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp invoke [1]",
+                "Program log: Instruction: SubmitGuess",
+                "Program log: AnchorError thrown in programs/m3-1-guess-guard/src/lib.rs:478. Error Code: NotSoleInstruction. Error Number: 6036. Error Message: instruction must be the only instruction in its transaction.",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp consumed 13777 of 400000 compute units",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp failed: custom program error: 0x1794"
+              ],
+              "ok": false,
+              "returnDataLength": 0,
+              "unitsConsumed": 13777
+            }
+          },
+          {
+            "candidate": "random",
+            "observed": {
+              "customCode": 6036,
+              "error": "InstructionError(0, Custom(6036))",
+              "failedInstruction": 0,
+              "innerInstructions": 0,
+              "logs": [
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp invoke [1]",
+                "Program log: Instruction: SubmitGuess",
+                "Program log: AnchorError thrown in programs/m3-1-guess-guard/src/lib.rs:478. Error Code: NotSoleInstruction. Error Number: 6036. Error Message: instruction must be the only instruction in its transaction.",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp consumed 13777 of 400000 compute units",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp failed: custom program error: 0x1794"
+              ],
+              "ok": false,
+              "returnDataLength": 0,
+              "unitsConsumed": 13777
+            }
+          },
+          {
+            "candidate": "first byte differs",
+            "observed": {
+              "customCode": 6036,
+              "error": "InstructionError(0, Custom(6036))",
+              "failedInstruction": 0,
+              "innerInstructions": 0,
+              "logs": [
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp invoke [1]",
+                "Program log: Instruction: SubmitGuess",
+                "Program log: AnchorError thrown in programs/m3-1-guess-guard/src/lib.rs:478. Error Code: NotSoleInstruction. Error Number: 6036. Error Message: instruction must be the only instruction in its transaction.",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp consumed 13777 of 400000 compute units",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp failed: custom program error: 0x1794"
+              ],
+              "ok": false,
+              "returnDataLength": 0,
+              "unitsConsumed": 13777
+            }
+          },
+          {
+            "candidate": "last byte differs",
+            "observed": {
+              "customCode": 6036,
+              "error": "InstructionError(0, Custom(6036))",
+              "failedInstruction": 0,
+              "innerInstructions": 0,
+              "logs": [
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp invoke [1]",
+                "Program log: Instruction: SubmitGuess",
+                "Program log: AnchorError thrown in programs/m3-1-guess-guard/src/lib.rs:478. Error Code: NotSoleInstruction. Error Number: 6036. Error Message: instruction must be the only instruction in its transaction.",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp consumed 13777 of 400000 compute units",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp failed: custom program error: 0x1794"
+              ],
+              "ok": false,
+              "returnDataLength": 0,
+              "unitsConsumed": 13777
+            }
+          },
+          {
+            "candidate": "every byte differs",
+            "observed": {
+              "customCode": 6036,
+              "error": "InstructionError(0, Custom(6036))",
+              "failedInstruction": 0,
+              "innerInstructions": 0,
+              "logs": [
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp invoke [1]",
+                "Program log: Instruction: SubmitGuess",
+                "Program log: AnchorError thrown in programs/m3-1-guess-guard/src/lib.rs:478. Error Code: NotSoleInstruction. Error Number: 6036. Error Message: instruction must be the only instruction in its transaction.",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp consumed 13777 of 400000 compute units",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp failed: custom program error: 0x1794"
+              ],
+              "ok": false,
+              "returnDataLength": 0,
+              "unitsConsumed": 13777
+            }
+          }
+        ],
+        "transaction": "submit_guess(candidate), sanitize"
+      },
+      "B_sanitize_then_guess": {
+        "everyCandidateRejected": true,
+        "identicalForEveryCandidate": true,
+        "rows": [
+          {
+            "candidate": "answer",
+            "observed": {
+              "customCode": 6036,
+              "error": "InstructionError(0, Custom(6036))",
+              "failedInstruction": 0,
+              "innerInstructions": 0,
+              "logs": [
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp invoke [1]",
+                "Program log: Instruction: Sanitize",
+                "Program log: AnchorError thrown in programs/m3-1-guess-guard/src/lib.rs:478. Error Code: NotSoleInstruction. Error Number: 6036. Error Message: instruction must be the only instruction in its transaction.",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp consumed 13673 of 400000 compute units",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp failed: custom program error: 0x1794"
+              ],
+              "ok": false,
+              "returnDataLength": 0,
+              "unitsConsumed": 13673
+            }
+          },
+          {
+            "candidate": "random",
+            "observed": {
+              "customCode": 6036,
+              "error": "InstructionError(0, Custom(6036))",
+              "failedInstruction": 0,
+              "innerInstructions": 0,
+              "logs": [
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp invoke [1]",
+                "Program log: Instruction: Sanitize",
+                "Program log: AnchorError thrown in programs/m3-1-guess-guard/src/lib.rs:478. Error Code: NotSoleInstruction. Error Number: 6036. Error Message: instruction must be the only instruction in its transaction.",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp consumed 13673 of 400000 compute units",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp failed: custom program error: 0x1794"
+              ],
+              "ok": false,
+              "returnDataLength": 0,
+              "unitsConsumed": 13673
+            }
+          },
+          {
+            "candidate": "first byte differs",
+            "observed": {
+              "customCode": 6036,
+              "error": "InstructionError(0, Custom(6036))",
+              "failedInstruction": 0,
+              "innerInstructions": 0,
+              "logs": [
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp invoke [1]",
+                "Program log: Instruction: Sanitize",
+                "Program log: AnchorError thrown in programs/m3-1-guess-guard/src/lib.rs:478. Error Code: NotSoleInstruction. Error Number: 6036. Error Message: instruction must be the only instruction in its transaction.",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp consumed 13673 of 400000 compute units",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp failed: custom program error: 0x1794"
+              ],
+              "ok": false,
+              "returnDataLength": 0,
+              "unitsConsumed": 13673
+            }
+          },
+          {
+            "candidate": "last byte differs",
+            "observed": {
+              "customCode": 6036,
+              "error": "InstructionError(0, Custom(6036))",
+              "failedInstruction": 0,
+              "innerInstructions": 0,
+              "logs": [
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp invoke [1]",
+                "Program log: Instruction: Sanitize",
+                "Program log: AnchorError thrown in programs/m3-1-guess-guard/src/lib.rs:478. Error Code: NotSoleInstruction. Error Number: 6036. Error Message: instruction must be the only instruction in its transaction.",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp consumed 13673 of 400000 compute units",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp failed: custom program error: 0x1794"
+              ],
+              "ok": false,
+              "returnDataLength": 0,
+              "unitsConsumed": 13673
+            }
+          },
+          {
+            "candidate": "every byte differs",
+            "observed": {
+              "customCode": 6036,
+              "error": "InstructionError(0, Custom(6036))",
+              "failedInstruction": 0,
+              "innerInstructions": 0,
+              "logs": [
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp invoke [1]",
+                "Program log: Instruction: Sanitize",
+                "Program log: AnchorError thrown in programs/m3-1-guess-guard/src/lib.rs:478. Error Code: NotSoleInstruction. Error Number: 6036. Error Message: instruction must be the only instruction in its transaction.",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp consumed 13673 of 400000 compute units",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp failed: custom program error: 0x1794"
+              ],
+              "ok": false,
+              "returnDataLength": 0,
+              "unitsConsumed": 13673
+            }
+          }
+        ],
+        "transaction": "sanitize, submit_guess(candidate)"
+      },
+      "C_two_guesses": {
+        "everyCandidateRejected": true,
+        "identicalForEveryCandidate": true,
+        "rows": [
+          {
+            "candidate": "answer",
+            "observed": {
+              "customCode": 6036,
+              "error": "InstructionError(0, Custom(6036))",
+              "failedInstruction": 0,
+              "innerInstructions": 0,
+              "logs": [
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp invoke [1]",
+                "Program log: Instruction: SubmitGuess",
+                "Program log: AnchorError thrown in programs/m3-1-guess-guard/src/lib.rs:478. Error Code: NotSoleInstruction. Error Number: 6036. Error Message: instruction must be the only instruction in its transaction.",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp consumed 13777 of 400000 compute units",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp failed: custom program error: 0x1794"
+              ],
+              "ok": false,
+              "returnDataLength": 0,
+              "unitsConsumed": 13777
+            }
+          },
+          {
+            "candidate": "random",
+            "observed": {
+              "customCode": 6036,
+              "error": "InstructionError(0, Custom(6036))",
+              "failedInstruction": 0,
+              "innerInstructions": 0,
+              "logs": [
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp invoke [1]",
+                "Program log: Instruction: SubmitGuess",
+                "Program log: AnchorError thrown in programs/m3-1-guess-guard/src/lib.rs:478. Error Code: NotSoleInstruction. Error Number: 6036. Error Message: instruction must be the only instruction in its transaction.",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp consumed 13777 of 400000 compute units",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp failed: custom program error: 0x1794"
+              ],
+              "ok": false,
+              "returnDataLength": 0,
+              "unitsConsumed": 13777
+            }
+          },
+          {
+            "candidate": "first byte differs",
+            "observed": {
+              "customCode": 6036,
+              "error": "InstructionError(0, Custom(6036))",
+              "failedInstruction": 0,
+              "innerInstructions": 0,
+              "logs": [
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp invoke [1]",
+                "Program log: Instruction: SubmitGuess",
+                "Program log: AnchorError thrown in programs/m3-1-guess-guard/src/lib.rs:478. Error Code: NotSoleInstruction. Error Number: 6036. Error Message: instruction must be the only instruction in its transaction.",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp consumed 13777 of 400000 compute units",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp failed: custom program error: 0x1794"
+              ],
+              "ok": false,
+              "returnDataLength": 0,
+              "unitsConsumed": 13777
+            }
+          },
+          {
+            "candidate": "last byte differs",
+            "observed": {
+              "customCode": 6036,
+              "error": "InstructionError(0, Custom(6036))",
+              "failedInstruction": 0,
+              "innerInstructions": 0,
+              "logs": [
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp invoke [1]",
+                "Program log: Instruction: SubmitGuess",
+                "Program log: AnchorError thrown in programs/m3-1-guess-guard/src/lib.rs:478. Error Code: NotSoleInstruction. Error Number: 6036. Error Message: instruction must be the only instruction in its transaction.",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp consumed 13777 of 400000 compute units",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp failed: custom program error: 0x1794"
+              ],
+              "ok": false,
+              "returnDataLength": 0,
+              "unitsConsumed": 13777
+            }
+          },
+          {
+            "candidate": "every byte differs",
+            "observed": {
+              "customCode": 6036,
+              "error": "InstructionError(0, Custom(6036))",
+              "failedInstruction": 0,
+              "innerInstructions": 0,
+              "logs": [
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp invoke [1]",
+                "Program log: Instruction: SubmitGuess",
+                "Program log: AnchorError thrown in programs/m3-1-guess-guard/src/lib.rs:478. Error Code: NotSoleInstruction. Error Number: 6036. Error Message: instruction must be the only instruction in its transaction.",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp consumed 13777 of 400000 compute units",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp failed: custom program error: 0x1794"
+              ],
+              "ok": false,
+              "returnDataLength": 0,
+              "unitsConsumed": 13777
+            }
+          }
+        ],
+        "transaction": "submit_guess(miss) by one key, submit_guess(candidate) by another"
+      },
+      "C_two_guesses_then_sanitize": {
+        "everyCandidateRejected": true,
+        "identicalForEveryCandidate": true,
+        "rows": [
+          {
+            "candidate": "answer",
+            "observed": {
+              "customCode": 6036,
+              "error": "InstructionError(0, Custom(6036))",
+              "failedInstruction": 0,
+              "innerInstructions": 0,
+              "logs": [
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp invoke [1]",
+                "Program log: Instruction: SubmitGuess",
+                "Program log: AnchorError thrown in programs/m3-1-guess-guard/src/lib.rs:478. Error Code: NotSoleInstruction. Error Number: 6036. Error Message: instruction must be the only instruction in its transaction.",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp consumed 13777 of 600000 compute units",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp failed: custom program error: 0x1794"
+              ],
+              "ok": false,
+              "returnDataLength": 0,
+              "unitsConsumed": 13777
+            }
+          },
+          {
+            "candidate": "random",
+            "observed": {
+              "customCode": 6036,
+              "error": "InstructionError(0, Custom(6036))",
+              "failedInstruction": 0,
+              "innerInstructions": 0,
+              "logs": [
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp invoke [1]",
+                "Program log: Instruction: SubmitGuess",
+                "Program log: AnchorError thrown in programs/m3-1-guess-guard/src/lib.rs:478. Error Code: NotSoleInstruction. Error Number: 6036. Error Message: instruction must be the only instruction in its transaction.",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp consumed 13777 of 600000 compute units",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp failed: custom program error: 0x1794"
+              ],
+              "ok": false,
+              "returnDataLength": 0,
+              "unitsConsumed": 13777
+            }
+          },
+          {
+            "candidate": "first byte differs",
+            "observed": {
+              "customCode": 6036,
+              "error": "InstructionError(0, Custom(6036))",
+              "failedInstruction": 0,
+              "innerInstructions": 0,
+              "logs": [
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp invoke [1]",
+                "Program log: Instruction: SubmitGuess",
+                "Program log: AnchorError thrown in programs/m3-1-guess-guard/src/lib.rs:478. Error Code: NotSoleInstruction. Error Number: 6036. Error Message: instruction must be the only instruction in its transaction.",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp consumed 13777 of 600000 compute units",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp failed: custom program error: 0x1794"
+              ],
+              "ok": false,
+              "returnDataLength": 0,
+              "unitsConsumed": 13777
+            }
+          },
+          {
+            "candidate": "last byte differs",
+            "observed": {
+              "customCode": 6036,
+              "error": "InstructionError(0, Custom(6036))",
+              "failedInstruction": 0,
+              "innerInstructions": 0,
+              "logs": [
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp invoke [1]",
+                "Program log: Instruction: SubmitGuess",
+                "Program log: AnchorError thrown in programs/m3-1-guess-guard/src/lib.rs:478. Error Code: NotSoleInstruction. Error Number: 6036. Error Message: instruction must be the only instruction in its transaction.",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp consumed 13777 of 600000 compute units",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp failed: custom program error: 0x1794"
+              ],
+              "ok": false,
+              "returnDataLength": 0,
+              "unitsConsumed": 13777
+            }
+          },
+          {
+            "candidate": "every byte differs",
+            "observed": {
+              "customCode": 6036,
+              "error": "InstructionError(0, Custom(6036))",
+              "failedInstruction": 0,
+              "innerInstructions": 0,
+              "logs": [
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp invoke [1]",
+                "Program log: Instruction: SubmitGuess",
+                "Program log: AnchorError thrown in programs/m3-1-guess-guard/src/lib.rs:478. Error Code: NotSoleInstruction. Error Number: 6036. Error Message: instruction must be the only instruction in its transaction.",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp consumed 13777 of 600000 compute units",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp failed: custom program error: 0x1794"
+              ],
+              "ok": false,
+              "returnDataLength": 0,
+              "unitsConsumed": 13777
+            }
+          }
+        ],
+        "transaction": "submit_guess(miss), submit_guess(candidate), sanitize"
+      },
+      "D_compute_budget": {
+        "rows": [
+          {
+            "observed": {
+              "customCode": null,
+              "error": null,
+              "failedInstruction": null,
+              "innerInstructions": 0,
+              "logs": [
+                "Program ComputeBudget111111111111111111111111111111 invoke [1]",
+                "Program ComputeBudget111111111111111111111111111111 success",
+                "Program ComputeBudget111111111111111111111111111111 invoke [1]",
+                "Program ComputeBudget111111111111111111111111111111 success",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp invoke [1]",
+                "Program log: Instruction: SubmitGuess",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp consumed 14571 of 199700 compute units",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp success"
+              ],
+              "ok": true,
+              "returnDataLength": 0,
+              "unitsConsumed": 14871
+            },
+            "transaction": "limit and price, then guess"
+          },
+          {
+            "observed": {
+              "customCode": null,
+              "error": null,
+              "failedInstruction": null,
+              "innerInstructions": 0,
+              "logs": [
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp invoke [1]",
+                "Program log: Instruction: SubmitGuess",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp consumed 13768 of 200000 compute units",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp success",
+                "Program ComputeBudget111111111111111111111111111111 invoke [1]",
+                "Program ComputeBudget111111111111111111111111111111 success"
+              ],
+              "ok": true,
+              "returnDataLength": 0,
+              "unitsConsumed": 13918
+            },
+            "transaction": "guess, then limit"
+          },
+          {
+            "observed": {
+              "customCode": 6027,
+              "error": "InstructionError(1, Custom(6027))",
+              "failedInstruction": 1,
+              "innerInstructions": 0,
+              "logs": [
+                "Program ComputeBudget111111111111111111111111111111 invoke [1]",
+                "Program ComputeBudget111111111111111111111111111111 success",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp invoke [1]",
+                "Program log: Instruction: Sanitize",
+                "Program log: AnchorError thrown in programs/m3-1-guess-guard/src/lib.rs:372. Error Code: NoWinner. Error Number: 6027. Error Message: session has no winner.",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp consumed 13283 of 199850 compute units",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp failed: custom program error: 0x178b"
+              ],
+              "ok": false,
+              "returnDataLength": 0,
+              "unitsConsumed": 13433
+            },
+            "transaction": "limit, then sanitize"
+          },
+          {
+            "observed": {
+              "customCode": 6037,
+              "error": "InstructionError(1, Custom(6037))",
+              "failedInstruction": 1,
+              "innerInstructions": 0,
+              "logs": [
+                "Program ComputeBudget111111111111111111111111111111 invoke [1]",
+                "Program ComputeBudget111111111111111111111111111111 success",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp invoke [1]",
+                "Program log: Instruction: SubmitGuess",
+                "Program log: AnchorError thrown in programs/m3-1-guess-guard/src/lib.rs:482. Error Code: ComputeBudgetInstructionNotAllowed. Error Number: 6037. Error Message: only SetComputeUnitLimit and SetComputeUnitPrice may accompany this instruction.",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp consumed 12018 of 202850 compute units",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp failed: custom program error: 0x1795"
+              ],
+              "ok": false,
+              "returnDataLength": 0,
+              "unitsConsumed": 12176
+            },
+            "transaction": "heap frame, then guess"
+          }
+        ]
+      },
+      "E_cpi_guess": {
+        "everyCandidateRejected": true,
+        "identicalForEveryCandidate": true,
+        "rows": [
+          {
+            "candidate": "answer",
+            "observed": {
+              "customCode": 6033,
+              "error": "InstructionError(0, Custom(6033))",
+              "failedInstruction": 0,
+              "innerInstructions": 1,
+              "logs": [
+                "Program E4bKvhdGPML9ThT8ypCbhjWVmsPgius57sZYsLyokwem invoke [1]",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp invoke [2]",
+                "Program log: Instruction: SubmitGuess",
+                "Program log: AnchorError thrown in programs/m3-1-guess-guard/src/lib.rs:446. Error Code: NestedInvocation. Error Number: 6033. Error Message: instruction must be called at transaction level, not by another program.",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp consumed 10941 of 195429 compute units",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp failed: custom program error: 0x1791",
+                "Program E4bKvhdGPML9ThT8ypCbhjWVmsPgius57sZYsLyokwem consumed 15512 of 200000 compute units",
+                "Program E4bKvhdGPML9ThT8ypCbhjWVmsPgius57sZYsLyokwem failed: custom program error: 0x1791"
+              ],
+              "ok": false,
+              "returnDataLength": 0,
+              "unitsConsumed": 15512
+            }
+          },
+          {
+            "candidate": "random",
+            "observed": {
+              "customCode": 6033,
+              "error": "InstructionError(0, Custom(6033))",
+              "failedInstruction": 0,
+              "innerInstructions": 1,
+              "logs": [
+                "Program E4bKvhdGPML9ThT8ypCbhjWVmsPgius57sZYsLyokwem invoke [1]",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp invoke [2]",
+                "Program log: Instruction: SubmitGuess",
+                "Program log: AnchorError thrown in programs/m3-1-guess-guard/src/lib.rs:446. Error Code: NestedInvocation. Error Number: 6033. Error Message: instruction must be called at transaction level, not by another program.",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp consumed 10941 of 195429 compute units",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp failed: custom program error: 0x1791",
+                "Program E4bKvhdGPML9ThT8ypCbhjWVmsPgius57sZYsLyokwem consumed 15512 of 200000 compute units",
+                "Program E4bKvhdGPML9ThT8ypCbhjWVmsPgius57sZYsLyokwem failed: custom program error: 0x1791"
+              ],
+              "ok": false,
+              "returnDataLength": 0,
+              "unitsConsumed": 15512
+            }
+          },
+          {
+            "candidate": "first byte differs",
+            "observed": {
+              "customCode": 6033,
+              "error": "InstructionError(0, Custom(6033))",
+              "failedInstruction": 0,
+              "innerInstructions": 1,
+              "logs": [
+                "Program E4bKvhdGPML9ThT8ypCbhjWVmsPgius57sZYsLyokwem invoke [1]",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp invoke [2]",
+                "Program log: Instruction: SubmitGuess",
+                "Program log: AnchorError thrown in programs/m3-1-guess-guard/src/lib.rs:446. Error Code: NestedInvocation. Error Number: 6033. Error Message: instruction must be called at transaction level, not by another program.",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp consumed 10941 of 195429 compute units",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp failed: custom program error: 0x1791",
+                "Program E4bKvhdGPML9ThT8ypCbhjWVmsPgius57sZYsLyokwem consumed 15512 of 200000 compute units",
+                "Program E4bKvhdGPML9ThT8ypCbhjWVmsPgius57sZYsLyokwem failed: custom program error: 0x1791"
+              ],
+              "ok": false,
+              "returnDataLength": 0,
+              "unitsConsumed": 15512
+            }
+          },
+          {
+            "candidate": "last byte differs",
+            "observed": {
+              "customCode": 6033,
+              "error": "InstructionError(0, Custom(6033))",
+              "failedInstruction": 0,
+              "innerInstructions": 1,
+              "logs": [
+                "Program E4bKvhdGPML9ThT8ypCbhjWVmsPgius57sZYsLyokwem invoke [1]",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp invoke [2]",
+                "Program log: Instruction: SubmitGuess",
+                "Program log: AnchorError thrown in programs/m3-1-guess-guard/src/lib.rs:446. Error Code: NestedInvocation. Error Number: 6033. Error Message: instruction must be called at transaction level, not by another program.",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp consumed 10941 of 195429 compute units",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp failed: custom program error: 0x1791",
+                "Program E4bKvhdGPML9ThT8ypCbhjWVmsPgius57sZYsLyokwem consumed 15512 of 200000 compute units",
+                "Program E4bKvhdGPML9ThT8ypCbhjWVmsPgius57sZYsLyokwem failed: custom program error: 0x1791"
+              ],
+              "ok": false,
+              "returnDataLength": 0,
+              "unitsConsumed": 15512
+            }
+          },
+          {
+            "candidate": "every byte differs",
+            "observed": {
+              "customCode": 6033,
+              "error": "InstructionError(0, Custom(6033))",
+              "failedInstruction": 0,
+              "innerInstructions": 1,
+              "logs": [
+                "Program E4bKvhdGPML9ThT8ypCbhjWVmsPgius57sZYsLyokwem invoke [1]",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp invoke [2]",
+                "Program log: Instruction: SubmitGuess",
+                "Program log: AnchorError thrown in programs/m3-1-guess-guard/src/lib.rs:446. Error Code: NestedInvocation. Error Number: 6033. Error Message: instruction must be called at transaction level, not by another program.",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp consumed 10941 of 195429 compute units",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp failed: custom program error: 0x1791",
+                "Program E4bKvhdGPML9ThT8ypCbhjWVmsPgius57sZYsLyokwem consumed 15512 of 200000 compute units",
+                "Program E4bKvhdGPML9ThT8ypCbhjWVmsPgius57sZYsLyokwem failed: custom program error: 0x1791"
+              ],
+              "ok": false,
+              "returnDataLength": 0,
+              "unitsConsumed": 15512
+            }
+          }
+        ],
+        "transaction": "another program calls submit_guess(candidate)"
+      },
+      "E_cpi_guess_then_cpi_sanitize": {
+        "everyCandidateRejected": true,
+        "identicalForEveryCandidate": true,
+        "rows": [
+          {
+            "candidate": "answer",
+            "observed": {
+              "customCode": 6033,
+              "error": "InstructionError(0, Custom(6033))",
+              "failedInstruction": 0,
+              "innerInstructions": 1,
+              "logs": [
+                "Program E4bKvhdGPML9ThT8ypCbhjWVmsPgius57sZYsLyokwem invoke [1]",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp invoke [2]",
+                "Program log: Instruction: SubmitGuess",
+                "Program log: AnchorError thrown in programs/m3-1-guess-guard/src/lib.rs:446. Error Code: NestedInvocation. Error Number: 6033. Error Message: instruction must be called at transaction level, not by another program.",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp consumed 10941 of 195425 compute units",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp failed: custom program error: 0x1791",
+                "Program E4bKvhdGPML9ThT8ypCbhjWVmsPgius57sZYsLyokwem consumed 15516 of 200000 compute units",
+                "Program E4bKvhdGPML9ThT8ypCbhjWVmsPgius57sZYsLyokwem failed: custom program error: 0x1791"
+              ],
+              "ok": false,
+              "returnDataLength": 0,
+              "unitsConsumed": 15516
+            }
+          },
+          {
+            "candidate": "random",
+            "observed": {
+              "customCode": 6033,
+              "error": "InstructionError(0, Custom(6033))",
+              "failedInstruction": 0,
+              "innerInstructions": 1,
+              "logs": [
+                "Program E4bKvhdGPML9ThT8ypCbhjWVmsPgius57sZYsLyokwem invoke [1]",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp invoke [2]",
+                "Program log: Instruction: SubmitGuess",
+                "Program log: AnchorError thrown in programs/m3-1-guess-guard/src/lib.rs:446. Error Code: NestedInvocation. Error Number: 6033. Error Message: instruction must be called at transaction level, not by another program.",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp consumed 10941 of 195425 compute units",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp failed: custom program error: 0x1791",
+                "Program E4bKvhdGPML9ThT8ypCbhjWVmsPgius57sZYsLyokwem consumed 15516 of 200000 compute units",
+                "Program E4bKvhdGPML9ThT8ypCbhjWVmsPgius57sZYsLyokwem failed: custom program error: 0x1791"
+              ],
+              "ok": false,
+              "returnDataLength": 0,
+              "unitsConsumed": 15516
+            }
+          },
+          {
+            "candidate": "first byte differs",
+            "observed": {
+              "customCode": 6033,
+              "error": "InstructionError(0, Custom(6033))",
+              "failedInstruction": 0,
+              "innerInstructions": 1,
+              "logs": [
+                "Program E4bKvhdGPML9ThT8ypCbhjWVmsPgius57sZYsLyokwem invoke [1]",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp invoke [2]",
+                "Program log: Instruction: SubmitGuess",
+                "Program log: AnchorError thrown in programs/m3-1-guess-guard/src/lib.rs:446. Error Code: NestedInvocation. Error Number: 6033. Error Message: instruction must be called at transaction level, not by another program.",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp consumed 10941 of 195425 compute units",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp failed: custom program error: 0x1791",
+                "Program E4bKvhdGPML9ThT8ypCbhjWVmsPgius57sZYsLyokwem consumed 15516 of 200000 compute units",
+                "Program E4bKvhdGPML9ThT8ypCbhjWVmsPgius57sZYsLyokwem failed: custom program error: 0x1791"
+              ],
+              "ok": false,
+              "returnDataLength": 0,
+              "unitsConsumed": 15516
+            }
+          },
+          {
+            "candidate": "last byte differs",
+            "observed": {
+              "customCode": 6033,
+              "error": "InstructionError(0, Custom(6033))",
+              "failedInstruction": 0,
+              "innerInstructions": 1,
+              "logs": [
+                "Program E4bKvhdGPML9ThT8ypCbhjWVmsPgius57sZYsLyokwem invoke [1]",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp invoke [2]",
+                "Program log: Instruction: SubmitGuess",
+                "Program log: AnchorError thrown in programs/m3-1-guess-guard/src/lib.rs:446. Error Code: NestedInvocation. Error Number: 6033. Error Message: instruction must be called at transaction level, not by another program.",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp consumed 10941 of 195425 compute units",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp failed: custom program error: 0x1791",
+                "Program E4bKvhdGPML9ThT8ypCbhjWVmsPgius57sZYsLyokwem consumed 15516 of 200000 compute units",
+                "Program E4bKvhdGPML9ThT8ypCbhjWVmsPgius57sZYsLyokwem failed: custom program error: 0x1791"
+              ],
+              "ok": false,
+              "returnDataLength": 0,
+              "unitsConsumed": 15516
+            }
+          },
+          {
+            "candidate": "every byte differs",
+            "observed": {
+              "customCode": 6033,
+              "error": "InstructionError(0, Custom(6033))",
+              "failedInstruction": 0,
+              "innerInstructions": 1,
+              "logs": [
+                "Program E4bKvhdGPML9ThT8ypCbhjWVmsPgius57sZYsLyokwem invoke [1]",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp invoke [2]",
+                "Program log: Instruction: SubmitGuess",
+                "Program log: AnchorError thrown in programs/m3-1-guess-guard/src/lib.rs:446. Error Code: NestedInvocation. Error Number: 6033. Error Message: instruction must be called at transaction level, not by another program.",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp consumed 10941 of 195425 compute units",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp failed: custom program error: 0x1791",
+                "Program E4bKvhdGPML9ThT8ypCbhjWVmsPgius57sZYsLyokwem consumed 15516 of 200000 compute units",
+                "Program E4bKvhdGPML9ThT8ypCbhjWVmsPgius57sZYsLyokwem failed: custom program error: 0x1791"
+              ],
+              "ok": false,
+              "returnDataLength": 0,
+              "unitsConsumed": 15516
+            }
+          }
+        ],
+        "transaction": "another program calls submit_guess(candidate) and then sanitize"
+      },
+      "E_cpi_guess_then_top_level_sanitize": {
+        "everyCandidateRejected": true,
+        "identicalForEveryCandidate": true,
+        "rows": [
+          {
+            "candidate": "answer",
+            "observed": {
+              "customCode": 6033,
+              "error": "InstructionError(0, Custom(6033))",
+              "failedInstruction": 0,
+              "innerInstructions": 1,
+              "logs": [
+                "Program E4bKvhdGPML9ThT8ypCbhjWVmsPgius57sZYsLyokwem invoke [1]",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp invoke [2]",
+                "Program log: Instruction: SubmitGuess",
+                "Program log: AnchorError thrown in programs/m3-1-guess-guard/src/lib.rs:446. Error Code: NestedInvocation. Error Number: 6033. Error Message: instruction must be called at transaction level, not by another program.",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp consumed 10941 of 395429 compute units",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp failed: custom program error: 0x1791",
+                "Program E4bKvhdGPML9ThT8ypCbhjWVmsPgius57sZYsLyokwem consumed 15512 of 400000 compute units",
+                "Program E4bKvhdGPML9ThT8ypCbhjWVmsPgius57sZYsLyokwem failed: custom program error: 0x1791"
+              ],
+              "ok": false,
+              "returnDataLength": 0,
+              "unitsConsumed": 15512
+            }
+          },
+          {
+            "candidate": "random",
+            "observed": {
+              "customCode": 6033,
+              "error": "InstructionError(0, Custom(6033))",
+              "failedInstruction": 0,
+              "innerInstructions": 1,
+              "logs": [
+                "Program E4bKvhdGPML9ThT8ypCbhjWVmsPgius57sZYsLyokwem invoke [1]",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp invoke [2]",
+                "Program log: Instruction: SubmitGuess",
+                "Program log: AnchorError thrown in programs/m3-1-guess-guard/src/lib.rs:446. Error Code: NestedInvocation. Error Number: 6033. Error Message: instruction must be called at transaction level, not by another program.",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp consumed 10941 of 395429 compute units",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp failed: custom program error: 0x1791",
+                "Program E4bKvhdGPML9ThT8ypCbhjWVmsPgius57sZYsLyokwem consumed 15512 of 400000 compute units",
+                "Program E4bKvhdGPML9ThT8ypCbhjWVmsPgius57sZYsLyokwem failed: custom program error: 0x1791"
+              ],
+              "ok": false,
+              "returnDataLength": 0,
+              "unitsConsumed": 15512
+            }
+          },
+          {
+            "candidate": "first byte differs",
+            "observed": {
+              "customCode": 6033,
+              "error": "InstructionError(0, Custom(6033))",
+              "failedInstruction": 0,
+              "innerInstructions": 1,
+              "logs": [
+                "Program E4bKvhdGPML9ThT8ypCbhjWVmsPgius57sZYsLyokwem invoke [1]",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp invoke [2]",
+                "Program log: Instruction: SubmitGuess",
+                "Program log: AnchorError thrown in programs/m3-1-guess-guard/src/lib.rs:446. Error Code: NestedInvocation. Error Number: 6033. Error Message: instruction must be called at transaction level, not by another program.",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp consumed 10941 of 395429 compute units",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp failed: custom program error: 0x1791",
+                "Program E4bKvhdGPML9ThT8ypCbhjWVmsPgius57sZYsLyokwem consumed 15512 of 400000 compute units",
+                "Program E4bKvhdGPML9ThT8ypCbhjWVmsPgius57sZYsLyokwem failed: custom program error: 0x1791"
+              ],
+              "ok": false,
+              "returnDataLength": 0,
+              "unitsConsumed": 15512
+            }
+          },
+          {
+            "candidate": "last byte differs",
+            "observed": {
+              "customCode": 6033,
+              "error": "InstructionError(0, Custom(6033))",
+              "failedInstruction": 0,
+              "innerInstructions": 1,
+              "logs": [
+                "Program E4bKvhdGPML9ThT8ypCbhjWVmsPgius57sZYsLyokwem invoke [1]",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp invoke [2]",
+                "Program log: Instruction: SubmitGuess",
+                "Program log: AnchorError thrown in programs/m3-1-guess-guard/src/lib.rs:446. Error Code: NestedInvocation. Error Number: 6033. Error Message: instruction must be called at transaction level, not by another program.",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp consumed 10941 of 395429 compute units",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp failed: custom program error: 0x1791",
+                "Program E4bKvhdGPML9ThT8ypCbhjWVmsPgius57sZYsLyokwem consumed 15512 of 400000 compute units",
+                "Program E4bKvhdGPML9ThT8ypCbhjWVmsPgius57sZYsLyokwem failed: custom program error: 0x1791"
+              ],
+              "ok": false,
+              "returnDataLength": 0,
+              "unitsConsumed": 15512
+            }
+          },
+          {
+            "candidate": "every byte differs",
+            "observed": {
+              "customCode": 6033,
+              "error": "InstructionError(0, Custom(6033))",
+              "failedInstruction": 0,
+              "innerInstructions": 1,
+              "logs": [
+                "Program E4bKvhdGPML9ThT8ypCbhjWVmsPgius57sZYsLyokwem invoke [1]",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp invoke [2]",
+                "Program log: Instruction: SubmitGuess",
+                "Program log: AnchorError thrown in programs/m3-1-guess-guard/src/lib.rs:446. Error Code: NestedInvocation. Error Number: 6033. Error Message: instruction must be called at transaction level, not by another program.",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp consumed 10941 of 395429 compute units",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp failed: custom program error: 0x1791",
+                "Program E4bKvhdGPML9ThT8ypCbhjWVmsPgius57sZYsLyokwem consumed 15512 of 400000 compute units",
+                "Program E4bKvhdGPML9ThT8ypCbhjWVmsPgius57sZYsLyokwem failed: custom program error: 0x1791"
+              ],
+              "ok": false,
+              "returnDataLength": 0,
+              "unitsConsumed": 15512
+            }
+          }
+        ],
+        "transaction": "another program calls submit_guess(candidate); sanitize follows at top level"
+      },
+      "G_ordinary_play": {
+        "final": {
+          "answerIsZero": true,
+          "attemptCount": 3,
+          "attempts": [
+            "FiZ7Asngbooow53fCcF6MHevFS2Cgkdd8HGq1gX3BKLz",
+            "Bk3gz9Ty1hpZ8atCuwN7yL5hzYv7Rmg9zBvqwBFwfpsn",
+            "GvaxKPvJxQqd32CfuFruKyvtwHXqfmBGnxbifHNwiXqH"
+          ],
+          "status": 1,
+          "winner": "Bk3gz9Ty1hpZ8atCuwN7yL5hzYv7Rmg9zBvqwBFwfpsn"
+        },
+        "steps": [
+          {
+            "observed": {
+              "customCode": null,
+              "error": null,
+              "failedInstruction": null,
+              "innerInstructions": 0,
+              "logs": [
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp invoke [1]",
+                "Program log: Instruction: SubmitGuess",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp consumed 12971 of 200000 compute units",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp success"
+              ],
+              "ok": true,
+              "returnDataLength": 0,
+              "unitsConsumed": 12971
+            },
+            "sessionAfter": {
+              "answerIsZero": false,
+              "attemptCount": 1,
+              "attempts": [
+                "FiZ7Asngbooow53fCcF6MHevFS2Cgkdd8HGq1gX3BKLz"
+              ],
+              "status": 0,
+              "winner": "11111111111111111111111111111111"
+            },
+            "step": "A submits a miss"
+          },
+          {
+            "observed": {
+              "customCode": 6026,
+              "error": "InstructionError(0, Custom(6026))",
+              "failedInstruction": 0,
+              "innerInstructions": 0,
+              "logs": [
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp invoke [1]",
+                "Program log: Instruction: SubmitGuess",
+                "Program log: AnchorError thrown in programs/m3-1-guess-guard/src/lib.rs:331. Error Code: AlreadyAttempted. Error Number: 6026. Error Message: signer already attempted.",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp consumed 12675 of 200000 compute units",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp failed: custom program error: 0x178a"
+              ],
+              "ok": false,
+              "returnDataLength": 0,
+              "unitsConsumed": 12675
+            },
+            "sessionAfter": {
+              "answerIsZero": false,
+              "attemptCount": 1,
+              "attempts": [
+                "FiZ7Asngbooow53fCcF6MHevFS2Cgkdd8HGq1gX3BKLz"
+              ],
+              "status": 0,
+              "winner": "11111111111111111111111111111111"
+            },
+            "step": "A submits again"
+          },
+          {
+            "observed": {
+              "customCode": 6027,
+              "error": "InstructionError(0, Custom(6027))",
+              "failedInstruction": 0,
+              "innerInstructions": 0,
+              "logs": [
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp invoke [1]",
+                "Program log: Instruction: Sanitize",
+                "Program log: AnchorError thrown in programs/m3-1-guess-guard/src/lib.rs:372. Error Code: NoWinner. Error Number: 6027. Error Message: session has no winner.",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp consumed 12486 of 200000 compute units",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp failed: custom program error: 0x178b"
+              ],
+              "ok": false,
+              "returnDataLength": 0,
+              "unitsConsumed": 12486
+            },
+            "sessionAfter": {
+              "answerIsZero": false,
+              "attemptCount": 1,
+              "attempts": [
+                "FiZ7Asngbooow53fCcF6MHevFS2Cgkdd8HGq1gX3BKLz"
+              ],
+              "status": 0,
+              "winner": "11111111111111111111111111111111"
+            },
+            "step": "sanitize before a winner"
+          },
+          {
+            "observed": {
+              "customCode": null,
+              "error": null,
+              "failedInstruction": null,
+              "innerInstructions": 0,
+              "logs": [
+                "Program ComputeBudget111111111111111111111111111111 invoke [1]",
+                "Program ComputeBudget111111111111111111111111111111 success",
+                "Program ComputeBudget111111111111111111111111111111 invoke [1]",
+                "Program ComputeBudget111111111111111111111111111111 success",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp invoke [1]",
+                "Program log: Instruction: SubmitGuess",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp consumed 14606 of 199700 compute units",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp success"
+              ],
+              "ok": true,
+              "returnDataLength": 0,
+              "unitsConsumed": 14906
+            },
+            "sessionAfter": {
+              "answerIsZero": false,
+              "attemptCount": 2,
+              "attempts": [
+                "FiZ7Asngbooow53fCcF6MHevFS2Cgkdd8HGq1gX3BKLz",
+                "Bk3gz9Ty1hpZ8atCuwN7yL5hzYv7Rmg9zBvqwBFwfpsn"
+              ],
+              "status": 0,
+              "winner": "Bk3gz9Ty1hpZ8atCuwN7yL5hzYv7Rmg9zBvqwBFwfpsn"
+            },
+            "step": "B submits the answer with a unit limit and price"
+          },
+          {
+            "observed": {
+              "customCode": null,
+              "error": null,
+              "failedInstruction": null,
+              "innerInstructions": 0,
+              "logs": [
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp invoke [1]",
+                "Program log: Instruction: SubmitGuess",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp consumed 13041 of 200000 compute units",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp success"
+              ],
+              "ok": true,
+              "returnDataLength": 0,
+              "unitsConsumed": 13041
+            },
+            "sessionAfter": {
+              "answerIsZero": false,
+              "attemptCount": 3,
+              "attempts": [
+                "FiZ7Asngbooow53fCcF6MHevFS2Cgkdd8HGq1gX3BKLz",
+                "Bk3gz9Ty1hpZ8atCuwN7yL5hzYv7Rmg9zBvqwBFwfpsn",
+                "GvaxKPvJxQqd32CfuFruKyvtwHXqfmBGnxbifHNwiXqH"
+              ],
+              "status": 0,
+              "winner": "Bk3gz9Ty1hpZ8atCuwN7yL5hzYv7Rmg9zBvqwBFwfpsn"
+            },
+            "step": "C submits the answer later"
+          },
+          {
+            "observed": {
+              "customCode": null,
+              "error": null,
+              "failedInstruction": null,
+              "innerInstructions": 0,
+              "logs": [
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp invoke [1]",
+                "Program log: Instruction: Sanitize",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp consumed 11913 of 200000 compute units",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp success"
+              ],
+              "ok": true,
+              "returnDataLength": 0,
+              "unitsConsumed": 11913
+            },
+            "sessionAfter": {
+              "answerIsZero": true,
+              "attemptCount": 3,
+              "attempts": [
+                "FiZ7Asngbooow53fCcF6MHevFS2Cgkdd8HGq1gX3BKLz",
+                "Bk3gz9Ty1hpZ8atCuwN7yL5hzYv7Rmg9zBvqwBFwfpsn",
+                "GvaxKPvJxQqd32CfuFruKyvtwHXqfmBGnxbifHNwiXqH"
+              ],
+              "status": 1,
+              "winner": "Bk3gz9Ty1hpZ8atCuwN7yL5hzYv7Rmg9zBvqwBFwfpsn"
+            },
+            "step": "sanitize sent by B"
+          },
+          {
+            "observed": {
+              "customCode": 6015,
+              "error": "InstructionError(0, Custom(6015))",
+              "failedInstruction": 0,
+              "innerInstructions": 0,
+              "logs": [
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp invoke [1]",
+                "Program log: Instruction: SubmitGuess",
+                "Program log: AnchorError thrown in programs/m3-1-guess-guard/src/lib.rs:326. Error Code: SessionNotOpen. Error Number: 6015. Error Message: session is not open.",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp consumed 12534 of 200000 compute units",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp failed: custom program error: 0x177f"
+              ],
+              "ok": false,
+              "returnDataLength": 0,
+              "unitsConsumed": 12534
+            },
+            "sessionAfter": {
+              "answerIsZero": true,
+              "attemptCount": 3,
+              "attempts": [
+                "FiZ7Asngbooow53fCcF6MHevFS2Cgkdd8HGq1gX3BKLz",
+                "Bk3gz9Ty1hpZ8atCuwN7yL5hzYv7Rmg9zBvqwBFwfpsn",
+                "GvaxKPvJxQqd32CfuFruKyvtwHXqfmBGnxbifHNwiXqH"
+              ],
+              "status": 1,
+              "winner": "Bk3gz9Ty1hpZ8atCuwN7yL5hzYv7Rmg9zBvqwBFwfpsn"
+            },
+            "step": "D guesses after sanitize"
+          }
+        ]
+      },
+      "introspection": {
+        "nested": {
+          "code": "0x42010007",
+          "currentIndex": 0,
+          "instructionCount": 1,
+          "stackHeight": 2,
+          "sysvarAddressOk": true,
+          "sysvarReadable": true,
+          "topLevelInstructionIsThisProgram": true
+        },
+        "topLevel": {
+          "code": "0x41010007",
+          "currentIndex": 0,
+          "instructionCount": 1,
+          "stackHeight": 1,
+          "sysvarAddressOk": true,
+          "sysvarReadable": true,
+          "topLevelInstructionIsThisProgram": true
+        }
+      },
+      "miss_before_and_after_a_winner_exists": {
+        "identical": true,
+        "noWinner": {
+          "customCode": null,
+          "error": null,
+          "failedInstruction": null,
+          "innerInstructions": 0,
+          "logs": [
+            "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp invoke [1]",
+            "Program log: Instruction: SubmitGuess",
+            "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp consumed 13006 of 200000 compute units",
+            "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp success"
+          ],
+          "ok": true,
+          "returnDataLength": 0,
+          "unitsConsumed": 13006
+        },
+        "note": "One earlier attempt in both sessions. Only the stored winner differs.",
+        "winnerStored": {
+          "customCode": null,
+          "error": null,
+          "failedInstruction": null,
+          "innerInstructions": 0,
+          "logs": [
+            "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp invoke [1]",
+            "Program log: Instruction: SubmitGuess",
+            "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp consumed 13006 of 200000 compute units",
+            "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp success"
+          ],
+          "ok": true,
+          "returnDataLength": 0,
+          "unitsConsumed": 13006
+        }
+      },
+      "single_guess_257_candidates": {
+        "answerObservation": {
+          "customCode": null,
+          "error": null,
+          "failedInstruction": null,
+          "innerInstructions": 0,
+          "logs": [
+            "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp invoke [1]",
+            "Program log: Instruction: SubmitGuess",
+            "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp consumed 12971 of 200000 compute units",
+            "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp success"
+          ],
+          "ok": true,
+          "returnDataLength": 0,
+          "unitsConsumed": 12971
+        },
+        "candidates": 257,
+        "distinctObservations": 1,
+        "unitsSeen": [
+          12971
+        ]
+      },
+      "single_guess_no_winner": {
+        "identicalForEveryCandidate": true,
+        "question": "Does a simulated single guess look different when it matches?",
+        "rows": [
+          {
+            "candidate": "answer",
+            "observed": {
+              "customCode": null,
+              "error": null,
+              "failedInstruction": null,
+              "innerInstructions": 0,
+              "logs": [
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp invoke [1]",
+                "Program log: Instruction: SubmitGuess",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp consumed 12971 of 200000 compute units",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp success"
+              ],
+              "ok": true,
+              "returnDataLength": 0,
+              "unitsConsumed": 12971
+            }
+          },
+          {
+            "candidate": "random",
+            "observed": {
+              "customCode": null,
+              "error": null,
+              "failedInstruction": null,
+              "innerInstructions": 0,
+              "logs": [
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp invoke [1]",
+                "Program log: Instruction: SubmitGuess",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp consumed 12971 of 200000 compute units",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp success"
+              ],
+              "ok": true,
+              "returnDataLength": 0,
+              "unitsConsumed": 12971
+            }
+          },
+          {
+            "candidate": "first byte differs",
+            "observed": {
+              "customCode": null,
+              "error": null,
+              "failedInstruction": null,
+              "innerInstructions": 0,
+              "logs": [
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp invoke [1]",
+                "Program log: Instruction: SubmitGuess",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp consumed 12971 of 200000 compute units",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp success"
+              ],
+              "ok": true,
+              "returnDataLength": 0,
+              "unitsConsumed": 12971
+            }
+          },
+          {
+            "candidate": "last byte differs",
+            "observed": {
+              "customCode": null,
+              "error": null,
+              "failedInstruction": null,
+              "innerInstructions": 0,
+              "logs": [
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp invoke [1]",
+                "Program log: Instruction: SubmitGuess",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp consumed 12971 of 200000 compute units",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp success"
+              ],
+              "ok": true,
+              "returnDataLength": 0,
+              "unitsConsumed": 12971
+            }
+          },
+          {
+            "candidate": "every byte differs",
+            "observed": {
+              "customCode": null,
+              "error": null,
+              "failedInstruction": null,
+              "innerInstructions": 0,
+              "logs": [
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp invoke [1]",
+                "Program log: Instruction: SubmitGuess",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp consumed 12971 of 200000 compute units",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp success"
+              ],
+              "ok": true,
+              "returnDataLength": 0,
+              "unitsConsumed": 12971
+            }
+          }
+        ]
+      },
+      "single_guess_no_winner_unit_limit": {
+        "distinguishable": false,
+        "question": "Can a compute-unit limit set just above a miss tell a match from a miss?",
+        "rows": [
+          {
+            "candidate": "answer",
+            "okAtThatLimit": true,
+            "okOneUnitBelow": false
+          },
+          {
+            "candidate": "random",
+            "okAtThatLimit": true,
+            "okOneUnitBelow": false
+          },
+          {
+            "candidate": "first byte differs",
+            "okAtThatLimit": true,
+            "okOneUnitBelow": false
+          },
+          {
+            "candidate": "last byte differs",
+            "okAtThatLimit": true,
+            "okOneUnitBelow": false
+          },
+          {
+            "candidate": "every byte differs",
+            "okAtThatLimit": true,
+            "okOneUnitBelow": false
+          }
+        ],
+        "smallestLimitAtWhichAMissSucceeds": 13918
+      },
+      "single_guess_winner_exists": {
+        "identicalForEveryCandidate": true,
+        "question": "Does a simulated single guess look different when it matches?",
+        "rows": [
+          {
+            "candidate": "answer",
+            "observed": {
+              "customCode": null,
+              "error": null,
+              "failedInstruction": null,
+              "innerInstructions": 0,
+              "logs": [
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp invoke [1]",
+                "Program log: Instruction: SubmitGuess",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp consumed 13006 of 200000 compute units",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp success"
+              ],
+              "ok": true,
+              "returnDataLength": 0,
+              "unitsConsumed": 13006
+            }
+          },
+          {
+            "candidate": "random",
+            "observed": {
+              "customCode": null,
+              "error": null,
+              "failedInstruction": null,
+              "innerInstructions": 0,
+              "logs": [
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp invoke [1]",
+                "Program log: Instruction: SubmitGuess",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp consumed 13006 of 200000 compute units",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp success"
+              ],
+              "ok": true,
+              "returnDataLength": 0,
+              "unitsConsumed": 13006
+            }
+          },
+          {
+            "candidate": "first byte differs",
+            "observed": {
+              "customCode": null,
+              "error": null,
+              "failedInstruction": null,
+              "innerInstructions": 0,
+              "logs": [
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp invoke [1]",
+                "Program log: Instruction: SubmitGuess",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp consumed 13006 of 200000 compute units",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp success"
+              ],
+              "ok": true,
+              "returnDataLength": 0,
+              "unitsConsumed": 13006
+            }
+          },
+          {
+            "candidate": "last byte differs",
+            "observed": {
+              "customCode": null,
+              "error": null,
+              "failedInstruction": null,
+              "innerInstructions": 0,
+              "logs": [
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp invoke [1]",
+                "Program log: Instruction: SubmitGuess",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp consumed 13006 of 200000 compute units",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp success"
+              ],
+              "ok": true,
+              "returnDataLength": 0,
+              "unitsConsumed": 13006
+            }
+          },
+          {
+            "candidate": "every byte differs",
+            "observed": {
+              "customCode": null,
+              "error": null,
+              "failedInstruction": null,
+              "innerInstructions": 0,
+              "logs": [
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp invoke [1]",
+                "Program log: Instruction: SubmitGuess",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp consumed 13006 of 200000 compute units",
+                "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp success"
+              ],
+              "ok": true,
+              "returnDataLength": 0,
+              "unitsConsumed": 13006
+            }
+          }
+        ]
+      },
+      "single_guess_winner_exists_unit_limit": {
+        "distinguishable": false,
+        "question": "Can a compute-unit limit set just above a miss tell a match from a miss?",
+        "rows": [
+          {
+            "candidate": "answer",
+            "okAtThatLimit": true,
+            "okOneUnitBelow": false
+          },
+          {
+            "candidate": "random",
+            "okAtThatLimit": true,
+            "okOneUnitBelow": false
+          },
+          {
+            "candidate": "first byte differs",
+            "okAtThatLimit": true,
+            "okOneUnitBelow": false
+          },
+          {
+            "candidate": "last byte differs",
+            "okAtThatLimit": true,
+            "okOneUnitBelow": false
+          },
+          {
+            "candidate": "every byte differs",
+            "okAtThatLimit": true,
+            "okOneUnitBelow": false
+          }
+        ],
+        "smallestLimitAtWhichAMissSucceeds": 13953
+      },
+      "wrong_sysvar_account": {
+        "customCode": 6034,
+        "error": "InstructionError(0, Custom(6034))",
+        "failedInstruction": 0,
+        "innerInstructions": 0,
+        "logs": [
+          "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp invoke [1]",
+          "Program log: Instruction: SubmitGuess",
+          "Program log: AnchorError thrown in programs/m3-1-guess-guard/src/lib.rs:450. Error Code: WrongInstructionsSysvar. Error Number: 6034. Error Message: instructions account is not the instructions sysvar.",
+          "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp consumed 10960 of 200000 compute units",
+          "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp failed: custom program error: 0x1792"
+        ],
+        "ok": false,
+        "returnDataLength": 0,
+        "unitsConsumed": 10960
+      }
+    }
+  },
+  "vulnerable_m3": {
+    "binary": "../baseline/m3_sanitize.so",
+    "binarySha256": "108c183420ef6a045c259457e905202f2b028d36c371fa8729d15d373619b4f2",
+    "programId": "DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw",
+    "tests": {
+      "A_guess_then_sanitize": {
+        "everyCandidateRejected": false,
+        "identicalForEveryCandidate": false,
+        "rows": [
+          {
+            "candidate": "answer",
+            "observed": {
+              "customCode": null,
+              "error": null,
+              "failedInstruction": null,
+              "innerInstructions": 0,
+              "logs": [
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw invoke [1]",
+                "Program log: Instruction: SubmitGuess",
+                "Program log: clueraid:winner",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw consumed 10325 of 400000 compute units",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw success",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw invoke [1]",
+                "Program log: Instruction: Sanitize",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw consumed 9875 of 389675 compute units",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw success"
+              ],
+              "ok": true,
+              "returnDataLength": 0,
+              "unitsConsumed": 20200
+            }
+          },
+          {
+            "candidate": "random",
+            "observed": {
+              "customCode": 6027,
+              "error": "InstructionError(1, Custom(6027))",
+              "failedInstruction": 1,
+              "innerInstructions": 0,
+              "logs": [
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw invoke [1]",
+                "Program log: Instruction: SubmitGuess",
+                "Program log: clueraid:incorrect",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw consumed 10277 of 400000 compute units",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw success",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw invoke [1]",
+                "Program log: Instruction: Sanitize",
+                "Program log: AnchorError thrown in programs/m3-sanitize/src/lib.rs:333. Error Code: NoWinner. Error Number: 6027. Error Message: session has no winner.",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw consumed 10334 of 389723 compute units",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw failed: custom program error: 0x178b"
+              ],
+              "ok": false,
+              "returnDataLength": 0,
+              "unitsConsumed": 20611
+            }
+          },
+          {
+            "candidate": "first byte differs",
+            "observed": {
+              "customCode": 6027,
+              "error": "InstructionError(1, Custom(6027))",
+              "failedInstruction": 1,
+              "innerInstructions": 0,
+              "logs": [
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw invoke [1]",
+                "Program log: Instruction: SubmitGuess",
+                "Program log: clueraid:incorrect",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw consumed 10277 of 400000 compute units",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw success",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw invoke [1]",
+                "Program log: Instruction: Sanitize",
+                "Program log: AnchorError thrown in programs/m3-sanitize/src/lib.rs:333. Error Code: NoWinner. Error Number: 6027. Error Message: session has no winner.",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw consumed 10334 of 389723 compute units",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw failed: custom program error: 0x178b"
+              ],
+              "ok": false,
+              "returnDataLength": 0,
+              "unitsConsumed": 20611
+            }
+          },
+          {
+            "candidate": "last byte differs",
+            "observed": {
+              "customCode": 6027,
+              "error": "InstructionError(1, Custom(6027))",
+              "failedInstruction": 1,
+              "innerInstructions": 0,
+              "logs": [
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw invoke [1]",
+                "Program log: Instruction: SubmitGuess",
+                "Program log: clueraid:incorrect",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw consumed 10277 of 400000 compute units",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw success",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw invoke [1]",
+                "Program log: Instruction: Sanitize",
+                "Program log: AnchorError thrown in programs/m3-sanitize/src/lib.rs:333. Error Code: NoWinner. Error Number: 6027. Error Message: session has no winner.",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw consumed 10334 of 389723 compute units",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw failed: custom program error: 0x178b"
+              ],
+              "ok": false,
+              "returnDataLength": 0,
+              "unitsConsumed": 20611
+            }
+          },
+          {
+            "candidate": "every byte differs",
+            "observed": {
+              "customCode": 6027,
+              "error": "InstructionError(1, Custom(6027))",
+              "failedInstruction": 1,
+              "innerInstructions": 0,
+              "logs": [
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw invoke [1]",
+                "Program log: Instruction: SubmitGuess",
+                "Program log: clueraid:incorrect",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw consumed 10277 of 400000 compute units",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw success",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw invoke [1]",
+                "Program log: Instruction: Sanitize",
+                "Program log: AnchorError thrown in programs/m3-sanitize/src/lib.rs:333. Error Code: NoWinner. Error Number: 6027. Error Message: session has no winner.",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw consumed 10334 of 389723 compute units",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw failed: custom program error: 0x178b"
+              ],
+              "ok": false,
+              "returnDataLength": 0,
+              "unitsConsumed": 20611
+            }
+          }
+        ],
+        "transaction": "submit_guess(candidate), sanitize"
+      },
+      "B_sanitize_then_guess": {
+        "everyCandidateRejected": true,
+        "identicalForEveryCandidate": true,
+        "rows": [
+          {
+            "candidate": "answer",
+            "observed": {
+              "customCode": 6027,
+              "error": "InstructionError(0, Custom(6027))",
+              "failedInstruction": 0,
+              "innerInstructions": 0,
+              "logs": [
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw invoke [1]",
+                "Program log: Instruction: Sanitize",
+                "Program log: AnchorError thrown in programs/m3-sanitize/src/lib.rs:333. Error Code: NoWinner. Error Number: 6027. Error Message: session has no winner.",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw consumed 10334 of 400000 compute units",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw failed: custom program error: 0x178b"
+              ],
+              "ok": false,
+              "returnDataLength": 0,
+              "unitsConsumed": 10334
+            }
+          },
+          {
+            "candidate": "random",
+            "observed": {
+              "customCode": 6027,
+              "error": "InstructionError(0, Custom(6027))",
+              "failedInstruction": 0,
+              "innerInstructions": 0,
+              "logs": [
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw invoke [1]",
+                "Program log: Instruction: Sanitize",
+                "Program log: AnchorError thrown in programs/m3-sanitize/src/lib.rs:333. Error Code: NoWinner. Error Number: 6027. Error Message: session has no winner.",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw consumed 10334 of 400000 compute units",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw failed: custom program error: 0x178b"
+              ],
+              "ok": false,
+              "returnDataLength": 0,
+              "unitsConsumed": 10334
+            }
+          },
+          {
+            "candidate": "first byte differs",
+            "observed": {
+              "customCode": 6027,
+              "error": "InstructionError(0, Custom(6027))",
+              "failedInstruction": 0,
+              "innerInstructions": 0,
+              "logs": [
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw invoke [1]",
+                "Program log: Instruction: Sanitize",
+                "Program log: AnchorError thrown in programs/m3-sanitize/src/lib.rs:333. Error Code: NoWinner. Error Number: 6027. Error Message: session has no winner.",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw consumed 10334 of 400000 compute units",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw failed: custom program error: 0x178b"
+              ],
+              "ok": false,
+              "returnDataLength": 0,
+              "unitsConsumed": 10334
+            }
+          },
+          {
+            "candidate": "last byte differs",
+            "observed": {
+              "customCode": 6027,
+              "error": "InstructionError(0, Custom(6027))",
+              "failedInstruction": 0,
+              "innerInstructions": 0,
+              "logs": [
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw invoke [1]",
+                "Program log: Instruction: Sanitize",
+                "Program log: AnchorError thrown in programs/m3-sanitize/src/lib.rs:333. Error Code: NoWinner. Error Number: 6027. Error Message: session has no winner.",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw consumed 10334 of 400000 compute units",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw failed: custom program error: 0x178b"
+              ],
+              "ok": false,
+              "returnDataLength": 0,
+              "unitsConsumed": 10334
+            }
+          },
+          {
+            "candidate": "every byte differs",
+            "observed": {
+              "customCode": 6027,
+              "error": "InstructionError(0, Custom(6027))",
+              "failedInstruction": 0,
+              "innerInstructions": 0,
+              "logs": [
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw invoke [1]",
+                "Program log: Instruction: Sanitize",
+                "Program log: AnchorError thrown in programs/m3-sanitize/src/lib.rs:333. Error Code: NoWinner. Error Number: 6027. Error Message: session has no winner.",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw consumed 10334 of 400000 compute units",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw failed: custom program error: 0x178b"
+              ],
+              "ok": false,
+              "returnDataLength": 0,
+              "unitsConsumed": 10334
+            }
+          }
+        ],
+        "transaction": "sanitize, submit_guess(candidate)"
+      },
+      "C_two_guesses": {
+        "everyCandidateRejected": false,
+        "identicalForEveryCandidate": false,
+        "rows": [
+          {
+            "candidate": "answer",
+            "observed": {
+              "customCode": null,
+              "error": null,
+              "failedInstruction": null,
+              "innerInstructions": 0,
+              "logs": [
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw invoke [1]",
+                "Program log: Instruction: SubmitGuess",
+                "Program log: clueraid:incorrect",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw consumed 10277 of 400000 compute units",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw success",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw invoke [1]",
+                "Program log: Instruction: SubmitGuess",
+                "Program log: clueraid:winner",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw consumed 10361 of 389723 compute units",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw success"
+              ],
+              "ok": true,
+              "returnDataLength": 0,
+              "unitsConsumed": 20638
+            }
+          },
+          {
+            "candidate": "random",
+            "observed": {
+              "customCode": null,
+              "error": null,
+              "failedInstruction": null,
+              "innerInstructions": 0,
+              "logs": [
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw invoke [1]",
+                "Program log: Instruction: SubmitGuess",
+                "Program log: clueraid:incorrect",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw consumed 10277 of 400000 compute units",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw success",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw invoke [1]",
+                "Program log: Instruction: SubmitGuess",
+                "Program log: clueraid:incorrect",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw consumed 10313 of 389723 compute units",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw success"
+              ],
+              "ok": true,
+              "returnDataLength": 0,
+              "unitsConsumed": 20590
+            }
+          },
+          {
+            "candidate": "first byte differs",
+            "observed": {
+              "customCode": null,
+              "error": null,
+              "failedInstruction": null,
+              "innerInstructions": 0,
+              "logs": [
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw invoke [1]",
+                "Program log: Instruction: SubmitGuess",
+                "Program log: clueraid:incorrect",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw consumed 10277 of 400000 compute units",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw success",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw invoke [1]",
+                "Program log: Instruction: SubmitGuess",
+                "Program log: clueraid:incorrect",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw consumed 10313 of 389723 compute units",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw success"
+              ],
+              "ok": true,
+              "returnDataLength": 0,
+              "unitsConsumed": 20590
+            }
+          },
+          {
+            "candidate": "last byte differs",
+            "observed": {
+              "customCode": null,
+              "error": null,
+              "failedInstruction": null,
+              "innerInstructions": 0,
+              "logs": [
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw invoke [1]",
+                "Program log: Instruction: SubmitGuess",
+                "Program log: clueraid:incorrect",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw consumed 10277 of 400000 compute units",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw success",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw invoke [1]",
+                "Program log: Instruction: SubmitGuess",
+                "Program log: clueraid:incorrect",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw consumed 10313 of 389723 compute units",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw success"
+              ],
+              "ok": true,
+              "returnDataLength": 0,
+              "unitsConsumed": 20590
+            }
+          },
+          {
+            "candidate": "every byte differs",
+            "observed": {
+              "customCode": null,
+              "error": null,
+              "failedInstruction": null,
+              "innerInstructions": 0,
+              "logs": [
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw invoke [1]",
+                "Program log: Instruction: SubmitGuess",
+                "Program log: clueraid:incorrect",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw consumed 10277 of 400000 compute units",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw success",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw invoke [1]",
+                "Program log: Instruction: SubmitGuess",
+                "Program log: clueraid:incorrect",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw consumed 10313 of 389723 compute units",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw success"
+              ],
+              "ok": true,
+              "returnDataLength": 0,
+              "unitsConsumed": 20590
+            }
+          }
+        ],
+        "transaction": "submit_guess(miss) by one key, submit_guess(candidate) by another"
+      },
+      "C_two_guesses_then_sanitize": {
+        "everyCandidateRejected": false,
+        "identicalForEveryCandidate": false,
+        "rows": [
+          {
+            "candidate": "answer",
+            "observed": {
+              "customCode": null,
+              "error": null,
+              "failedInstruction": null,
+              "innerInstructions": 0,
+              "logs": [
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw invoke [1]",
+                "Program log: Instruction: SubmitGuess",
+                "Program log: clueraid:incorrect",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw consumed 10277 of 600000 compute units",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw success",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw invoke [1]",
+                "Program log: Instruction: SubmitGuess",
+                "Program log: clueraid:winner",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw consumed 10361 of 589723 compute units",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw success",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw invoke [1]",
+                "Program log: Instruction: Sanitize",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw consumed 9875 of 579362 compute units",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw success"
+              ],
+              "ok": true,
+              "returnDataLength": 0,
+              "unitsConsumed": 30513
+            }
+          },
+          {
+            "candidate": "random",
+            "observed": {
+              "customCode": 6027,
+              "error": "InstructionError(2, Custom(6027))",
+              "failedInstruction": 2,
+              "innerInstructions": 0,
+              "logs": [
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw invoke [1]",
+                "Program log: Instruction: SubmitGuess",
+                "Program log: clueraid:incorrect",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw consumed 10277 of 600000 compute units",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw success",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw invoke [1]",
+                "Program log: Instruction: SubmitGuess",
+                "Program log: clueraid:incorrect",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw consumed 10313 of 589723 compute units",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw success",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw invoke [1]",
+                "Program log: Instruction: Sanitize",
+                "Program log: AnchorError thrown in programs/m3-sanitize/src/lib.rs:333. Error Code: NoWinner. Error Number: 6027. Error Message: session has no winner.",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw consumed 10334 of 579410 compute units",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw failed: custom program error: 0x178b"
+              ],
+              "ok": false,
+              "returnDataLength": 0,
+              "unitsConsumed": 30924
+            }
+          },
+          {
+            "candidate": "first byte differs",
+            "observed": {
+              "customCode": 6027,
+              "error": "InstructionError(2, Custom(6027))",
+              "failedInstruction": 2,
+              "innerInstructions": 0,
+              "logs": [
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw invoke [1]",
+                "Program log: Instruction: SubmitGuess",
+                "Program log: clueraid:incorrect",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw consumed 10277 of 600000 compute units",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw success",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw invoke [1]",
+                "Program log: Instruction: SubmitGuess",
+                "Program log: clueraid:incorrect",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw consumed 10313 of 589723 compute units",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw success",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw invoke [1]",
+                "Program log: Instruction: Sanitize",
+                "Program log: AnchorError thrown in programs/m3-sanitize/src/lib.rs:333. Error Code: NoWinner. Error Number: 6027. Error Message: session has no winner.",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw consumed 10334 of 579410 compute units",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw failed: custom program error: 0x178b"
+              ],
+              "ok": false,
+              "returnDataLength": 0,
+              "unitsConsumed": 30924
+            }
+          },
+          {
+            "candidate": "last byte differs",
+            "observed": {
+              "customCode": 6027,
+              "error": "InstructionError(2, Custom(6027))",
+              "failedInstruction": 2,
+              "innerInstructions": 0,
+              "logs": [
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw invoke [1]",
+                "Program log: Instruction: SubmitGuess",
+                "Program log: clueraid:incorrect",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw consumed 10277 of 600000 compute units",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw success",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw invoke [1]",
+                "Program log: Instruction: SubmitGuess",
+                "Program log: clueraid:incorrect",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw consumed 10313 of 589723 compute units",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw success",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw invoke [1]",
+                "Program log: Instruction: Sanitize",
+                "Program log: AnchorError thrown in programs/m3-sanitize/src/lib.rs:333. Error Code: NoWinner. Error Number: 6027. Error Message: session has no winner.",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw consumed 10334 of 579410 compute units",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw failed: custom program error: 0x178b"
+              ],
+              "ok": false,
+              "returnDataLength": 0,
+              "unitsConsumed": 30924
+            }
+          },
+          {
+            "candidate": "every byte differs",
+            "observed": {
+              "customCode": 6027,
+              "error": "InstructionError(2, Custom(6027))",
+              "failedInstruction": 2,
+              "innerInstructions": 0,
+              "logs": [
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw invoke [1]",
+                "Program log: Instruction: SubmitGuess",
+                "Program log: clueraid:incorrect",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw consumed 10277 of 600000 compute units",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw success",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw invoke [1]",
+                "Program log: Instruction: SubmitGuess",
+                "Program log: clueraid:incorrect",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw consumed 10313 of 589723 compute units",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw success",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw invoke [1]",
+                "Program log: Instruction: Sanitize",
+                "Program log: AnchorError thrown in programs/m3-sanitize/src/lib.rs:333. Error Code: NoWinner. Error Number: 6027. Error Message: session has no winner.",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw consumed 10334 of 579410 compute units",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw failed: custom program error: 0x178b"
+              ],
+              "ok": false,
+              "returnDataLength": 0,
+              "unitsConsumed": 30924
+            }
+          }
+        ],
+        "transaction": "submit_guess(miss), submit_guess(candidate), sanitize"
+      },
+      "D_compute_budget": {
+        "rows": [
+          {
+            "observed": {
+              "customCode": null,
+              "error": null,
+              "failedInstruction": null,
+              "innerInstructions": 0,
+              "logs": [
+                "Program ComputeBudget111111111111111111111111111111 invoke [1]",
+                "Program ComputeBudget111111111111111111111111111111 success",
+                "Program ComputeBudget111111111111111111111111111111 invoke [1]",
+                "Program ComputeBudget111111111111111111111111111111 success",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw invoke [1]",
+                "Program log: Instruction: SubmitGuess",
+                "Program log: clueraid:incorrect",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw consumed 10277 of 199700 compute units",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw success"
+              ],
+              "ok": true,
+              "returnDataLength": 0,
+              "unitsConsumed": 10577
+            },
+            "transaction": "limit and price, then guess"
+          },
+          {
+            "observed": {
+              "customCode": null,
+              "error": null,
+              "failedInstruction": null,
+              "innerInstructions": 0,
+              "logs": [
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw invoke [1]",
+                "Program log: Instruction: SubmitGuess",
+                "Program log: clueraid:incorrect",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw consumed 10277 of 200000 compute units",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw success",
+                "Program ComputeBudget111111111111111111111111111111 invoke [1]",
+                "Program ComputeBudget111111111111111111111111111111 success"
+              ],
+              "ok": true,
+              "returnDataLength": 0,
+              "unitsConsumed": 10427
+            },
+            "transaction": "guess, then limit"
+          },
+          {
+            "observed": {
+              "customCode": 6027,
+              "error": "InstructionError(1, Custom(6027))",
+              "failedInstruction": 1,
+              "innerInstructions": 0,
+              "logs": [
+                "Program ComputeBudget111111111111111111111111111111 invoke [1]",
+                "Program ComputeBudget111111111111111111111111111111 success",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw invoke [1]",
+                "Program log: Instruction: Sanitize",
+                "Program log: AnchorError thrown in programs/m3-sanitize/src/lib.rs:333. Error Code: NoWinner. Error Number: 6027. Error Message: session has no winner.",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw consumed 10334 of 199850 compute units",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw failed: custom program error: 0x178b"
+              ],
+              "ok": false,
+              "returnDataLength": 0,
+              "unitsConsumed": 10484
+            },
+            "transaction": "limit, then sanitize"
+          },
+          {
+            "observed": {
+              "customCode": null,
+              "error": null,
+              "failedInstruction": null,
+              "innerInstructions": 0,
+              "logs": [
+                "Program ComputeBudget111111111111111111111111111111 invoke [1]",
+                "Program ComputeBudget111111111111111111111111111111 success",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw invoke [1]",
+                "Program log: Instruction: SubmitGuess",
+                "Program log: clueraid:incorrect",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw consumed 10277 of 202850 compute units",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw success"
+              ],
+              "ok": true,
+              "returnDataLength": 0,
+              "unitsConsumed": 10435
+            },
+            "transaction": "heap frame, then guess"
+          }
+        ]
+      },
+      "E_cpi_guess": {
+        "everyCandidateRejected": false,
+        "identicalForEveryCandidate": false,
+        "rows": [
+          {
+            "candidate": "answer",
+            "observed": {
+              "customCode": null,
+              "error": null,
+              "failedInstruction": null,
+              "innerInstructions": 1,
+              "logs": [
+                "Program E4bKvhdGPML9ThT8ypCbhjWVmsPgius57sZYsLyokwem invoke [1]",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw invoke [2]",
+                "Program log: Instruction: SubmitGuess",
+                "Program log: clueraid:winner",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw consumed 10325 of 195984 compute units",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw success",
+                "Program E4bKvhdGPML9ThT8ypCbhjWVmsPgius57sZYsLyokwem consumed 14889 of 200000 compute units",
+                "Program E4bKvhdGPML9ThT8ypCbhjWVmsPgius57sZYsLyokwem success"
+              ],
+              "ok": true,
+              "returnDataLength": 0,
+              "unitsConsumed": 14889
+            }
+          },
+          {
+            "candidate": "random",
+            "observed": {
+              "customCode": null,
+              "error": null,
+              "failedInstruction": null,
+              "innerInstructions": 1,
+              "logs": [
+                "Program E4bKvhdGPML9ThT8ypCbhjWVmsPgius57sZYsLyokwem invoke [1]",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw invoke [2]",
+                "Program log: Instruction: SubmitGuess",
+                "Program log: clueraid:incorrect",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw consumed 10277 of 195984 compute units",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw success",
+                "Program E4bKvhdGPML9ThT8ypCbhjWVmsPgius57sZYsLyokwem consumed 14841 of 200000 compute units",
+                "Program E4bKvhdGPML9ThT8ypCbhjWVmsPgius57sZYsLyokwem success"
+              ],
+              "ok": true,
+              "returnDataLength": 0,
+              "unitsConsumed": 14841
+            }
+          },
+          {
+            "candidate": "first byte differs",
+            "observed": {
+              "customCode": null,
+              "error": null,
+              "failedInstruction": null,
+              "innerInstructions": 1,
+              "logs": [
+                "Program E4bKvhdGPML9ThT8ypCbhjWVmsPgius57sZYsLyokwem invoke [1]",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw invoke [2]",
+                "Program log: Instruction: SubmitGuess",
+                "Program log: clueraid:incorrect",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw consumed 10277 of 195984 compute units",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw success",
+                "Program E4bKvhdGPML9ThT8ypCbhjWVmsPgius57sZYsLyokwem consumed 14841 of 200000 compute units",
+                "Program E4bKvhdGPML9ThT8ypCbhjWVmsPgius57sZYsLyokwem success"
+              ],
+              "ok": true,
+              "returnDataLength": 0,
+              "unitsConsumed": 14841
+            }
+          },
+          {
+            "candidate": "last byte differs",
+            "observed": {
+              "customCode": null,
+              "error": null,
+              "failedInstruction": null,
+              "innerInstructions": 1,
+              "logs": [
+                "Program E4bKvhdGPML9ThT8ypCbhjWVmsPgius57sZYsLyokwem invoke [1]",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw invoke [2]",
+                "Program log: Instruction: SubmitGuess",
+                "Program log: clueraid:incorrect",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw consumed 10277 of 195984 compute units",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw success",
+                "Program E4bKvhdGPML9ThT8ypCbhjWVmsPgius57sZYsLyokwem consumed 14841 of 200000 compute units",
+                "Program E4bKvhdGPML9ThT8ypCbhjWVmsPgius57sZYsLyokwem success"
+              ],
+              "ok": true,
+              "returnDataLength": 0,
+              "unitsConsumed": 14841
+            }
+          },
+          {
+            "candidate": "every byte differs",
+            "observed": {
+              "customCode": null,
+              "error": null,
+              "failedInstruction": null,
+              "innerInstructions": 1,
+              "logs": [
+                "Program E4bKvhdGPML9ThT8ypCbhjWVmsPgius57sZYsLyokwem invoke [1]",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw invoke [2]",
+                "Program log: Instruction: SubmitGuess",
+                "Program log: clueraid:incorrect",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw consumed 10277 of 195984 compute units",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw success",
+                "Program E4bKvhdGPML9ThT8ypCbhjWVmsPgius57sZYsLyokwem consumed 14841 of 200000 compute units",
+                "Program E4bKvhdGPML9ThT8ypCbhjWVmsPgius57sZYsLyokwem success"
+              ],
+              "ok": true,
+              "returnDataLength": 0,
+              "unitsConsumed": 14841
+            }
+          }
+        ],
+        "transaction": "another program calls submit_guess(candidate)"
+      },
+      "E_cpi_guess_then_cpi_sanitize": {
+        "everyCandidateRejected": false,
+        "identicalForEveryCandidate": false,
+        "rows": [
+          {
+            "candidate": "answer",
+            "observed": {
+              "customCode": null,
+              "error": null,
+              "failedInstruction": null,
+              "innerInstructions": 2,
+              "logs": [
+                "Program E4bKvhdGPML9ThT8ypCbhjWVmsPgius57sZYsLyokwem invoke [1]",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw invoke [2]",
+                "Program log: Instruction: SubmitGuess",
+                "Program log: clueraid:winner",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw consumed 10325 of 195980 compute units",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw success",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw invoke [2]",
+                "Program log: Instruction: Sanitize",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw consumed 9875 of 182897 compute units",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw success",
+                "Program E4bKvhdGPML9ThT8ypCbhjWVmsPgius57sZYsLyokwem consumed 27526 of 200000 compute units",
+                "Program E4bKvhdGPML9ThT8ypCbhjWVmsPgius57sZYsLyokwem success"
+              ],
+              "ok": true,
+              "returnDataLength": 0,
+              "unitsConsumed": 27526
+            }
+          },
+          {
+            "candidate": "random",
+            "observed": {
+              "customCode": 6027,
+              "error": "InstructionError(0, Custom(6027))",
+              "failedInstruction": 0,
+              "innerInstructions": 2,
+              "logs": [
+                "Program E4bKvhdGPML9ThT8ypCbhjWVmsPgius57sZYsLyokwem invoke [1]",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw invoke [2]",
+                "Program log: Instruction: SubmitGuess",
+                "Program log: clueraid:incorrect",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw consumed 10277 of 195980 compute units",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw success",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw invoke [2]",
+                "Program log: Instruction: Sanitize",
+                "Program log: AnchorError thrown in programs/m3-sanitize/src/lib.rs:333. Error Code: NoWinner. Error Number: 6027. Error Message: session has no winner.",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw consumed 10334 of 182945 compute units",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw failed: custom program error: 0x178b",
+                "Program E4bKvhdGPML9ThT8ypCbhjWVmsPgius57sZYsLyokwem consumed 27389 of 200000 compute units",
+                "Program E4bKvhdGPML9ThT8ypCbhjWVmsPgius57sZYsLyokwem failed: custom program error: 0x178b"
+              ],
+              "ok": false,
+              "returnDataLength": 0,
+              "unitsConsumed": 27389
+            }
+          },
+          {
+            "candidate": "first byte differs",
+            "observed": {
+              "customCode": 6027,
+              "error": "InstructionError(0, Custom(6027))",
+              "failedInstruction": 0,
+              "innerInstructions": 2,
+              "logs": [
+                "Program E4bKvhdGPML9ThT8ypCbhjWVmsPgius57sZYsLyokwem invoke [1]",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw invoke [2]",
+                "Program log: Instruction: SubmitGuess",
+                "Program log: clueraid:incorrect",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw consumed 10277 of 195980 compute units",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw success",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw invoke [2]",
+                "Program log: Instruction: Sanitize",
+                "Program log: AnchorError thrown in programs/m3-sanitize/src/lib.rs:333. Error Code: NoWinner. Error Number: 6027. Error Message: session has no winner.",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw consumed 10334 of 182945 compute units",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw failed: custom program error: 0x178b",
+                "Program E4bKvhdGPML9ThT8ypCbhjWVmsPgius57sZYsLyokwem consumed 27389 of 200000 compute units",
+                "Program E4bKvhdGPML9ThT8ypCbhjWVmsPgius57sZYsLyokwem failed: custom program error: 0x178b"
+              ],
+              "ok": false,
+              "returnDataLength": 0,
+              "unitsConsumed": 27389
+            }
+          },
+          {
+            "candidate": "last byte differs",
+            "observed": {
+              "customCode": 6027,
+              "error": "InstructionError(0, Custom(6027))",
+              "failedInstruction": 0,
+              "innerInstructions": 2,
+              "logs": [
+                "Program E4bKvhdGPML9ThT8ypCbhjWVmsPgius57sZYsLyokwem invoke [1]",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw invoke [2]",
+                "Program log: Instruction: SubmitGuess",
+                "Program log: clueraid:incorrect",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw consumed 10277 of 195980 compute units",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw success",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw invoke [2]",
+                "Program log: Instruction: Sanitize",
+                "Program log: AnchorError thrown in programs/m3-sanitize/src/lib.rs:333. Error Code: NoWinner. Error Number: 6027. Error Message: session has no winner.",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw consumed 10334 of 182945 compute units",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw failed: custom program error: 0x178b",
+                "Program E4bKvhdGPML9ThT8ypCbhjWVmsPgius57sZYsLyokwem consumed 27389 of 200000 compute units",
+                "Program E4bKvhdGPML9ThT8ypCbhjWVmsPgius57sZYsLyokwem failed: custom program error: 0x178b"
+              ],
+              "ok": false,
+              "returnDataLength": 0,
+              "unitsConsumed": 27389
+            }
+          },
+          {
+            "candidate": "every byte differs",
+            "observed": {
+              "customCode": 6027,
+              "error": "InstructionError(0, Custom(6027))",
+              "failedInstruction": 0,
+              "innerInstructions": 2,
+              "logs": [
+                "Program E4bKvhdGPML9ThT8ypCbhjWVmsPgius57sZYsLyokwem invoke [1]",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw invoke [2]",
+                "Program log: Instruction: SubmitGuess",
+                "Program log: clueraid:incorrect",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw consumed 10277 of 195980 compute units",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw success",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw invoke [2]",
+                "Program log: Instruction: Sanitize",
+                "Program log: AnchorError thrown in programs/m3-sanitize/src/lib.rs:333. Error Code: NoWinner. Error Number: 6027. Error Message: session has no winner.",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw consumed 10334 of 182945 compute units",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw failed: custom program error: 0x178b",
+                "Program E4bKvhdGPML9ThT8ypCbhjWVmsPgius57sZYsLyokwem consumed 27389 of 200000 compute units",
+                "Program E4bKvhdGPML9ThT8ypCbhjWVmsPgius57sZYsLyokwem failed: custom program error: 0x178b"
+              ],
+              "ok": false,
+              "returnDataLength": 0,
+              "unitsConsumed": 27389
+            }
+          }
+        ],
+        "transaction": "another program calls submit_guess(candidate) and then sanitize"
+      },
+      "E_cpi_guess_then_top_level_sanitize": {
+        "everyCandidateRejected": false,
+        "identicalForEveryCandidate": false,
+        "rows": [
+          {
+            "candidate": "answer",
+            "observed": {
+              "customCode": null,
+              "error": null,
+              "failedInstruction": null,
+              "innerInstructions": 1,
+              "logs": [
+                "Program E4bKvhdGPML9ThT8ypCbhjWVmsPgius57sZYsLyokwem invoke [1]",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw invoke [2]",
+                "Program log: Instruction: SubmitGuess",
+                "Program log: clueraid:winner",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw consumed 10325 of 395984 compute units",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw success",
+                "Program E4bKvhdGPML9ThT8ypCbhjWVmsPgius57sZYsLyokwem consumed 14889 of 400000 compute units",
+                "Program E4bKvhdGPML9ThT8ypCbhjWVmsPgius57sZYsLyokwem success",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw invoke [1]",
+                "Program log: Instruction: Sanitize",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw consumed 9875 of 385111 compute units",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw success"
+              ],
+              "ok": true,
+              "returnDataLength": 0,
+              "unitsConsumed": 24764
+            }
+          },
+          {
+            "candidate": "random",
+            "observed": {
+              "customCode": 6027,
+              "error": "InstructionError(1, Custom(6027))",
+              "failedInstruction": 1,
+              "innerInstructions": 1,
+              "logs": [
+                "Program E4bKvhdGPML9ThT8ypCbhjWVmsPgius57sZYsLyokwem invoke [1]",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw invoke [2]",
+                "Program log: Instruction: SubmitGuess",
+                "Program log: clueraid:incorrect",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw consumed 10277 of 395984 compute units",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw success",
+                "Program E4bKvhdGPML9ThT8ypCbhjWVmsPgius57sZYsLyokwem consumed 14841 of 400000 compute units",
+                "Program E4bKvhdGPML9ThT8ypCbhjWVmsPgius57sZYsLyokwem success",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw invoke [1]",
+                "Program log: Instruction: Sanitize",
+                "Program log: AnchorError thrown in programs/m3-sanitize/src/lib.rs:333. Error Code: NoWinner. Error Number: 6027. Error Message: session has no winner.",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw consumed 10334 of 385159 compute units",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw failed: custom program error: 0x178b"
+              ],
+              "ok": false,
+              "returnDataLength": 0,
+              "unitsConsumed": 25175
+            }
+          },
+          {
+            "candidate": "first byte differs",
+            "observed": {
+              "customCode": 6027,
+              "error": "InstructionError(1, Custom(6027))",
+              "failedInstruction": 1,
+              "innerInstructions": 1,
+              "logs": [
+                "Program E4bKvhdGPML9ThT8ypCbhjWVmsPgius57sZYsLyokwem invoke [1]",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw invoke [2]",
+                "Program log: Instruction: SubmitGuess",
+                "Program log: clueraid:incorrect",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw consumed 10277 of 395984 compute units",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw success",
+                "Program E4bKvhdGPML9ThT8ypCbhjWVmsPgius57sZYsLyokwem consumed 14841 of 400000 compute units",
+                "Program E4bKvhdGPML9ThT8ypCbhjWVmsPgius57sZYsLyokwem success",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw invoke [1]",
+                "Program log: Instruction: Sanitize",
+                "Program log: AnchorError thrown in programs/m3-sanitize/src/lib.rs:333. Error Code: NoWinner. Error Number: 6027. Error Message: session has no winner.",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw consumed 10334 of 385159 compute units",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw failed: custom program error: 0x178b"
+              ],
+              "ok": false,
+              "returnDataLength": 0,
+              "unitsConsumed": 25175
+            }
+          },
+          {
+            "candidate": "last byte differs",
+            "observed": {
+              "customCode": 6027,
+              "error": "InstructionError(1, Custom(6027))",
+              "failedInstruction": 1,
+              "innerInstructions": 1,
+              "logs": [
+                "Program E4bKvhdGPML9ThT8ypCbhjWVmsPgius57sZYsLyokwem invoke [1]",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw invoke [2]",
+                "Program log: Instruction: SubmitGuess",
+                "Program log: clueraid:incorrect",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw consumed 10277 of 395984 compute units",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw success",
+                "Program E4bKvhdGPML9ThT8ypCbhjWVmsPgius57sZYsLyokwem consumed 14841 of 400000 compute units",
+                "Program E4bKvhdGPML9ThT8ypCbhjWVmsPgius57sZYsLyokwem success",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw invoke [1]",
+                "Program log: Instruction: Sanitize",
+                "Program log: AnchorError thrown in programs/m3-sanitize/src/lib.rs:333. Error Code: NoWinner. Error Number: 6027. Error Message: session has no winner.",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw consumed 10334 of 385159 compute units",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw failed: custom program error: 0x178b"
+              ],
+              "ok": false,
+              "returnDataLength": 0,
+              "unitsConsumed": 25175
+            }
+          },
+          {
+            "candidate": "every byte differs",
+            "observed": {
+              "customCode": 6027,
+              "error": "InstructionError(1, Custom(6027))",
+              "failedInstruction": 1,
+              "innerInstructions": 1,
+              "logs": [
+                "Program E4bKvhdGPML9ThT8ypCbhjWVmsPgius57sZYsLyokwem invoke [1]",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw invoke [2]",
+                "Program log: Instruction: SubmitGuess",
+                "Program log: clueraid:incorrect",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw consumed 10277 of 395984 compute units",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw success",
+                "Program E4bKvhdGPML9ThT8ypCbhjWVmsPgius57sZYsLyokwem consumed 14841 of 400000 compute units",
+                "Program E4bKvhdGPML9ThT8ypCbhjWVmsPgius57sZYsLyokwem success",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw invoke [1]",
+                "Program log: Instruction: Sanitize",
+                "Program log: AnchorError thrown in programs/m3-sanitize/src/lib.rs:333. Error Code: NoWinner. Error Number: 6027. Error Message: session has no winner.",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw consumed 10334 of 385159 compute units",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw failed: custom program error: 0x178b"
+              ],
+              "ok": false,
+              "returnDataLength": 0,
+              "unitsConsumed": 25175
+            }
+          }
+        ],
+        "transaction": "another program calls submit_guess(candidate); sanitize follows at top level"
+      },
+      "G_ordinary_play": {
+        "final": {
+          "answerIsZero": true,
+          "attemptCount": 3,
+          "attempts": [
+            "FiZ7Asngbooow53fCcF6MHevFS2Cgkdd8HGq1gX3BKLz",
+            "Bk3gz9Ty1hpZ8atCuwN7yL5hzYv7Rmg9zBvqwBFwfpsn",
+            "GvaxKPvJxQqd32CfuFruKyvtwHXqfmBGnxbifHNwiXqH"
+          ],
+          "status": 1,
+          "winner": "Bk3gz9Ty1hpZ8atCuwN7yL5hzYv7Rmg9zBvqwBFwfpsn"
+        },
+        "steps": [
+          {
+            "observed": {
+              "customCode": null,
+              "error": null,
+              "failedInstruction": null,
+              "innerInstructions": 0,
+              "logs": [
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw invoke [1]",
+                "Program log: Instruction: SubmitGuess",
+                "Program log: clueraid:incorrect",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw consumed 10277 of 200000 compute units",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw success"
+              ],
+              "ok": true,
+              "returnDataLength": 0,
+              "unitsConsumed": 10277
+            },
+            "sessionAfter": {
+              "answerIsZero": false,
+              "attemptCount": 1,
+              "attempts": [
+                "FiZ7Asngbooow53fCcF6MHevFS2Cgkdd8HGq1gX3BKLz"
+              ],
+              "status": 0,
+              "winner": "11111111111111111111111111111111"
+            },
+            "step": "A submits a miss"
+          },
+          {
+            "observed": {
+              "customCode": 6026,
+              "error": "InstructionError(0, Custom(6026))",
+              "failedInstruction": 0,
+              "innerInstructions": 0,
+              "logs": [
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw invoke [1]",
+                "Program log: Instruction: SubmitGuess",
+                "Program log: AnchorError thrown in programs/m3-sanitize/src/lib.rs:301. Error Code: AlreadyAttempted. Error Number: 6026. Error Message: signer already attempted.",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw consumed 10631 of 200000 compute units",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw failed: custom program error: 0x178a"
+              ],
+              "ok": false,
+              "returnDataLength": 0,
+              "unitsConsumed": 10631
+            },
+            "sessionAfter": {
+              "answerIsZero": false,
+              "attemptCount": 1,
+              "attempts": [
+                "FiZ7Asngbooow53fCcF6MHevFS2Cgkdd8HGq1gX3BKLz"
+              ],
+              "status": 0,
+              "winner": "11111111111111111111111111111111"
+            },
+            "step": "A submits again"
+          },
+          {
+            "observed": {
+              "customCode": 6027,
+              "error": "InstructionError(0, Custom(6027))",
+              "failedInstruction": 0,
+              "innerInstructions": 0,
+              "logs": [
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw invoke [1]",
+                "Program log: Instruction: Sanitize",
+                "Program log: AnchorError thrown in programs/m3-sanitize/src/lib.rs:333. Error Code: NoWinner. Error Number: 6027. Error Message: session has no winner.",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw consumed 10334 of 200000 compute units",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw failed: custom program error: 0x178b"
+              ],
+              "ok": false,
+              "returnDataLength": 0,
+              "unitsConsumed": 10334
+            },
+            "sessionAfter": {
+              "answerIsZero": false,
+              "attemptCount": 1,
+              "attempts": [
+                "FiZ7Asngbooow53fCcF6MHevFS2Cgkdd8HGq1gX3BKLz"
+              ],
+              "status": 0,
+              "winner": "11111111111111111111111111111111"
+            },
+            "step": "sanitize before a winner"
+          },
+          {
+            "observed": {
+              "customCode": null,
+              "error": null,
+              "failedInstruction": null,
+              "innerInstructions": 0,
+              "logs": [
+                "Program ComputeBudget111111111111111111111111111111 invoke [1]",
+                "Program ComputeBudget111111111111111111111111111111 success",
+                "Program ComputeBudget111111111111111111111111111111 invoke [1]",
+                "Program ComputeBudget111111111111111111111111111111 success",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw invoke [1]",
+                "Program log: Instruction: SubmitGuess",
+                "Program log: clueraid:winner",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw consumed 10360 of 199700 compute units",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw success"
+              ],
+              "ok": true,
+              "returnDataLength": 0,
+              "unitsConsumed": 10660
+            },
+            "sessionAfter": {
+              "answerIsZero": false,
+              "attemptCount": 2,
+              "attempts": [
+                "FiZ7Asngbooow53fCcF6MHevFS2Cgkdd8HGq1gX3BKLz",
+                "Bk3gz9Ty1hpZ8atCuwN7yL5hzYv7Rmg9zBvqwBFwfpsn"
+              ],
+              "status": 0,
+              "winner": "Bk3gz9Ty1hpZ8atCuwN7yL5hzYv7Rmg9zBvqwBFwfpsn"
+            },
+            "step": "B submits the answer with a unit limit and price"
+          },
+          {
+            "observed": {
+              "customCode": null,
+              "error": null,
+              "failedInstruction": null,
+              "innerInstructions": 0,
+              "logs": [
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw invoke [1]",
+                "Program log: Instruction: SubmitGuess",
+                "Program log: clueraid:incorrect",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw consumed 10420 of 200000 compute units",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw success"
+              ],
+              "ok": true,
+              "returnDataLength": 0,
+              "unitsConsumed": 10420
+            },
+            "sessionAfter": {
+              "answerIsZero": false,
+              "attemptCount": 3,
+              "attempts": [
+                "FiZ7Asngbooow53fCcF6MHevFS2Cgkdd8HGq1gX3BKLz",
+                "Bk3gz9Ty1hpZ8atCuwN7yL5hzYv7Rmg9zBvqwBFwfpsn",
+                "GvaxKPvJxQqd32CfuFruKyvtwHXqfmBGnxbifHNwiXqH"
+              ],
+              "status": 0,
+              "winner": "Bk3gz9Ty1hpZ8atCuwN7yL5hzYv7Rmg9zBvqwBFwfpsn"
+            },
+            "step": "C submits the answer later"
+          },
+          {
+            "observed": {
+              "customCode": null,
+              "error": null,
+              "failedInstruction": null,
+              "innerInstructions": 0,
+              "logs": [
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw invoke [1]",
+                "Program log: Instruction: Sanitize",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw consumed 9875 of 200000 compute units",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw success"
+              ],
+              "ok": true,
+              "returnDataLength": 0,
+              "unitsConsumed": 9875
+            },
+            "sessionAfter": {
+              "answerIsZero": true,
+              "attemptCount": 3,
+              "attempts": [
+                "FiZ7Asngbooow53fCcF6MHevFS2Cgkdd8HGq1gX3BKLz",
+                "Bk3gz9Ty1hpZ8atCuwN7yL5hzYv7Rmg9zBvqwBFwfpsn",
+                "GvaxKPvJxQqd32CfuFruKyvtwHXqfmBGnxbifHNwiXqH"
+              ],
+              "status": 1,
+              "winner": "Bk3gz9Ty1hpZ8atCuwN7yL5hzYv7Rmg9zBvqwBFwfpsn"
+            },
+            "step": "sanitize sent by B"
+          },
+          {
+            "observed": {
+              "customCode": 6015,
+              "error": "InstructionError(0, Custom(6015))",
+              "failedInstruction": 0,
+              "innerInstructions": 0,
+              "logs": [
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw invoke [1]",
+                "Program log: Instruction: SubmitGuess",
+                "Program log: AnchorError thrown in programs/m3-sanitize/src/lib.rs:296. Error Code: SessionNotOpen. Error Number: 6015. Error Message: session is not open.",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw consumed 10385 of 200000 compute units",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw failed: custom program error: 0x177f"
+              ],
+              "ok": false,
+              "returnDataLength": 0,
+              "unitsConsumed": 10385
+            },
+            "sessionAfter": {
+              "answerIsZero": true,
+              "attemptCount": 3,
+              "attempts": [
+                "FiZ7Asngbooow53fCcF6MHevFS2Cgkdd8HGq1gX3BKLz",
+                "Bk3gz9Ty1hpZ8atCuwN7yL5hzYv7Rmg9zBvqwBFwfpsn",
+                "GvaxKPvJxQqd32CfuFruKyvtwHXqfmBGnxbifHNwiXqH"
+              ],
+              "status": 1,
+              "winner": "Bk3gz9Ty1hpZ8atCuwN7yL5hzYv7Rmg9zBvqwBFwfpsn"
+            },
+            "step": "D guesses after sanitize"
+          }
+        ]
+      },
+      "introspection": {
+        "nested": {
+          "code": "0x42010007",
+          "currentIndex": 0,
+          "instructionCount": 1,
+          "stackHeight": 2,
+          "sysvarAddressOk": true,
+          "sysvarReadable": true,
+          "topLevelInstructionIsThisProgram": true
+        },
+        "topLevel": {
+          "code": "0x41010007",
+          "currentIndex": 0,
+          "instructionCount": 1,
+          "stackHeight": 1,
+          "sysvarAddressOk": true,
+          "sysvarReadable": true,
+          "topLevelInstructionIsThisProgram": true
+        }
+      },
+      "miss_before_and_after_a_winner_exists": {
+        "identical": true,
+        "noWinner": {
+          "customCode": null,
+          "error": null,
+          "failedInstruction": null,
+          "innerInstructions": 0,
+          "logs": [
+            "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw invoke [1]",
+            "Program log: Instruction: SubmitGuess",
+            "Program log: clueraid:incorrect",
+            "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw consumed 10312 of 200000 compute units",
+            "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw success"
+          ],
+          "ok": true,
+          "returnDataLength": 0,
+          "unitsConsumed": 10312
+        },
+        "note": "One earlier attempt in both sessions. Only the stored winner differs.",
+        "winnerStored": {
+          "customCode": null,
+          "error": null,
+          "failedInstruction": null,
+          "innerInstructions": 0,
+          "logs": [
+            "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw invoke [1]",
+            "Program log: Instruction: SubmitGuess",
+            "Program log: clueraid:incorrect",
+            "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw consumed 10312 of 200000 compute units",
+            "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw success"
+          ],
+          "ok": true,
+          "returnDataLength": 0,
+          "unitsConsumed": 10312
+        }
+      },
+      "single_guess_257_candidates": {
+        "answerObservation": {
+          "customCode": null,
+          "error": null,
+          "failedInstruction": null,
+          "innerInstructions": 0,
+          "logs": [
+            "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw invoke [1]",
+            "Program log: Instruction: SubmitGuess",
+            "Program log: clueraid:winner",
+            "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw consumed 10325 of 200000 compute units",
+            "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw success"
+          ],
+          "ok": true,
+          "returnDataLength": 0,
+          "unitsConsumed": 10325
+        },
+        "candidates": 257,
+        "distinctObservations": 2,
+        "unitsSeen": [
+          10277,
+          10325
+        ]
+      },
+      "single_guess_no_winner": {
+        "identicalForEveryCandidate": false,
+        "question": "Does a simulated single guess look different when it matches?",
+        "rows": [
+          {
+            "candidate": "answer",
+            "observed": {
+              "customCode": null,
+              "error": null,
+              "failedInstruction": null,
+              "innerInstructions": 0,
+              "logs": [
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw invoke [1]",
+                "Program log: Instruction: SubmitGuess",
+                "Program log: clueraid:winner",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw consumed 10325 of 200000 compute units",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw success"
+              ],
+              "ok": true,
+              "returnDataLength": 0,
+              "unitsConsumed": 10325
+            }
+          },
+          {
+            "candidate": "random",
+            "observed": {
+              "customCode": null,
+              "error": null,
+              "failedInstruction": null,
+              "innerInstructions": 0,
+              "logs": [
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw invoke [1]",
+                "Program log: Instruction: SubmitGuess",
+                "Program log: clueraid:incorrect",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw consumed 10277 of 200000 compute units",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw success"
+              ],
+              "ok": true,
+              "returnDataLength": 0,
+              "unitsConsumed": 10277
+            }
+          },
+          {
+            "candidate": "first byte differs",
+            "observed": {
+              "customCode": null,
+              "error": null,
+              "failedInstruction": null,
+              "innerInstructions": 0,
+              "logs": [
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw invoke [1]",
+                "Program log: Instruction: SubmitGuess",
+                "Program log: clueraid:incorrect",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw consumed 10277 of 200000 compute units",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw success"
+              ],
+              "ok": true,
+              "returnDataLength": 0,
+              "unitsConsumed": 10277
+            }
+          },
+          {
+            "candidate": "last byte differs",
+            "observed": {
+              "customCode": null,
+              "error": null,
+              "failedInstruction": null,
+              "innerInstructions": 0,
+              "logs": [
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw invoke [1]",
+                "Program log: Instruction: SubmitGuess",
+                "Program log: clueraid:incorrect",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw consumed 10277 of 200000 compute units",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw success"
+              ],
+              "ok": true,
+              "returnDataLength": 0,
+              "unitsConsumed": 10277
+            }
+          },
+          {
+            "candidate": "every byte differs",
+            "observed": {
+              "customCode": null,
+              "error": null,
+              "failedInstruction": null,
+              "innerInstructions": 0,
+              "logs": [
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw invoke [1]",
+                "Program log: Instruction: SubmitGuess",
+                "Program log: clueraid:incorrect",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw consumed 10277 of 200000 compute units",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw success"
+              ],
+              "ok": true,
+              "returnDataLength": 0,
+              "unitsConsumed": 10277
+            }
+          }
+        ]
+      },
+      "single_guess_no_winner_unit_limit": {
+        "distinguishable": true,
+        "question": "Can a compute-unit limit set just above a miss tell a match from a miss?",
+        "rows": [
+          {
+            "candidate": "answer",
+            "okAtThatLimit": false,
+            "okOneUnitBelow": false
+          },
+          {
+            "candidate": "random",
+            "okAtThatLimit": true,
+            "okOneUnitBelow": false
+          },
+          {
+            "candidate": "first byte differs",
+            "okAtThatLimit": true,
+            "okOneUnitBelow": false
+          },
+          {
+            "candidate": "last byte differs",
+            "okAtThatLimit": true,
+            "okOneUnitBelow": false
+          },
+          {
+            "candidate": "every byte differs",
+            "okAtThatLimit": true,
+            "okOneUnitBelow": false
+          }
+        ],
+        "smallestLimitAtWhichAMissSucceeds": 10427
+      },
+      "single_guess_winner_exists": {
+        "identicalForEveryCandidate": false,
+        "question": "Does a simulated single guess look different when it matches?",
+        "rows": [
+          {
+            "candidate": "answer",
+            "observed": {
+              "customCode": null,
+              "error": null,
+              "failedInstruction": null,
+              "innerInstructions": 0,
+              "logs": [
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw invoke [1]",
+                "Program log: Instruction: SubmitGuess",
+                "Program log: clueraid:incorrect",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw consumed 10385 of 200000 compute units",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw success"
+              ],
+              "ok": true,
+              "returnDataLength": 0,
+              "unitsConsumed": 10385
+            }
+          },
+          {
+            "candidate": "random",
+            "observed": {
+              "customCode": null,
+              "error": null,
+              "failedInstruction": null,
+              "innerInstructions": 0,
+              "logs": [
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw invoke [1]",
+                "Program log: Instruction: SubmitGuess",
+                "Program log: clueraid:incorrect",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw consumed 10312 of 200000 compute units",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw success"
+              ],
+              "ok": true,
+              "returnDataLength": 0,
+              "unitsConsumed": 10312
+            }
+          },
+          {
+            "candidate": "first byte differs",
+            "observed": {
+              "customCode": null,
+              "error": null,
+              "failedInstruction": null,
+              "innerInstructions": 0,
+              "logs": [
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw invoke [1]",
+                "Program log: Instruction: SubmitGuess",
+                "Program log: clueraid:incorrect",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw consumed 10312 of 200000 compute units",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw success"
+              ],
+              "ok": true,
+              "returnDataLength": 0,
+              "unitsConsumed": 10312
+            }
+          },
+          {
+            "candidate": "last byte differs",
+            "observed": {
+              "customCode": null,
+              "error": null,
+              "failedInstruction": null,
+              "innerInstructions": 0,
+              "logs": [
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw invoke [1]",
+                "Program log: Instruction: SubmitGuess",
+                "Program log: clueraid:incorrect",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw consumed 10312 of 200000 compute units",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw success"
+              ],
+              "ok": true,
+              "returnDataLength": 0,
+              "unitsConsumed": 10312
+            }
+          },
+          {
+            "candidate": "every byte differs",
+            "observed": {
+              "customCode": null,
+              "error": null,
+              "failedInstruction": null,
+              "innerInstructions": 0,
+              "logs": [
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw invoke [1]",
+                "Program log: Instruction: SubmitGuess",
+                "Program log: clueraid:incorrect",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw consumed 10312 of 200000 compute units",
+                "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw success"
+              ],
+              "ok": true,
+              "returnDataLength": 0,
+              "unitsConsumed": 10312
+            }
+          }
+        ]
+      },
+      "single_guess_winner_exists_unit_limit": {
+        "distinguishable": true,
+        "question": "Can a compute-unit limit set just above a miss tell a match from a miss?",
+        "rows": [
+          {
+            "candidate": "answer",
+            "okAtThatLimit": false,
+            "okOneUnitBelow": false
+          },
+          {
+            "candidate": "random",
+            "okAtThatLimit": true,
+            "okOneUnitBelow": false
+          },
+          {
+            "candidate": "first byte differs",
+            "okAtThatLimit": true,
+            "okOneUnitBelow": false
+          },
+          {
+            "candidate": "last byte differs",
+            "okAtThatLimit": true,
+            "okOneUnitBelow": false
+          },
+          {
+            "candidate": "every byte differs",
+            "okAtThatLimit": true,
+            "okOneUnitBelow": false
+          }
+        ],
+        "smallestLimitAtWhichAMissSucceeds": 10462
+      }
+    }
+  }
+}

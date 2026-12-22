@@ -1,0 +1,114 @@
+@import "tailwindcss";
+@import "../styles/design-tokens.css";
+
+@plugin "daisyui" {
+  themes: false;
+}
+
+@plugin "daisyui/theme" {
+  name: "clueraid";
+  default: true;
+  prefersdark: true;
+  color-scheme: dark;
+
+  --color-base-100: #0b0f19;
+  --color-base-200: #111827;
+  --color-base-300: #1b2433;
+  --color-base-content: #f8fafc;
+  --color-primary: #00e5a8;
+  --color-primary-content: #06281e;
+  --color-secondary: #f5c76a;
+  --color-secondary-content: #1a1408;
+  --color-accent: #67e8f9;
+  --color-accent-content: #082f36;
+  --color-neutral: #334155;
+  --color-neutral-content: #f8fafc;
+  --color-info: #7dd3fc;
+  --color-info-content: #082f49;
+  --color-success: #00e5a8;
+  --color-success-content: #06281e;
+  --color-warning: #f5c76a;
+  --color-warning-content: #1a1408;
+  --color-error: #fb7185;
+  --color-error-content: #3f0d18;
+
+  --radius-selector: 0.5rem;
+  --radius-field: 0.5rem;
+  --radius-box: 0.9rem;
+  --size-selector: 0.25rem;
+  --size-field: 0.25rem;
+  --border: 1px;
+  --depth: 0;
+  --noise: 0;
+}
+
+@theme inline {
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-space-grotesk), ui-sans-serif, system-ui, sans-serif;
+  --color-muted: var(--clueraid-muted);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+html,
+body {
+  min-height: 100%;
+}
+
+body {
+  background-color: var(--color-base-100);
+  color: var(--color-base-content);
+  font-family: var(--font-sans);
+}
+
+::selection {
+  background: color-mix(in oklab, var(--color-primary) 35%, transparent);
+  color: var(--color-base-content);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 3px;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.text-muted {
+  color: var(--clueraid-muted);
+}
+
+.surface-grid {
+  background-image:
+    linear-gradient(to right, rgb(248 250 252 / 0.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgb(248 250 252 / 0.035) 1px, transparent 1px);
+  background-size: 42px 42px;
+}
+
+.vault-glow {
+  background:
+    radial-gradient(circle at 20% 0%, rgb(0 229 168 / 0.12), transparent 34%),
+    radial-gradient(circle at 85% 10%, rgb(245 199 106 / 0.08), transparent 28%),
+    radial-gradient(circle at 50% 100%, rgb(15 23 42 / 0.7), transparent 40%);
+}
+
+.hairline {
+  border-color: var(--clueraid-border);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

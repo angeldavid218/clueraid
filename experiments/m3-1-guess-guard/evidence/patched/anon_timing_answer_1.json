@@ -1,0 +1,27 @@
+{
+  "label": "timing answer 1",
+  "result": {
+    "context": {
+      "slot": 1114766658
+    },
+    "value": {
+      "accounts": null,
+      "err": null,
+      "fee": null,
+      "innerInstructions": null,
+      "loadedAccountsDataSize": null,
+      "loadedAddresses": null,
+      "logs": [],
+      "postBalances": null,
+      "postTokenBalances": null,
+      "preBalances": null,
+      "preTokenBalances": null,
+      "replacementBlockhash": {
+        "blockhash": "DUW5AfA5CM97LCZi4eLkd7gHEiLDi4Akp8vcEEV3BjZa",
+        "lastValidBlockHeight": 1114772657
+      },
+      "returnData": null,
+      "unitsConsumed": 0
+    }
+  }
+}

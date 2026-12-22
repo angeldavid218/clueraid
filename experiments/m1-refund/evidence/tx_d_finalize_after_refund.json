@@ -1,0 +1,99 @@
+{
+  "blockTime": 1797885157,
+  "meta": {
+    "computeUnitsConsumed": 7520,
+    "costUnits": 8909,
+    "err": {
+      "InstructionError": [
+        1,
+        {
+          "Custom": 6007
+        }
+      ]
+    },
+    "fee": 5000,
+    "innerInstructions": [],
+    "loadedAddresses": {
+      "readonly": [],
+      "writable": []
+    },
+    "logMessages": [
+      "Program ComputeBudget111111111111111111111111111111 invoke [1]",
+      "Program ComputeBudget111111111111111111111111111111 success",
+      "Program Fn8tmrH5Um6ENddFzu2TRMCQdGadvARB5CHC8Djwwuqz invoke [1]",
+      "Program log: Instruction: Finalize",
+      "Program log: AnchorError thrown in programs/m1-refund/src/lib.rs:170. Error Code: AlreadyRefunded. Error Number: 6007. Error Message: challenge is already refunded.",
+      "Program Fn8tmrH5Um6ENddFzu2TRMCQdGadvARB5CHC8Djwwuqz consumed 7370 of 1399850 compute units",
+      "Program Fn8tmrH5Um6ENddFzu2TRMCQdGadvARB5CHC8Djwwuqz failed: custom program error: 0x1777"
+    ],
+    "postBalances": [
+      1585654691,
+      1254025,
+      1,
+      1944125,
+      422300
+    ],
+    "postTokenBalances": [],
+    "preBalances": [
+      1585659691,
+      1254025,
+      1,
+      1944125,
+      422300
+    ],
+    "preTokenBalances": [],
+    "rewards": [],
+    "status": {
+      "Err": {
+        "InstructionError": [
+          1,
+          {
+            "Custom": 6007
+          }
+        ]
+      }
+    }
+  },
+  "slot": 535624008,
+  "transaction": {
+    "message": {
+      "header": {
+        "numReadonlySignedAccounts": 0,
+        "numReadonlyUnsignedAccounts": 3,
+        "numRequiredSignatures": 1
+      },
+      "accountKeys": [
+        "FrD3NjeseBMDGET5UsKFMmL3MpSvrxJfwpqDxg5NzNdv",
+        "FqDh9vgdAXZgVDt1y4VftqTVCpJHEFZ9CuRHGtCDqjXJ",
+        "ComputeBudget111111111111111111111111111111",
+        "dVj1RwsxNhBwJBNwpXh5Qsjb8PWvGZd49ijMJwn7fb5",
+        "Fn8tmrH5Um6ENddFzu2TRMCQdGadvARB5CHC8Djwwuqz"
+      ],
+      "recentBlockhash": "B9oKqH2QVouxXp4M4HD4g1e9ua9kD9ANc3g2Z2Wrm3ef",
+      "instructions": [
+        {
+          "accounts": [],
+          "data": "K1FDJ7",
+          "programIdIndex": 2,
+          "stackHeight": 1
+        },
+        {
+          "accounts": [
+            0,
+            1,
+            3
+          ],
+          "data": "N9SwvhQTmPSCtxpePv7PKM",
+          "programIdIndex": 4,
+          "stackHeight": 1
+        }
+      ],
+      "indexToProgramIds": {}
+    },
+    "signatures": [
+      "2JC1BeqidA5E5fFuUTCT8azzsjNeGRWmuTXXfZRgQC2D1wCsKAXiTGVds4xBZKxatKnsQzEtJdE3k8VZyN7vsKj"
+    ]
+  },
+  "transactionIndex": 27,
+  "version": "legacy"
+}

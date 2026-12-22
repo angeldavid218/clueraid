@@ -1,0 +1,95 @@
+{
+  "blockTime": 1797905828,
+  "meta": {
+    "computeUnitsConsumed": 12554,
+    "costUnits": 13964,
+    "err": {
+      "InstructionError": [
+        0,
+        {
+          "Custom": 6014
+        }
+      ]
+    },
+    "fee": 5000,
+    "innerInstructions": [],
+    "loadedAddresses": {
+      "readonly": [],
+      "writable": []
+    },
+    "logMessages": [
+      "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp invoke [1]",
+      "Program log: Instruction: SubmitGuess",
+      "Program log: AnchorError thrown in programs/m3-1-guess-guard/src/lib.rs:508. Error Code: MagicContextRejected. Error Number: 6014. Error Message: magic context is not owned by the magic program.",
+      "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp consumed 12554 of 200000 compute units",
+      "Program BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp failed: custom program error: 0x177e"
+    ],
+    "postBalances": [
+      2995000,
+      1944125,
+      422300,
+      0,
+      0,
+      0
+    ],
+    "postTokenBalances": [],
+    "preBalances": [
+      3000000,
+      1944125,
+      422300,
+      0,
+      0,
+      0
+    ],
+    "preTokenBalances": [],
+    "rewards": [],
+    "status": {
+      "Err": {
+        "InstructionError": [
+          0,
+          {
+            "Custom": 6014
+          }
+        ]
+      }
+    }
+  },
+  "slot": 535710403,
+  "transaction": {
+    "message": {
+      "accountKeys": [
+        "AtyJ5c41yFgx8VoksRdaFwVciGGMLHyS4CyzEuivY7xF",
+        "78qb5UEibxi67afg2knBCh4hCMTNoQd4qwpNpbQg3DEi",
+        "BogwMEUtivfC4n9TBDoAFXngptjix9VpupwzHD7Yg1Pp",
+        "Magic11111111111111111111111111111111111111",
+        "MagicContext1111111111111111111111111111111",
+        "Sysvar1nstructions1111111111111111111111111"
+      ],
+      "header": {
+        "numReadonlySignedAccounts": 0,
+        "numReadonlyUnsignedAccounts": 4,
+        "numRequiredSignatures": 1
+      },
+      "instructions": [
+        {
+          "accounts": [
+            0,
+            1,
+            4,
+            3,
+            5
+          ],
+          "data": "44C7mfm9YnhwEKfJASvxR9XzCPvVvyw89gUZVtCfnrmVRhe1Cu7yRpo",
+          "programIdIndex": 2,
+          "stackHeight": 1
+        }
+      ],
+      "recentBlockhash": "72q8r9k8eXPCqcBxVfyQUzvbSTy2RwQKL1zkzP9KqNLn"
+    },
+    "signatures": [
+      "63qL1CHcUcUWLZBUa4r9aYMPebXJ8BBR5Kzbv52afivfZhHzMMVu4fhGVpYLaJzUdGT6QJdWHBz49pUepcBJePt8"
+    ]
+  },
+  "transactionIndex": 10,
+  "version": "legacy"
+}

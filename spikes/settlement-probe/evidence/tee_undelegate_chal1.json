@@ -1,0 +1,54 @@
+{
+  "slot": 1089241869,
+  "transaction": {
+    "signatures": [
+      "JGKsLfTyKNbhNktL3eMgKj1pVww2UUd2cJFhDU2GMY4eFBY7E7tYRid9XRUyVk2f7u9cqYDsr6HXjifs95KZ8sM"
+    ],
+    "message": {
+      "header": {
+        "numRequiredSignatures": 0,
+        "numReadonlySignedAccounts": 0,
+        "numReadonlyUnsignedAccounts": 0
+      },
+      "accountKeys": [],
+      "recentBlockhash": "4gVDVKnLLmRjKbezahBRGLqb2L8ArWYuiqaRDz3aQg63",
+      "instructions": [],
+      "indexToProgramIds": {}
+    }
+  },
+  "meta": {
+    "err": null,
+    "status": {
+      "Ok": null
+    },
+    "fee": 0,
+    "preBalances": [
+      2216847995,
+      0,
+      18446744073709552000,
+      2552705280,
+      890880,
+      890880
+    ],
+    "postBalances": [
+      2216847995,
+      0,
+      18446744073709552000,
+      2552705280,
+      890880,
+      890880
+    ],
+    "innerInstructions": [],
+    "logMessages": [],
+    "preTokenBalances": null,
+    "postTokenBalances": null,
+    "rewards": null,
+    "loadedAddresses": {
+      "writable": [],
+      "readonly": []
+    },
+    "computeUnitsConsumed": 33531
+  },
+  "version": "legacy",
+  "blockTime": 1797650484
+}

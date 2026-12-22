@@ -1,0 +1,80 @@
+{
+  "blockTime": 1797905833,
+  "meta": {
+    "computeUnitsConsumed": 1803,
+    "costUnits": 2831,
+    "err": {
+      "InstructionError": [
+        0,
+        {
+          "Custom": 1090584583
+        }
+      ]
+    },
+    "fee": 5000,
+    "innerInstructions": [],
+    "loadedAddresses": {
+      "readonly": [],
+      "writable": []
+    },
+    "logMessages": [
+      "Program E4bKvhdGPML9ThT8ypCbhjWVmsPgius57sZYsLyokwem invoke [1]",
+      "Program E4bKvhdGPML9ThT8ypCbhjWVmsPgius57sZYsLyokwem consumed 1803 of 200000 compute units",
+      "Program E4bKvhdGPML9ThT8ypCbhjWVmsPgius57sZYsLyokwem failed: custom program error: 0x41010007"
+    ],
+    "postBalances": [
+      2975000,
+      422300,
+      0
+    ],
+    "postTokenBalances": [],
+    "preBalances": [
+      2980000,
+      422300,
+      0
+    ],
+    "preTokenBalances": [],
+    "rewards": [],
+    "status": {
+      "Err": {
+        "InstructionError": [
+          0,
+          {
+            "Custom": 1090584583
+          }
+        ]
+      }
+    }
+  },
+  "slot": 535710424,
+  "transaction": {
+    "message": {
+      "accountKeys": [
+        "AtyJ5c41yFgx8VoksRdaFwVciGGMLHyS4CyzEuivY7xF",
+        "E4bKvhdGPML9ThT8ypCbhjWVmsPgius57sZYsLyokwem",
+        "Sysvar1nstructions1111111111111111111111111"
+      ],
+      "header": {
+        "numReadonlySignedAccounts": 0,
+        "numReadonlyUnsignedAccounts": 2,
+        "numRequiredSignatures": 1
+      },
+      "instructions": [
+        {
+          "accounts": [
+            2
+          ],
+          "data": "H",
+          "programIdIndex": 1,
+          "stackHeight": 1
+        }
+      ],
+      "recentBlockhash": "AQebrkSJ619JWCepMvUAZoJhhxNH5Ld8RUBwzbqUg7T6"
+    },
+    "signatures": [
+      "3KtGk8PMN94Gh5m4nNZCjArm7PecKHFYa7JWercERgCiNTmaVvqTwtPKAbx7Yk7Gka4sMaP12RGfnMhbAhE2xuo6"
+    ]
+  },
+  "transactionIndex": 14,
+  "version": "legacy"
+}

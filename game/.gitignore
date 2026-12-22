@@ -1,0 +1,7 @@
+target/
+client/node_modules/
+client/package-lock.json
+keys/
+evidence/**/state.json
+.anchor/
+test-ledger/

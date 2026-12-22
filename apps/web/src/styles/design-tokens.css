@@ -1,0 +1,14 @@
+/* ClueRaid design tokens.
+   daisyUI semantic colors live in globals.css via the clueraid theme.
+   These extras cover typography, spacing rhythm, and non-color surfaces. */
+
+:root {
+  --clueraid-radius-sm: 0.4rem;
+  --clueraid-radius-md: 0.75rem;
+  --clueraid-radius-lg: 1.15rem;
+  --clueraid-shadow-vault: 0 18px 50px rgb(0 0 0 / 0.38);
+  --clueraid-border: color-mix(in oklab, var(--color-base-content) 12%, transparent);
+  --clueraid-muted: #94a3b8;
+  --clueraid-glow: color-mix(in oklab, var(--color-primary) 22%, transparent);
+  --clueraid-gold-glow: color-mix(in oklab, var(--color-secondary) 18%, transparent);
+}

@@ -1,0 +1,39 @@
+{
+  "markers": {
+    "answer": "5f71a17d552676602607db1bffb7dcb28a1c8a835210aca94add3eb52565da7d",
+    "wrong": "c632a256a02829f0ef2e4dd411ae45bfd3f66f67c896143dee7c06ab830338e1",
+    "decoy": "320618af5dcd11010141149c99bbb80f41e5a9a68f3c8a46ea25a2f6d3112c1c"
+  },
+  "minted": true,
+  "challengeId": "1797890687731",
+  "expiresAt": "1797894287",
+  "clockAtStart": "1797890687",
+  "sessionBump": 252,
+  "addresses": {
+    "mint": "G4eXjfE3Jz9XFCWFDWWteL3MSn5WBEJzL9s8Gba6283k",
+    "creatorAta": "BKpQVXvMdyJcvehkzc834HnVE275Vy6p93fnVMfGegae",
+    "challenge": "9qnw9mEsJx3srxmdpxKGNTZCmZLXNSJQ9CLQxTkzCiXM",
+    "session": "2WLTstS2HxjqVBXzPtwvQMdt2hyhH3xRAkmvZfy7YMy1",
+    "vaultAuthority": "CdEWShbQa1wgBQhqabC3LXTFrqyeRpDmWnTQppwweG6L",
+    "vault": "EQEiG2NwMBS6ffC8GFFwBAC7nRtACSpf45r6ajc87dRe",
+    "permission": "2Zzq9YF1peJ3gYqvMdhqX78E1t6gJcGnNBvJAhkdFcq8",
+    "delegationRecord": "BkqpdHhAwLm8eq15EWRKx4opoqk4ZGUztatPoe25gUaW",
+    "delegationMetadata": "GCRqrmV6K25Yr3MYUBhgDhAUD8V7t9XFAcNwEBk3TUAE",
+    "delegateBuffer": "7cDPc3qfPvi2EvqMZueDgTTayZ2XTckaxPbsxCCJY27e",
+    "commitState": "DbCg9WzEAoFQdHG2iodBEoZnzP6kMAr6xRUn45QcujQZ",
+    "commitRecord": "98ZLz1trQhyNmvrfE1nFQFF4JiNCXq9iJDV5zPoHBKGu",
+    "undelegateBuffer": "9wr6kcoAXC6yXxcTU4HNsJviMxjDUMkHfCU8PxU4wwMJ"
+  },
+  "signatures": {
+    "init": "2ZRBk9Jwn2snHwvmnLxndfPFTAHbhfD8fyk4BUDqLvbP2HVmqFd1B4jkjkA8HaPmsPXkRDG74Lpxziw2YEbamd5e",
+    "initPermission": "5mqmsq46bhpTcXnZQsfQo1ZgcmMPFSmKHaeYjudhdv8LkpU37uQMYbgoQXafUgxuPXJ4YAjNTMoJr62YtHicUS5Q",
+    "setPrivate": "4BzhmyNYgFUqPDpVgRhpW2Jr2UD8y9i42nMahYmoKz9sfchZLmhNVtTfmrZBnnDoMEoQrPpijkM11zXwnBdi2YVU",
+    "seal": "5kLCeQ6DFJDLd4T2TzxJ3L21pztmBLG5oAEBSG3USQ4Fw4Adqd7YZ8R1micJuJToMmA1MnGHSdQdKaUcK6L721dx",
+    "wrongGuess": "xMsWewCNUFy9FUMzpbFiLAFgbrVrXbAgpprvWwTe3izKbEgNc5jcWTdcDH9qfSx5FYRBcBFDdyrY7jP2f42FyJm",
+    "rightGuess": "5bWNifGVtmijfJMP9zWoURnjfGLoEfDzeEmmLro2UFeaav23vbbnJMnTroAvXdpjB71XZyLdV8vG9G3ppweHotoS",
+    "lateGuess": "33J9SzJr3cGxtimS3Np7yKW8k8yjTE1DDGVgNizqZRhaqb9PhDVJVgEH3tyRkfWYyvBp7aFpP1Staeu8p457Bxov",
+    "sanitize": "5PXADA8smZ3dffzJR7Uh5vGqZDuCJuuWffz4SYkQTPvpzs3u8UbqTcs1mH4wYUWAHTfQoEkFVXq4d86avmnjrJMu",
+    "undelegateNeverSent": "4jw9hiwNdyde4CriL229k2buHqf3mvwKv9xkXYZ24mUw3Y4nBMKVrMkQzRGwkHy3RDTxtFbXixK5gqUwmrBK6wXv",
+    "undelegate": "3v1W9MML1wAPAJCkAixJJk4swryMC6BSxvN2DJ1GAX4mpAUEajZgxpfaU2v1pxBFPe9wMVvcnm83MpWJ8oz6Vo6Z"
+  }
+}

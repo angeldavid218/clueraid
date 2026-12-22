@@ -1,0 +1,98 @@
+{
+  "blockTime": 1797905834,
+  "meta": {
+    "computeUnitsConsumed": 4199,
+    "costUnits": 5227,
+    "err": {
+      "InstructionError": [
+        0,
+        {
+          "Custom": 1107361799
+        }
+      ]
+    },
+    "fee": 5000,
+    "innerInstructions": [
+      {
+        "index": 0,
+        "instructions": [
+          {
+            "accounts": [
+              2
+            ],
+            "data": "H",
+            "programIdIndex": 1,
+            "stackHeight": 2
+          }
+        ]
+      }
+    ],
+    "loadedAddresses": {
+      "readonly": [],
+      "writable": []
+    },
+    "logMessages": [
+      "Program E4bKvhdGPML9ThT8ypCbhjWVmsPgius57sZYsLyokwem invoke [1]",
+      "Program E4bKvhdGPML9ThT8ypCbhjWVmsPgius57sZYsLyokwem invoke [2]",
+      "Program E4bKvhdGPML9ThT8ypCbhjWVmsPgius57sZYsLyokwem consumed 1889 of 197690 compute units",
+      "Program E4bKvhdGPML9ThT8ypCbhjWVmsPgius57sZYsLyokwem failed: custom program error: 0x42010007",
+      "Program E4bKvhdGPML9ThT8ypCbhjWVmsPgius57sZYsLyokwem consumed 4199 of 200000 compute units",
+      "Program E4bKvhdGPML9ThT8ypCbhjWVmsPgius57sZYsLyokwem failed: custom program error: 0x42010007"
+    ],
+    "postBalances": [
+      2970000,
+      422300,
+      0
+    ],
+    "postTokenBalances": [],
+    "preBalances": [
+      2975000,
+      422300,
+      0
+    ],
+    "preTokenBalances": [],
+    "rewards": [],
+    "status": {
+      "Err": {
+        "InstructionError": [
+          0,
+          {
+            "Custom": 1107361799
+          }
+        ]
+      }
+    }
+  },
+  "slot": 535710428,
+  "transaction": {
+    "message": {
+      "accountKeys": [
+        "AtyJ5c41yFgx8VoksRdaFwVciGGMLHyS4CyzEuivY7xF",
+        "E4bKvhdGPML9ThT8ypCbhjWVmsPgius57sZYsLyokwem",
+        "Sysvar1nstructions1111111111111111111111111"
+      ],
+      "header": {
+        "numReadonlySignedAccounts": 0,
+        "numReadonlyUnsignedAccounts": 2,
+        "numRequiredSignatures": 1
+      },
+      "instructions": [
+        {
+          "accounts": [
+            2,
+            1
+          ],
+          "data": "J",
+          "programIdIndex": 1,
+          "stackHeight": 1
+        }
+      ],
+      "recentBlockhash": "8tY1G8nPWQx49GqjjBMSmr7mJFFDYRFXuf41tfo4Bjpf"
+    },
+    "signatures": [
+      "2zxsCbUiKsEX7UqBE1BNu1XrkTe93AHi83QBpPb7XDEMKPvJrvpUfwkoW95uYnnLP4r7CDpdVS5zrKoYUcCsk6V1"
+    ]
+  },
+  "transactionIndex": 9,
+  "version": "legacy"
+}

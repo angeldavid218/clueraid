@@ -1,0 +1,982 @@
+{
+  "programId": "DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw",
+  "phases": {
+    "setup": {
+      "finishedAt": "2026-12-22T00:43:47.050Z"
+    },
+    "surfaces": {
+      "finishedAt": "2026-12-22T00:44:30.782Z"
+    },
+    "followup": {
+      "finishedAt": "2026-12-22T00:46:34.451Z"
+    }
+  },
+  "steps": [
+    {
+      "layer": "devnet",
+      "label": "fund test wallets",
+      "signature": "4cdi2tpvTNsrwSt1SbtoGH8XeqsSB4FoL6npFnbXems3wmzUwCZ9cVhEwim7chDgqU1jES8UFhK6eyPa43jn9DA5",
+      "slot": 535687010,
+      "ok": true,
+      "err": null,
+      "errorCode": null,
+      "errorNumber": null,
+      "custom": null,
+      "file": "tx_l1_fund_test_wallets.json",
+      "logs": [
+        "Program ComputeBudget111111111111111111111111111111 invoke [1]",
+        "Program ComputeBudget111111111111111111111111111111 success",
+        "Program 11111111111111111111111111111111 invoke [1]",
+        "Program 11111111111111111111111111111111 success"
+      ]
+    },
+    {
+      "layer": "devnet",
+      "label": "initialize_and_delegate",
+      "signature": "5d95W2UFDZQqWh6d7LTu1i7y8ijkBjBPbjeJUN8f4wtFNDEuAW1QF7zUvcKo465FNLCGy8SPksRZiJwf7o7GKNAA",
+      "slot": 535687019,
+      "ok": true,
+      "err": null,
+      "errorCode": null,
+      "errorNumber": null,
+      "custom": null,
+      "file": "tx_l1_initialize_and_delegate.json",
+      "logs": [
+        "Program ComputeBudget111111111111111111111111111111 invoke [1]",
+        "Program ComputeBudget111111111111111111111111111111 success",
+        "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw invoke [1]",
+        "Program log: Instruction: InitializeAndDelegate",
+        "Program 11111111111111111111111111111111 invoke [2]",
+        "Program 11111111111111111111111111111111 success",
+        "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL invoke [2]",
+        "Program log: Create",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [3]",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 179 of 1374672 compute units",
+        "Program return: TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA pQAAAAAAAAA=",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success",
+        "Program 11111111111111111111111111111111 invoke [3]",
+        "Program 11111111111111111111111111111111 success",
+        "Program log: Initialize the associated token account",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [3]",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 37 of 1369583 compute units",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [3]",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 233 of 1367120 compute units",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success",
+        "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL consumed 13510 of 1380093 compute units",
+        "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL success",
+        "Program 11111111111111111111111111111111 invoke [2]",
+        "Program 11111111111111111111111111111111 success",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 105 of 1315537 compute units",
+        "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success",
+        "Program 11111111111111111111111111111111 invoke [2]",
+        "Program 11111111111111111111111111111111 success",
+        "Program 11111111111111111111111111111111 invoke [2]",
+        "Program 11111111111111111111111111111111 success",
+        "Program DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh invoke [2]",
+        "Program 11111111111111111111111111111111 invoke [3]",
+        "Program 11111111111111111111111111111111 success",
+        "Program 11111111111111111111111111111111 invoke [3]",
+        "Program 11111111111111111111111111111111 success",
+        "Program DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh consumed 23544 of 1295786 compute units",
+        "Program DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh success",
+        "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw consumed 130393 of 1399850 compute units",
+        "Program DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw success"
+      ]
+    },
+    {
+      "layer": "tee",
+      "label": "S1 init_permission (subscribers already connected)",
+      "sender": "creator",
+      "feePayer": "Es3JCK5az7pTDkBhEoTm48Tk9TtwRPrM9BiEHvzk2FHy",
+      "signature": "3uZk4sXPqruabhWtxyvdacD9G4L9n2nodoo8V3UzW3Vs24tGoMNAUDVvgdYRJcFP9EERgQz6Z4Tefr2FXztdaKzN",
+      "confirm": "subscription",
+      "ok": true,
+      "landed": true,
+      "err": null,
+      "slot": null,
+      "pass": true
+    },
+    {
+      "layer": "tee",
+      "label": "S2 set_private",
+      "sender": "creator",
+      "feePayer": "Es3JCK5az7pTDkBhEoTm48Tk9TtwRPrM9BiEHvzk2FHy",
+      "signature": "2SfCBaK3qRxmaWMrhM9HwAwwUWk4wfDsrvrgPcQnNE8crvxbncvu9gMm9or7csWdAo7FQepYRS9BVyBcB5sKmLPe",
+      "confirm": "subscription",
+      "ok": true,
+      "landed": true,
+      "err": null,
+      "slot": null,
+      "pass": true
+    },
+    {
+      "layer": "tee",
+      "label": "S3 seal",
+      "sender": "creator",
+      "feePayer": "Es3JCK5az7pTDkBhEoTm48Tk9TtwRPrM9BiEHvzk2FHy",
+      "signature": "5xMviEoSScaW8dLRjTGNPBvqUhZZj5WkikCRMTphZby3RgmTbxTTCA1b5FSQRiX87sbRVt1ESeQcJfLMMcKfYpPr",
+      "confirm": "subscription",
+      "ok": true,
+      "landed": true,
+      "err": null,
+      "slot": null,
+      "pass": true
+    },
+    {
+      "layer": "tee",
+      "label": "S4 wrong guess by player A",
+      "sender": "playerA",
+      "feePayer": "33Dq64P8K3FCk9SB7RgwCX2YbzeXGPNsZd22BG2QU8g8",
+      "signature": "kxJARqoYAwkS1afuH5m8pn5Cf9FmRacez6y7aC9vfcdbnmDwHLCMN6JrkMrgwvCLsevUtNS6ZPNtq9gGu2nkerH",
+      "confirm": "subscription",
+      "ok": true,
+      "landed": true,
+      "err": null,
+      "slot": null,
+      "pass": true
+    },
+    {
+      "layer": "tee",
+      "label": "S5 matching guess by player C",
+      "sender": "playerC",
+      "feePayer": "3EsLCpXfgChJkuCXXTbZcKyDGnYs3tSWNUu3BkdE6RSS",
+      "signature": "2cRuyZUz34f4xwRy6BaQpHFhQj7HoTftCCmotB3xdQRHa65PeD2MotSu5nTayWifVtGQsezyCMifc12Aqdtu766d",
+      "confirm": "subscription",
+      "ok": true,
+      "landed": true,
+      "err": null,
+      "slot": null,
+      "pass": true
+    }
+  ],
+  "tests": {
+    "minimum_instruction_set": {
+      "expected": "no finalize, claim, refund, or standalone delegate instruction",
+      "actual": [
+        "init_permission",
+        "initialize_and_delegate",
+        "process_undelegation",
+        "sanitize",
+        "seal_answer",
+        "set_private",
+        "submit_guess",
+        "undelegate"
+      ],
+      "pass": true
+    },
+    "A_atomic_init": {
+      "expected": "one L1 transaction creates Challenge, Session, and vault, moves the prize, and delegates Session to the public TEE",
+      "signature": "5d95W2UFDZQqWh6d7LTu1i7y8ijkBjBPbjeJUN8f4wtFNDEuAW1QF7zUvcKo465FNLCGy8SPksRZiJwf7o7GKNAA",
+      "slot": 535687019,
+      "before": {
+        "challengeExists": false,
+        "sessionExists": false,
+        "vaultExists": false,
+        "creatorTokens": "1000"
+      },
+      "after": {
+        "challengeOwner": "DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw",
+        "challengeStatus": 1,
+        "challengeWinner": "11111111111111111111111111111111",
+        "sessionOwner": "DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh",
+        "sessionLength": 627,
+        "sessionLamports": 1948221,
+        "sessionRentMinimum": 1944125,
+        "sessionSurplusLamports": 4096,
+        "sessionImageIsOpenAndEmpty": true,
+        "vaultOwnerProgram": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+        "vaultAuthority": "8wiiBGzwatra3ghvhvTu589JCBoNHzTcA76XGZ356c96",
+        "vaultDelegate": null,
+        "vaultAmount": "1000",
+        "creatorTokens": "0",
+        "recordAuthority": "MTEWGuqxUpYZGFJQcp8tLN7x5v9BSeoFHYWQQ3n3xzo",
+        "recordOwner": "DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw"
+      },
+      "pass": true
+    },
+    "other_rpc_surfaces": {
+      "expected": "no marker over websocket subscriptions, bulk reads, block reads, or post-simulation account state",
+      "leakedByPush": false,
+      "leakedByPull": false,
+      "leakedBySimulation": false,
+      "pass": true
+    }
+  },
+  "versions": {
+    "solana": "solana-cli 4.4.1 (src:5bb30402; feat:9fd5a0b5, client:Agave)",
+    "rustc": "rustc 1.100.0 (0ef1bc386 2026-11-09)",
+    "node": "v24.21.0",
+    "web3": "1.98.4",
+    "splToken": "0.4.14",
+    "sdk": "0.20.1",
+    "bs58": "6.0.0",
+    "tweetnacl": "1.0.3"
+  },
+  "wallets": {
+    "deployer": "FrD3NjeseBMDGET5UsKFMmL3MpSvrxJfwpqDxg5NzNdv",
+    "creator": "Es3JCK5az7pTDkBhEoTm48Tk9TtwRPrM9BiEHvzk2FHy",
+    "playerA": "33Dq64P8K3FCk9SB7RgwCX2YbzeXGPNsZd22BG2QU8g8",
+    "playerB": "84BT6T1k1uAd8bt3h7hXcfxvKXGfiozHtv8ab3oqmgQa",
+    "playerC": "3EsLCpXfgChJkuCXXTbZcKyDGnYs3tSWNUu3BkdE6RSS",
+    "playerD": "ARzfNAeHuZdKYhoWQSi26ANDPyLA4QAQRQPffrVyFtEY",
+    "observer": "7XCpSDn5tWKE1zXS78zjHr8BJb3wieKKqqxsvKQkiEVf"
+  },
+  "instructionNames": [
+    "init_permission",
+    "initialize_and_delegate",
+    "process_undelegation",
+    "sanitize",
+    "seal_answer",
+    "set_private",
+    "submit_guess",
+    "undelegate"
+  ],
+  "markers": {
+    "note": "Random 32-byte test values. `decoy` is used for calls that are expected to be rejected.",
+    "answerSha256": "40810dc7d411f655de379e3991d64a05736827502323c45ed82a5eaedfe9a45f",
+    "wrongSha256": "70924d905e595af8ebd985a6f85cc3774021ff7251b6c639f1f6f19ea00d9e37",
+    "decoySha256": "d04fb59c78b8e31168213deb448198561cca30c59dacd495b4f4574358ed8e11"
+  },
+  "challengeId": "1797900225852",
+  "expiresAt": "1797903825",
+  "addresses": {
+    "mint": "G4eXjfE3Jz9XFCWFDWWteL3MSn5WBEJzL9s8Gba6283k",
+    "creatorAta": "BKpQVXvMdyJcvehkzc834HnVE275Vy6p93fnVMfGegae",
+    "challenge": "HazBPDKsXVhzsKDi1miEH9CvVLuZdLaNaWThqbbjvBVF",
+    "session": "FCD28wLEiA2j61e8imCEBPvDnyT6jNedhDRF9ymvTxFA",
+    "vaultAuthority": "8wiiBGzwatra3ghvhvTu589JCBoNHzTcA76XGZ356c96",
+    "vault": "2kVTXQGTvjnDhFBD4MSCxy3iG9BPZ7tsevwjvAZuxp1G",
+    "permission": "A7gVMi5QrZEdE6LYFh3D3qJw9BjEFnA65FjQzfyafeSL",
+    "delegationRecord": "DjUxKrnUh44MdRTsmCSMUQ44EHmBtPbNePYLLATz5kk2",
+    "delegationMetadata": "839EMxAz63MCKR3FrkY6nCVHpadtSjnkiptxawtNg8F5",
+    "delegateBuffer": "86SQwygH15UFiGFAfmBwSa7RYePp5Ed5W1Mpc2A5U7o4",
+    "commitState": "9kCMet6DAsm7qGXZMCkWYcUNGn7scCQXTaGJtY5xhG5d",
+    "commitRecord": "HJmMX7kSCeqHpBRzTbV2kPhUGj8MzW7VqPGMyJuRGFHH",
+    "undelegateBuffer": "D5EpLpjDteKLhSsZSRkmjAd6CAE4KAr2Ybx8D1mBnKqR"
+  },
+  "l1Views": {
+    "before_init": {
+      "challenge": {
+        "address": "HazBPDKsXVhzsKDi1miEH9CvVLuZdLaNaWThqbbjvBVF",
+        "exists": false,
+        "owner": null,
+        "lamports": 0,
+        "dataLength": 0
+      },
+      "session": {
+        "address": "FCD28wLEiA2j61e8imCEBPvDnyT6jNedhDRF9ymvTxFA",
+        "exists": false,
+        "owner": null,
+        "lamports": 0,
+        "dataLength": 0
+      },
+      "vault": {
+        "address": "2kVTXQGTvjnDhFBD4MSCxy3iG9BPZ7tsevwjvAZuxp1G",
+        "exists": false,
+        "owner": null,
+        "lamports": 0,
+        "dataLength": 0
+      },
+      "creatorAta": {
+        "address": "BKpQVXvMdyJcvehkzc834HnVE275Vy6p93fnVMfGegae",
+        "exists": true,
+        "owner": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+        "lamports": 754475,
+        "dataLength": 165,
+        "contains": {
+          "answer": false,
+          "wrong": false
+        },
+        "tokenAmount": "1000",
+        "tokenAuthority": "Es3JCK5az7pTDkBhEoTm48Tk9TtwRPrM9BiEHvzk2FHy",
+        "tokenDelegate": null,
+        "mint": "G4eXjfE3Jz9XFCWFDWWteL3MSn5WBEJzL9s8Gba6283k"
+      },
+      "delegationRecord": {
+        "address": "DjUxKrnUh44MdRTsmCSMUQ44EHmBtPbNePYLLATz5kk2",
+        "exists": false,
+        "owner": null,
+        "lamports": 0,
+        "dataLength": 0
+      },
+      "delegationMetadata": {
+        "address": "839EMxAz63MCKR3FrkY6nCVHpadtSjnkiptxawtNg8F5",
+        "exists": false,
+        "owner": null,
+        "lamports": 0,
+        "dataLength": 0
+      },
+      "commitState": {
+        "address": "9kCMet6DAsm7qGXZMCkWYcUNGn7scCQXTaGJtY5xhG5d",
+        "exists": false,
+        "owner": null,
+        "lamports": 0,
+        "dataLength": 0
+      },
+      "commitRecord": {
+        "address": "HJmMX7kSCeqHpBRzTbV2kPhUGj8MzW7VqPGMyJuRGFHH",
+        "exists": false,
+        "owner": null,
+        "lamports": 0,
+        "dataLength": 0
+      },
+      "undelegateBuffer": {
+        "address": "D5EpLpjDteKLhSsZSRkmjAd6CAE4KAr2Ybx8D1mBnKqR",
+        "exists": false,
+        "owner": null,
+        "lamports": 0,
+        "dataLength": 0
+      },
+      "delegateBuffer": {
+        "address": "86SQwygH15UFiGFAfmBwSa7RYePp5Ed5W1Mpc2A5U7o4",
+        "exists": false,
+        "owner": null,
+        "lamports": 0,
+        "dataLength": 0
+      },
+      "permission": {
+        "address": "A7gVMi5QrZEdE6LYFh3D3qJw9BjEFnA65FjQzfyafeSL",
+        "exists": false,
+        "owner": null,
+        "lamports": 0,
+        "dataLength": 0
+      }
+    },
+    "after_init": {
+      "challenge": {
+        "address": "HazBPDKsXVhzsKDi1miEH9CvVLuZdLaNaWThqbbjvBVF",
+        "exists": true,
+        "owner": "DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw",
+        "lamports": 1254025,
+        "dataLength": 359,
+        "contains": {
+          "answer": false,
+          "wrong": false
+        },
+        "challenge": {
+          "challengeId": "1797900225852",
+          "creator": "Es3JCK5az7pTDkBhEoTm48Tk9TtwRPrM9BiEHvzk2FHy",
+          "mint": "G4eXjfE3Jz9XFCWFDWWteL3MSn5WBEJzL9s8Gba6283k",
+          "vault": "2kVTXQGTvjnDhFBD4MSCxy3iG9BPZ7tsevwjvAZuxp1G",
+          "expiresAt": "1797903825",
+          "prize": "1000",
+          "clue": "m3-sanitize-probe",
+          "status": 1,
+          "winner": "11111111111111111111111111111111",
+          "session": "FCD28wLEiA2j61e8imCEBPvDnyT6jNedhDRF9ymvTxFA",
+          "rentPayer": "Es3JCK5az7pTDkBhEoTm48Tk9TtwRPrM9BiEHvzk2FHy",
+          "rollback": 0,
+          "bump": 255
+        }
+      },
+      "session": {
+        "address": "FCD28wLEiA2j61e8imCEBPvDnyT6jNedhDRF9ymvTxFA",
+        "exists": true,
+        "owner": "DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh",
+        "lamports": 1948221,
+        "dataLength": 627,
+        "contains": {
+          "answer": false,
+          "wrong": false
+        },
+        "sessionDecoded": {
+          "discriminatorOk": true,
+          "challengeId": "1797900225852",
+          "creator": "Es3JCK5az7pTDkBhEoTm48Tk9TtwRPrM9BiEHvzk2FHy",
+          "status": 0,
+          "winner": "11111111111111111111111111111111",
+          "answerHex": "0000000000000000000000000000000000000000000000000000000000000000",
+          "answerIsZero": true,
+          "attempts": [],
+          "unusedAttemptSlotsAreDefault": true,
+          "attemptCount": 0,
+          "bump": 255
+        },
+        "dataHex": "f3514873d6bc48903c4d349ba2010000cdf9912eb1b1213b30365fa0f6993eae752da472e9f059c2a79dd37e854a0a880000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ff"
+      },
+      "vault": {
+        "address": "2kVTXQGTvjnDhFBD4MSCxy3iG9BPZ7tsevwjvAZuxp1G",
+        "exists": true,
+        "owner": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+        "lamports": 754475,
+        "dataLength": 165,
+        "contains": {
+          "answer": false,
+          "wrong": false
+        },
+        "tokenAmount": "1000",
+        "tokenAuthority": "8wiiBGzwatra3ghvhvTu589JCBoNHzTcA76XGZ356c96",
+        "tokenDelegate": null,
+        "mint": "G4eXjfE3Jz9XFCWFDWWteL3MSn5WBEJzL9s8Gba6283k"
+      },
+      "creatorAta": {
+        "address": "BKpQVXvMdyJcvehkzc834HnVE275Vy6p93fnVMfGegae",
+        "exists": true,
+        "owner": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+        "lamports": 754475,
+        "dataLength": 165,
+        "contains": {
+          "answer": false,
+          "wrong": false
+        },
+        "tokenAmount": "0",
+        "tokenAuthority": "Es3JCK5az7pTDkBhEoTm48Tk9TtwRPrM9BiEHvzk2FHy",
+        "tokenDelegate": null,
+        "mint": "G4eXjfE3Jz9XFCWFDWWteL3MSn5WBEJzL9s8Gba6283k"
+      },
+      "delegationRecord": {
+        "address": "DjUxKrnUh44MdRTsmCSMUQ44EHmBtPbNePYLLATz5kk2",
+        "exists": true,
+        "owner": "DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh",
+        "lamports": 1559040,
+        "dataLength": 96,
+        "contains": {
+          "answer": false,
+          "wrong": false
+        },
+        "dataHex": "6400000000000000053d471a859e732e680bc958f841072b8f3fbc19739be697c4c681126f8c1f74b7b2f54a86c74398c3855964cd85dfa831b7eddc6090a20774f13ae19c0682bc6befed1f000000003dba1d00000000000000000000000000",
+        "recordAuthority": "MTEWGuqxUpYZGFJQcp8tLN7x5v9BSeoFHYWQQ3n3xzo",
+        "recordOwner": "DN5t3zumi2QprbGhH1WWq9jPRGoksZbf7V77EGkPYSSw"
+      },
+      "delegationMetadata": {
+        "address": "839EMxAz63MCKR3FrkY6nCVHpadtSjnkiptxawtNg8F5",
+        "exists": true,
+        "owner": "DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh",
+        "lamports": 1419840,
+        "dataLength": 76,
+        "contains": {
+          "answer": false,
+          "wrong": false
+        },
+        "dataHex": "6600000000000000000000000000000000020000000700000073657373696f6e080000003c4d349ba2010000cdf9912eb1b1213b30365fa0f6993eae752da472e9f059c2a79dd37e854a0a88"
+      },
+      "commitState": {
+        "address": "9kCMet6DAsm7qGXZMCkWYcUNGn7scCQXTaGJtY5xhG5d",
+        "exists": false,
+        "owner": null,
+        "lamports": 0,
+        "dataLength": 0
+      },
+      "commitRecord": {
+        "address": "HJmMX7kSCeqHpBRzTbV2kPhUGj8MzW7VqPGMyJuRGFHH",
+        "exists": false,
+        "owner": null,
+        "lamports": 0,
+        "dataLength": 0
+      },
+      "undelegateBuffer": {
+        "address": "D5EpLpjDteKLhSsZSRkmjAd6CAE4KAr2Ybx8D1mBnKqR",
+        "exists": false,
+        "owner": null,
+        "lamports": 0,
+        "dataLength": 0
+      },
+      "delegateBuffer": {
+        "address": "86SQwygH15UFiGFAfmBwSa7RYePp5Ed5W1Mpc2A5U7o4",
+        "exists": false,
+        "owner": null,
+        "lamports": 0,
+        "dataLength": 0
+      },
+      "permission": {
+        "address": "A7gVMi5QrZEdE6LYFh3D3qJw9BjEFnA65FjQzfyafeSL",
+        "exists": false,
+        "owner": null,
+        "lamports": 0,
+        "dataLength": 0
+      }
+    }
+  },
+  "programKeyAuthError": "Failed to authenticate: Programs are not allowed to get tokens",
+  "tee": {
+    "url": "https://devnet-tee.magicblock.app",
+    "integrity": {
+      "ok": true,
+      "threw": false,
+      "measurementPinned": false,
+      "at": "2026-12-22T00:43:53.124Z"
+    }
+  },
+  "stage": "rightGuess",
+  "subscriptions": {
+    "openedBeforePermission": {
+      "observer": {
+        "opened": true,
+        "subscribed": {
+          "account": {
+            "ok": true
+          },
+          "program": {
+            "ok": true
+          },
+          "logsMentions": {
+            "ok": true
+          },
+          "logsAll": {
+            "ok": false,
+            "error": "invalid request params: logsSubscribe 'all' filter is not supported"
+          }
+        },
+        "errors": [],
+        "notifications": {
+          "account@initPermission": {
+            "count": 1,
+            "answer": false,
+            "wrong": false
+          },
+          "program@initPermission": {
+            "count": 1,
+            "answer": false,
+            "wrong": false
+          }
+        },
+        "sample": [
+          {
+            "name": "account",
+            "at": "2026-12-22T00:44:00.067Z",
+            "stage": "initPermission",
+            "bytes": 1036,
+            "contains": {
+              "answer": false,
+              "wrong": false
+            },
+            "preview": "{\"context\":{\"slot\":1114216179},\"value\":{\"lamports\":1944125,\"data\":[\"81FIc9a8SJA8TTSbogEAAM35kS6xsSE7MDZfoPaZPq51LaRy6fBZwqed036FSgqIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+          },
+          {
+            "name": "program",
+            "at": "2026-12-22T00:44:00.068Z",
+            "stage": "initPermission",
+            "bytes": 1104,
+            "contains": {
+              "answer": false,
+              "wrong": false
+            },
+            "preview": "{\"context\":{\"slot\":1114216179},\"value\":{\"pubkey\":\"FCD28wLEiA2j61e8imCEBPvDnyT6jNedhDRF9ymvTxFA\",\"account\":{\"lamports\":1944125,\"data\":[\"81FIc9a8SJA8TTSbogEAAM35kS6xsSE7MDZfoPaZPq51LaRy6fBZwqed036FSgqIAAAAAAAAAAAAAAAAAAAAA"
+          }
+        ]
+      },
+      "bare": {
+        "opened": true,
+        "subscribed": {
+          "account": {
+            "ok": true
+          },
+          "program": {
+            "ok": true
+          },
+          "logsMentions": {
+            "ok": true
+          },
+          "logsAll": {
+            "ok": false,
+            "error": "invalid request params: logsSubscribe 'all' filter is not supported"
+          }
+        },
+        "errors": [],
+        "notifications": {
+          "account@initPermission": {
+            "count": 1,
+            "answer": false,
+            "wrong": false
+          },
+          "program@initPermission": {
+            "count": 1,
+            "answer": false,
+            "wrong": false
+          }
+        },
+        "sample": [
+          {
+            "name": "account",
+            "at": "2026-12-22T00:44:00.065Z",
+            "stage": "initPermission",
+            "bytes": 1036,
+            "contains": {
+              "answer": false,
+              "wrong": false
+            },
+            "preview": "{\"context\":{\"slot\":1114216179},\"value\":{\"lamports\":1944125,\"data\":[\"81FIc9a8SJA8TTSbogEAAM35kS6xsSE7MDZfoPaZPq51LaRy6fBZwqed036FSgqIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+          },
+          {
+            "name": "program",
+            "at": "2026-12-22T00:44:00.089Z",
+            "stage": "initPermission",
+            "bytes": 1104,
+            "contains": {
+              "answer": false,
+              "wrong": false
+            },
+            "preview": "{\"context\":{\"slot\":1114216179},\"value\":{\"pubkey\":\"FCD28wLEiA2j61e8imCEBPvDnyT6jNedhDRF9ymvTxFA\",\"account\":{\"lamports\":1944125,\"data\":[\"81FIc9a8SJA8TTSbogEAAM35kS6xsSE7MDZfoPaZPq51LaRy6fBZwqed036FSgqIAAAAAAAAAAAAAAAAAAAAA"
+          }
+        ]
+      },
+      "playerB": {
+        "opened": true,
+        "subscribed": {
+          "account": {
+            "ok": true
+          },
+          "program": {
+            "ok": true
+          },
+          "logsMentions": {
+            "ok": true
+          },
+          "logsAll": {
+            "ok": false,
+            "error": "invalid request params: logsSubscribe 'all' filter is not supported"
+          }
+        },
+        "errors": [],
+        "notifications": {
+          "account@initPermission": {
+            "count": 1,
+            "answer": false,
+            "wrong": false
+          },
+          "program@initPermission": {
+            "count": 1,
+            "answer": false,
+            "wrong": false
+          }
+        },
+        "sample": [
+          {
+            "name": "account",
+            "at": "2026-12-22T00:44:00.068Z",
+            "stage": "initPermission",
+            "bytes": 1036,
+            "contains": {
+              "answer": false,
+              "wrong": false
+            },
+            "preview": "{\"context\":{\"slot\":1114216179},\"value\":{\"lamports\":1944125,\"data\":[\"81FIc9a8SJA8TTSbogEAAM35kS6xsSE7MDZfoPaZPq51LaRy6fBZwqed036FSgqIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+          },
+          {
+            "name": "program",
+            "at": "2026-12-22T00:44:00.069Z",
+            "stage": "initPermission",
+            "bytes": 1104,
+            "contains": {
+              "answer": false,
+              "wrong": false
+            },
+            "preview": "{\"context\":{\"slot\":1114216179},\"value\":{\"pubkey\":\"FCD28wLEiA2j61e8imCEBPvDnyT6jNedhDRF9ymvTxFA\",\"account\":{\"lamports\":1944125,\"data\":[\"81FIc9a8SJA8TTSbogEAAM35kS6xsSE7MDZfoPaZPq51LaRy6fBZwqed036FSgqIAAAAAAAAAAAAAAAAAAAAA"
+          }
+        ]
+      }
+    },
+    "openedAfterPrivate": {
+      "observer": {
+        "opened": true,
+        "subscribed": {
+          "account": {
+            "ok": true
+          },
+          "program": {
+            "ok": true
+          },
+          "logsMentions": {
+            "ok": true
+          },
+          "logsAll": {
+            "ok": false,
+            "error": "invalid request params: logsSubscribe 'all' filter is not supported"
+          }
+        },
+        "errors": [],
+        "notifications": {},
+        "sample": []
+      },
+      "bare": {
+        "opened": true,
+        "subscribed": {
+          "account": {
+            "ok": true
+          },
+          "program": {
+            "ok": true
+          },
+          "logsMentions": {
+            "ok": true
+          },
+          "logsAll": {
+            "ok": false,
+            "error": "invalid request params: logsSubscribe 'all' filter is not supported"
+          }
+        },
+        "errors": [],
+        "notifications": {},
+        "sample": []
+      },
+      "playerB": {
+        "opened": true,
+        "subscribed": {
+          "account": {
+            "ok": true
+          },
+          "program": {
+            "ok": true
+          },
+          "logsMentions": {
+            "ok": true
+          },
+          "logsAll": {
+            "ok": false,
+            "error": "invalid request params: logsSubscribe 'all' filter is not supported"
+          }
+        },
+        "errors": [],
+        "notifications": {},
+        "sample": []
+      },
+      "creator": {
+        "opened": true,
+        "subscribed": {
+          "account": {
+            "ok": true
+          },
+          "program": {
+            "ok": true
+          },
+          "logsMentions": {
+            "ok": true
+          },
+          "logsAll": {
+            "ok": false,
+            "error": "invalid request params: logsSubscribe 'all' filter is not supported"
+          }
+        },
+        "errors": [],
+        "notifications": {},
+        "sample": []
+      }
+    }
+  },
+  "pulls": {
+    "bare": {
+      "getMultipleAccounts": {
+        "bytes": 46,
+        "items": 0,
+        "listsSession": false,
+        "contains": {
+          "answer": false,
+          "wrong": false
+        }
+      },
+      "getProgramAccounts": {
+        "bytes": 710,
+        "items": 1,
+        "listsSession": false,
+        "contains": {
+          "answer": false,
+          "wrong": false
+        }
+      }
+    },
+    "observer": {
+      "getMultipleAccounts": {
+        "bytes": 46,
+        "items": 0,
+        "listsSession": false,
+        "contains": {
+          "answer": false,
+          "wrong": false
+        }
+      },
+      "getProgramAccounts": {
+        "bytes": 710,
+        "items": 1,
+        "listsSession": false,
+        "contains": {
+          "answer": false,
+          "wrong": false
+        }
+      }
+    },
+    "playerB": {
+      "getMultipleAccounts": {
+        "bytes": 46,
+        "items": 0,
+        "listsSession": false,
+        "contains": {
+          "answer": false,
+          "wrong": false
+        }
+      },
+      "getProgramAccounts": {
+        "bytes": 710,
+        "items": 1,
+        "listsSession": false,
+        "contains": {
+          "answer": false,
+          "wrong": false
+        }
+      }
+    },
+    "playerD": {
+      "getMultipleAccounts": {
+        "bytes": 46,
+        "items": 0,
+        "listsSession": false,
+        "contains": {
+          "answer": false,
+          "wrong": false
+        }
+      },
+      "getProgramAccounts": {
+        "bytes": 710,
+        "items": 1,
+        "listsSession": false,
+        "contains": {
+          "answer": false,
+          "wrong": false
+        }
+      }
+    },
+    "creator": {
+      "getMultipleAccounts": {
+        "bytes": 46,
+        "items": 0,
+        "listsSession": false,
+        "contains": {
+          "answer": false,
+          "wrong": false
+        }
+      },
+      "getProgramAccounts": {
+        "bytes": 710,
+        "items": 1,
+        "listsSession": false,
+        "contains": {
+          "answer": false,
+          "wrong": false
+        }
+      }
+    }
+  },
+  "simulatedAccounts": [
+    {
+      "label": "player D, signed",
+      "sigVerify": true,
+      "err": null,
+      "logs": [],
+      "unitsConsumed": 0,
+      "accounts": []
+    },
+    {
+      "label": "no token, signed",
+      "sigVerify": true,
+      "err": null,
+      "logs": [],
+      "unitsConsumed": 0,
+      "accounts": []
+    },
+    {
+      "label": "no token, signature not checked",
+      "sigVerify": false,
+      "err": null,
+      "logs": [],
+      "unitsConsumed": 0,
+      "accounts": []
+    }
+  ],
+  "anonymousOracle": [
+    {
+      "sigVerify": true,
+      "rpcError": null,
+      "err": null
+    },
+    {
+      "sigVerify": false,
+      "rpcError": null,
+      "err": null
+    }
+  ],
+  "blocks": {
+    "S3 seal": {
+      "signature": "5xMviEoSScaW8dLRjTGNPBvqUhZZj5WkikCRMTphZby3RgmTbxTTCA1b5FSQRiX87sbRVt1ESeQcJfLMMcKfYpPr",
+      "slot": 1114217261,
+      "readers": {
+        "bare": {
+          "error": "\"Access denied\""
+        },
+        "observer": {
+          "error": "\"Access denied\""
+        },
+        "playerB": {
+          "error": "\"Access denied\""
+        },
+        "playerD": {
+          "error": "\"Access denied\""
+        },
+        "creator": {
+          "error": "\"Access denied\""
+        }
+      }
+    },
+    "S4 wrong guess by player A": {
+      "signature": "kxJARqoYAwkS1afuH5m8pn5Cf9FmRacez6y7aC9vfcdbnmDwHLCMN6JrkMrgwvCLsevUtNS6ZPNtq9gGu2nkerH",
+      "slot": 1114217653,
+      "readers": {
+        "bare": {
+          "error": "\"Access denied\""
+        },
+        "observer": {
+          "error": "\"Access denied\""
+        },
+        "playerB": {
+          "error": "\"Access denied\""
+        },
+        "playerD": {
+          "error": "\"Access denied\""
+        },
+        "creator": {
+          "error": "\"Access denied\""
+        }
+      }
+    },
+    "S5 matching guess by player C": {
+      "signature": "2cRuyZUz34f4xwRy6BaQpHFhQj7HoTftCCmotB3xdQRHa65PeD2MotSu5nTayWifVtGQsezyCMifc12Aqdtu766d",
+      "slot": 1114218046,
+      "readers": {
+        "bare": {
+          "error": "\"Access denied\""
+        },
+        "observer": {
+          "error": "\"Access denied\""
+        },
+        "playerB": {
+          "error": "\"Access denied\""
+        },
+        "playerD": {
+          "error": "\"Access denied\""
+        },
+        "creator": {
+          "error": "\"Access denied\""
+        }
+      }
+    }
+  },
+  "programAccounts": [
+    {
+      "pubkey": "5sKWZzFRsm3JwoiUcjE3N47cJmKaqz7oeGTPzHf1qWMJ",
+      "isThisSession": false,
+      "dataLength": 359,
+      "discriminatorIsSession": false,
+      "contains": {
+        "answer": false,
+        "wrong": false
+      }
+    }
+  ],
+  "simulateAccountsControl": {
+    "note": "Same request shape as the private-session probe, for a public account.",
+    "returned": [
+      null
+    ],
+    "rpcError": null
+  }
+}
