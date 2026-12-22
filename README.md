@@ -6,6 +6,12 @@ ClueRaid is a competitive puzzle raid on Solana. A creator publishes clues, lock
 
 The public chain shows the rules, the prize, and the winner. The answer and losing guesses stay off Solana, inside MagicBlock's Private Ephemeral Rollup.
 
+- Live app: [https://clueraid-solana.vercel.app](https://clueraid-solana.vercel.app)
+- Source: [https://github.com/angeldavid218/clueraid](https://github.com/angeldavid218/clueraid)
+- Game program: [`Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2`](https://explorer.solana.com/address/Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2?cluster=devnet)
+
+MagicBlock's TEE checks sealed answers and player guesses. Solana holds the prize vault and the public winner.
+
 ## Pitch
 
 Puzzle games are easy to host and hard to keep fair. If the answer sits in a public transaction, anyone can copy it. If the prize sits in a creator wallet, anyone can walk away with it.
@@ -27,6 +33,16 @@ That is the product: a skill race with hidden answers and a prize that follows t
 | Spectator | Sees clues, deadline, vault, and the public winner after settlement. |
 
 This hackathon build is **Solana Devnet only**. Prizes are test tokens. It is a live prototype, not a mainnet product.
+
+## Try the live demo
+
+1. Open [https://clueraid-solana.vercel.app](https://clueraid-solana.vercel.app).
+2. Install Phantom or Solflare and switch the wallet to **Devnet**.
+3. Open [Challenges](https://clueraid-solana.vercel.app/challenges). Live Devnet records are listed above the demo fixtures.
+4. Open a live raid, for example [Challenge 1797914821975](https://clueraid-solana.vercel.app/challenges/1797914821975).
+5. Connect the wallet to create a challenge, submit a guess, or settle a finished raid.
+
+Creating a challenge needs Devnet SOL for fees and a token account for mint [`HWW1AhtWgbji5bRc5N2y8oRnAFDXSSNVVXgugsPZGtw7`](https://explorer.solana.com/address/HWW1AhtWgbji5bRc5N2y8oRnAFDXSSNVVXgugsPZGtw7?cluster=devnet). Guesses go to `https://devnet-tee.magicblock.app`, not to Solana L1.
 
 ## How a raid works
 
@@ -70,9 +86,9 @@ The prize stays on Solana. The answer and guesses go only to MagicBlock's TEE. A
 | --- | --- |
 | Web app | Next.js 16, React 19, Tailwind CSS, DaisyUI |
 | Wallet and RPC | `@solana/kit`, `@solana/react`, wallet plugin |
-| Game program | `Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2` on Devnet |
+| Game program | [`Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2`](https://explorer.solana.com/address/Fwb7CgKHFRRFgbSn9ZYRvgb3J2yc9tnq1M69B7WmhMM2?cluster=devnet) on Devnet |
 | Private execution | MagicBlock TEE, `https://devnet-tee.magicblock.app` |
-| Prize mint | Devnet test mint `HWW1AhtWgbji5bRc5N2y8oRnAFDXSSNVVXgugsPZGtw7` |
+| Prize mint | [`HWW1AhtWgbji5bRc5N2y8oRnAFDXSSNVVXgugsPZGtw7`](https://explorer.solana.com/address/HWW1AhtWgbji5bRc5N2y8oRnAFDXSSNVVXgugsPZGtw7?cluster=devnet) |
 
 Experimental milestone programs are not the game contract. The upgrade authority is still active on this Devnet deployment.
 
@@ -178,4 +194,4 @@ Do not commit `.env.local`, wallet keypairs, or `game/keys`.
 
 ## License
 
-Hackathon prototype. All rights reserved unless a later license is added.
+MIT. See [LICENSE](LICENSE). Copyright (c) 2026 Angel Serrano.
