@@ -38,6 +38,32 @@ This hackathon build is **Solana Devnet only**. Prizes are test tokens. It is a 
 
 Guesses never travel through Solana Actions, query strings, or an application backend. The view-only Action routes refuse guess submissions on purpose.
 
+## Architecture
+
+Created by **Angel Serrano** ([angeldavid218](https://github.com/angeldavid218)). MagicBlock supplies the private execution layer. ClueRaid is the game built on top of it.
+
+```mermaid
+flowchart LR
+  creator[Creator wallet]
+  player[Player wallet]
+  web[ClueRaid web app]
+  l1[Solana Devnet]
+  vault[Prize vault]
+  tee[MagicBlock TEE]
+  session[Private session]
+
+  creator --> web
+  player --> web
+  web -->|create, finalize, claim, refund| l1
+  web -->|seal answer and guesses| tee
+  l1 --> vault
+  tee --> session
+  session -->|sanitized winner| l1
+  l1 -->|claim or refund| vault
+```
+
+The prize stays on Solana. The answer and guesses go only to MagicBlock's TEE. After the session is wiped, Solana records the winner and the vault pays out.
+
 ## Live stack
 
 | Layer | Choice |
